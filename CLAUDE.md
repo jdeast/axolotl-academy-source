@@ -13,6 +13,7 @@ This repo is built incrementally by AI sessions with a limited budget. Optimize 
 
 ## Hard rules
 
+- **This repo is public.** Never put anything about the family in files or commit messages: no children's names, ages, siblings, health, or school. Write about "a five-year-old" or "beginning readers", never about a particular child. `npm run check` and the commit-msg hook enforce the obvious cases.
 - **Offline first.** No ads, analytics, CDNs, web fonts, external links, or remote images. Everything ships in the bundle and every screen works offline. A feature may use the network only if a grown-up turns it on, it falls back to an offline behavior, and it sends no names or family data (the online helper in `src/platform/tutor.ts` is the pattern).
 - **Modules are isolated.** A module imports from `src/platform/`, `src/learning/`, and its own folder. Never from another module.
 - **Logic is pure and tested.** Each module keeps rules/scheduling/scoring in `logic.ts` (no DOM, no `Date.now()`, no `Math.random()`: take a clock and an RNG as arguments) with a `logic.test.ts`. UI files stay thin.
