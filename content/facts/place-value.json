@@ -1,0 +1,1029 @@
+{
+ "id": "place-value",
+ "title": "Place value and rounding",
+ "groups": [
+  "digit-value",
+  "round-10",
+  "round-100",
+  "round-1000"
+ ],
+ "items": [
+  {
+   "id": "pv-8592-3",
+   "prompt": "8,592: the 8 is worth ?",
+   "answer": "8,000",
+   "model": {
+    "kind": "place",
+    "n": 8592,
+    "pos": 3
+   },
+   "hint": "The 8 is in the thousands place: 8 thousands is 8,000.",
+   "group": "digit-value"
+  },
+  {
+   "id": "pv-1458-2",
+   "prompt": "1,458: the 4 is worth ?",
+   "answer": "400",
+   "model": {
+    "kind": "place",
+    "n": 1458,
+    "pos": 2
+   },
+   "hint": "The 4 is in the hundreds place: 4 hundreds is 400.",
+   "group": "digit-value"
+  },
+  {
+   "id": "pv-1869-1",
+   "prompt": "1,869: the 6 is worth ?",
+   "answer": "60",
+   "model": {
+    "kind": "place",
+    "n": 1869,
+    "pos": 1
+   },
+   "hint": "The 6 is in the tens place: 6 tens is 60.",
+   "group": "digit-value"
+  },
+  {
+   "id": "pv-5849-0",
+   "prompt": "5,849: the 9 is worth ?",
+   "answer": "9",
+   "model": {
+    "kind": "place",
+    "n": 5849,
+    "pos": 0
+   },
+   "hint": "The 9 is in the ones place: 9 ones.",
+   "group": "digit-value"
+  },
+  {
+   "id": "pv-3158-3",
+   "prompt": "3,158: the 3 is worth ?",
+   "answer": "3,000",
+   "model": {
+    "kind": "place",
+    "n": 3158,
+    "pos": 3
+   },
+   "hint": "The 3 is in the thousands place: 3 thousands is 3,000.",
+   "group": "digit-value"
+  },
+  {
+   "id": "pv-5274-2",
+   "prompt": "5,274: the 2 is worth ?",
+   "answer": "200",
+   "model": {
+    "kind": "place",
+    "n": 5274,
+    "pos": 2
+   },
+   "hint": "The 2 is in the hundreds place: 2 hundreds is 200.",
+   "group": "digit-value"
+  },
+  {
+   "id": "pv-7915-1",
+   "prompt": "7,915: the 1 is worth ?",
+   "answer": "10",
+   "model": {
+    "kind": "place",
+    "n": 7915,
+    "pos": 1
+   },
+   "hint": "The 1 is in the tens place: 1 ten is 10.",
+   "group": "digit-value"
+  },
+  {
+   "id": "pv-4819-0",
+   "prompt": "4,819: the 9 is worth ?",
+   "answer": "9",
+   "model": {
+    "kind": "place",
+    "n": 4819,
+    "pos": 0
+   },
+   "hint": "The 9 is in the ones place: 9 ones.",
+   "group": "digit-value"
+  },
+  {
+   "id": "pv-3285-3",
+   "prompt": "3,285: the 3 is worth ?",
+   "answer": "3,000",
+   "model": {
+    "kind": "place",
+    "n": 3285,
+    "pos": 3
+   },
+   "hint": "The 3 is in the thousands place: 3 thousands is 3,000.",
+   "group": "digit-value"
+  },
+  {
+   "id": "pv-4857-2",
+   "prompt": "4,857: the 8 is worth ?",
+   "answer": "800",
+   "model": {
+    "kind": "place",
+    "n": 4857,
+    "pos": 2
+   },
+   "hint": "The 8 is in the hundreds place: 8 hundreds is 800.",
+   "group": "digit-value"
+  },
+  {
+   "id": "pv-3486-1",
+   "prompt": "3,486: the 8 is worth ?",
+   "answer": "80",
+   "model": {
+    "kind": "place",
+    "n": 3486,
+    "pos": 1
+   },
+   "hint": "The 8 is in the tens place: 8 tens is 80.",
+   "group": "digit-value"
+  },
+  {
+   "id": "pv-5148-0",
+   "prompt": "5,148: the 8 is worth ?",
+   "answer": "8",
+   "model": {
+    "kind": "place",
+    "n": 5148,
+    "pos": 0
+   },
+   "hint": "The 8 is in the ones place: 8 ones.",
+   "group": "digit-value"
+  },
+  {
+   "id": "pv-5763-3",
+   "prompt": "5,763: the 5 is worth ?",
+   "answer": "5,000",
+   "model": {
+    "kind": "place",
+    "n": 5763,
+    "pos": 3
+   },
+   "hint": "The 5 is in the thousands place: 5 thousands is 5,000.",
+   "group": "digit-value"
+  },
+  {
+   "id": "pv-9423-2",
+   "prompt": "9,423: the 4 is worth ?",
+   "answer": "400",
+   "model": {
+    "kind": "place",
+    "n": 9423,
+    "pos": 2
+   },
+   "hint": "The 4 is in the hundreds place: 4 hundreds is 400.",
+   "group": "digit-value"
+  },
+  {
+   "id": "pv-6753-1",
+   "prompt": "6,753: the 5 is worth ?",
+   "answer": "50",
+   "model": {
+    "kind": "place",
+    "n": 6753,
+    "pos": 1
+   },
+   "hint": "The 5 is in the tens place: 5 tens is 50.",
+   "group": "digit-value"
+  },
+  {
+   "id": "pv-2756-0",
+   "prompt": "2,756: the 6 is worth ?",
+   "answer": "6",
+   "model": {
+    "kind": "place",
+    "n": 2756,
+    "pos": 0
+   },
+   "hint": "The 6 is in the ones place: 6 ones.",
+   "group": "digit-value"
+  },
+  {
+   "id": "pv-5471-3",
+   "prompt": "5,471: the 5 is worth ?",
+   "answer": "5,000",
+   "model": {
+    "kind": "place",
+    "n": 5471,
+    "pos": 3
+   },
+   "hint": "The 5 is in the thousands place: 5 thousands is 5,000.",
+   "group": "digit-value"
+  },
+  {
+   "id": "pv-5247-2",
+   "prompt": "5,247: the 2 is worth ?",
+   "answer": "200",
+   "model": {
+    "kind": "place",
+    "n": 5247,
+    "pos": 2
+   },
+   "hint": "The 2 is in the hundreds place: 2 hundreds is 200.",
+   "group": "digit-value"
+  },
+  {
+   "id": "pv-7569-1",
+   "prompt": "7,569: the 6 is worth ?",
+   "answer": "60",
+   "model": {
+    "kind": "place",
+    "n": 7569,
+    "pos": 1
+   },
+   "hint": "The 6 is in the tens place: 6 tens is 60.",
+   "group": "digit-value"
+  },
+  {
+   "id": "pv-2763-0",
+   "prompt": "2,763: the 3 is worth ?",
+   "answer": "3",
+   "model": {
+    "kind": "place",
+    "n": 2763,
+    "pos": 0
+   },
+   "hint": "The 3 is in the ones place: 3 ones.",
+   "group": "digit-value"
+  },
+  {
+   "id": "pv-3274-3",
+   "prompt": "3,274: the 3 is worth ?",
+   "answer": "3,000",
+   "model": {
+    "kind": "place",
+    "n": 3274,
+    "pos": 3
+   },
+   "hint": "The 3 is in the thousands place: 3 thousands is 3,000.",
+   "group": "digit-value"
+  },
+  {
+   "id": "pv-9453-2",
+   "prompt": "9,453: the 4 is worth ?",
+   "answer": "400",
+   "model": {
+    "kind": "place",
+    "n": 9453,
+    "pos": 2
+   },
+   "hint": "The 4 is in the hundreds place: 4 hundreds is 400.",
+   "group": "digit-value"
+  },
+  {
+   "id": "pv-7923-1",
+   "prompt": "7,923: the 2 is worth ?",
+   "answer": "20",
+   "model": {
+    "kind": "place",
+    "n": 7923,
+    "pos": 1
+   },
+   "hint": "The 2 is in the tens place: 2 tens is 20.",
+   "group": "digit-value"
+  },
+  {
+   "id": "pv-4625-0",
+   "prompt": "4,625: the 5 is worth ?",
+   "answer": "5",
+   "model": {
+    "kind": "place",
+    "n": 4625,
+    "pos": 0
+   },
+   "hint": "The 5 is in the ones place: 5 ones.",
+   "group": "digit-value"
+  },
+  {
+   "id": "r10-903",
+   "prompt": "903 to the nearest 10 is ?",
+   "answer": "900",
+   "model": {
+    "kind": "round",
+    "n": 903,
+    "lo": 900,
+    "hi": 910
+   },
+   "hint": "903 is between 900 and 910. The next digit is 3: less than 5 rounds down.",
+   "group": "round-10"
+  },
+  {
+   "id": "r10-759",
+   "prompt": "759 to the nearest 10 is ?",
+   "answer": "760",
+   "model": {
+    "kind": "round",
+    "n": 759,
+    "lo": 750,
+    "hi": 760
+   },
+   "hint": "759 is between 750 and 760. The next digit is 9: 5 or more rounds up.",
+   "group": "round-10"
+  },
+  {
+   "id": "r10-381",
+   "prompt": "381 to the nearest 10 is ?",
+   "answer": "380",
+   "model": {
+    "kind": "round",
+    "n": 381,
+    "lo": 380,
+    "hi": 390
+   },
+   "hint": "381 is between 380 and 390. The next digit is 1: less than 5 rounds down.",
+   "group": "round-10"
+  },
+  {
+   "id": "r10-688",
+   "prompt": "688 to the nearest 10 is ?",
+   "answer": "690",
+   "model": {
+    "kind": "round",
+    "n": 688,
+    "lo": 680,
+    "hi": 690
+   },
+   "hint": "688 is between 680 and 690. The next digit is 8: 5 or more rounds up.",
+   "group": "round-10"
+  },
+  {
+   "id": "r10-356",
+   "prompt": "356 to the nearest 10 is ?",
+   "answer": "360",
+   "model": {
+    "kind": "round",
+    "n": 356,
+    "lo": 350,
+    "hi": 360
+   },
+   "hint": "356 is between 350 and 360. The next digit is 6: 5 or more rounds up.",
+   "group": "round-10"
+  },
+  {
+   "id": "r10-853",
+   "prompt": "853 to the nearest 10 is ?",
+   "answer": "850",
+   "model": {
+    "kind": "round",
+    "n": 853,
+    "lo": 850,
+    "hi": 860
+   },
+   "hint": "853 is between 850 and 860. The next digit is 3: less than 5 rounds down.",
+   "group": "round-10"
+  },
+  {
+   "id": "r10-976",
+   "prompt": "976 to the nearest 10 is ?",
+   "answer": "980",
+   "model": {
+    "kind": "round",
+    "n": 976,
+    "lo": 970,
+    "hi": 980
+   },
+   "hint": "976 is between 970 and 980. The next digit is 6: 5 or more rounds up.",
+   "group": "round-10"
+  },
+  {
+   "id": "r10-427",
+   "prompt": "427 to the nearest 10 is ?",
+   "answer": "430",
+   "model": {
+    "kind": "round",
+    "n": 427,
+    "lo": 420,
+    "hi": 430
+   },
+   "hint": "427 is between 420 and 430. The next digit is 7: 5 or more rounds up.",
+   "group": "round-10"
+  },
+  {
+   "id": "r10-664",
+   "prompt": "664 to the nearest 10 is ?",
+   "answer": "660",
+   "model": {
+    "kind": "round",
+    "n": 664,
+    "lo": 660,
+    "hi": 670
+   },
+   "hint": "664 is between 660 and 670. The next digit is 4: less than 5 rounds down.",
+   "group": "round-10"
+  },
+  {
+   "id": "r10-336",
+   "prompt": "336 to the nearest 10 is ?",
+   "answer": "340",
+   "model": {
+    "kind": "round",
+    "n": 336,
+    "lo": 330,
+    "hi": 340
+   },
+   "hint": "336 is between 330 and 340. The next digit is 6: 5 or more rounds up.",
+   "group": "round-10"
+  },
+  {
+   "id": "r10-149",
+   "prompt": "149 to the nearest 10 is ?",
+   "answer": "150",
+   "model": {
+    "kind": "round",
+    "n": 149,
+    "lo": 140,
+    "hi": 150
+   },
+   "hint": "149 is between 140 and 150. The next digit is 9: 5 or more rounds up.",
+   "group": "round-10"
+  },
+  {
+   "id": "r10-769",
+   "prompt": "769 to the nearest 10 is ?",
+   "answer": "770",
+   "model": {
+    "kind": "round",
+    "n": 769,
+    "lo": 760,
+    "hi": 770
+   },
+   "hint": "769 is between 760 and 770. The next digit is 9: 5 or more rounds up.",
+   "group": "round-10"
+  },
+  {
+   "id": "r10-439",
+   "prompt": "439 to the nearest 10 is ?",
+   "answer": "440",
+   "model": {
+    "kind": "round",
+    "n": 439,
+    "lo": 430,
+    "hi": 440
+   },
+   "hint": "439 is between 430 and 440. The next digit is 9: 5 or more rounds up.",
+   "group": "round-10"
+  },
+  {
+   "id": "r10-464",
+   "prompt": "464 to the nearest 10 is ?",
+   "answer": "460",
+   "model": {
+    "kind": "round",
+    "n": 464,
+    "lo": 460,
+    "hi": 470
+   },
+   "hint": "464 is between 460 and 470. The next digit is 4: less than 5 rounds down.",
+   "group": "round-10"
+  },
+  {
+   "id": "r10-645",
+   "prompt": "645 to the nearest 10 is ?",
+   "answer": "650",
+   "model": {
+    "kind": "round",
+    "n": 645,
+    "lo": 640,
+    "hi": 650
+   },
+   "hint": "645 is between 640 and 650. The next digit is 5: 5 or more rounds up.",
+   "group": "round-10"
+  },
+  {
+   "id": "r10-639",
+   "prompt": "639 to the nearest 10 is ?",
+   "answer": "640",
+   "model": {
+    "kind": "round",
+    "n": 639,
+    "lo": 630,
+    "hi": 640
+   },
+   "hint": "639 is between 630 and 640. The next digit is 9: 5 or more rounds up.",
+   "group": "round-10"
+  },
+  {
+   "id": "r10-535",
+   "prompt": "535 to the nearest 10 is ?",
+   "answer": "540",
+   "model": {
+    "kind": "round",
+    "n": 535,
+    "lo": 530,
+    "hi": 540
+   },
+   "hint": "535 is between 530 and 540. The next digit is 5: 5 or more rounds up.",
+   "group": "round-10"
+  },
+  {
+   "id": "r10-299",
+   "prompt": "299 to the nearest 10 is ?",
+   "answer": "300",
+   "model": {
+    "kind": "round",
+    "n": 299,
+    "lo": 290,
+    "hi": 300
+   },
+   "hint": "299 is between 290 and 300. The next digit is 9: 5 or more rounds up.",
+   "group": "round-10"
+  },
+  {
+   "id": "r10-459",
+   "prompt": "459 to the nearest 10 is ?",
+   "answer": "460",
+   "model": {
+    "kind": "round",
+    "n": 459,
+    "lo": 450,
+    "hi": 460
+   },
+   "hint": "459 is between 450 and 460. The next digit is 9: 5 or more rounds up.",
+   "group": "round-10"
+  },
+  {
+   "id": "r10-603",
+   "prompt": "603 to the nearest 10 is ?",
+   "answer": "600",
+   "model": {
+    "kind": "round",
+    "n": 603,
+    "lo": 600,
+    "hi": 610
+   },
+   "hint": "603 is between 600 and 610. The next digit is 3: less than 5 rounds down.",
+   "group": "round-10"
+  },
+  {
+   "id": "r100-402",
+   "prompt": "402 to the nearest 100 is ?",
+   "answer": "400",
+   "model": {
+    "kind": "round",
+    "n": 402,
+    "lo": 400,
+    "hi": 500
+   },
+   "hint": "402 is between 400 and 500. The next digit is 0: less than 5 rounds down.",
+   "group": "round-100"
+  },
+  {
+   "id": "r100-5825",
+   "prompt": "5,825 to the nearest 100 is ?",
+   "answer": "5,800",
+   "model": {
+    "kind": "round",
+    "n": 5825,
+    "lo": 5800,
+    "hi": 5900
+   },
+   "hint": "5,825 is between 5,800 and 5,900. The next digit is 2: less than 5 rounds down.",
+   "group": "round-100"
+  },
+  {
+   "id": "r100-7643",
+   "prompt": "7,643 to the nearest 100 is ?",
+   "answer": "7,600",
+   "model": {
+    "kind": "round",
+    "n": 7643,
+    "lo": 7600,
+    "hi": 7700
+   },
+   "hint": "7,643 is between 7,600 and 7,700. The next digit is 4: less than 5 rounds down.",
+   "group": "round-100"
+  },
+  {
+   "id": "r100-2558",
+   "prompt": "2,558 to the nearest 100 is ?",
+   "answer": "2,600",
+   "model": {
+    "kind": "round",
+    "n": 2558,
+    "lo": 2500,
+    "hi": 2600
+   },
+   "hint": "2,558 is between 2,500 and 2,600. The next digit is 5: 5 or more rounds up.",
+   "group": "round-100"
+  },
+  {
+   "id": "r100-7734",
+   "prompt": "7,734 to the nearest 100 is ?",
+   "answer": "7,700",
+   "model": {
+    "kind": "round",
+    "n": 7734,
+    "lo": 7700,
+    "hi": 7800
+   },
+   "hint": "7,734 is between 7,700 and 7,800. The next digit is 3: less than 5 rounds down.",
+   "group": "round-100"
+  },
+  {
+   "id": "r100-4222",
+   "prompt": "4,222 to the nearest 100 is ?",
+   "answer": "4,200",
+   "model": {
+    "kind": "round",
+    "n": 4222,
+    "lo": 4200,
+    "hi": 4300
+   },
+   "hint": "4,222 is between 4,200 and 4,300. The next digit is 2: less than 5 rounds down.",
+   "group": "round-100"
+  },
+  {
+   "id": "r100-1487",
+   "prompt": "1,487 to the nearest 100 is ?",
+   "answer": "1,500",
+   "model": {
+    "kind": "round",
+    "n": 1487,
+    "lo": 1400,
+    "hi": 1500
+   },
+   "hint": "1,487 is between 1,400 and 1,500. The next digit is 8: 5 or more rounds up.",
+   "group": "round-100"
+  },
+  {
+   "id": "r100-5978",
+   "prompt": "5,978 to the nearest 100 is ?",
+   "answer": "6,000",
+   "model": {
+    "kind": "round",
+    "n": 5978,
+    "lo": 5900,
+    "hi": 6000
+   },
+   "hint": "5,978 is between 5,900 and 6,000. The next digit is 7: 5 or more rounds up.",
+   "group": "round-100"
+  },
+  {
+   "id": "r100-659",
+   "prompt": "659 to the nearest 100 is ?",
+   "answer": "700",
+   "model": {
+    "kind": "round",
+    "n": 659,
+    "lo": 600,
+    "hi": 700
+   },
+   "hint": "659 is between 600 and 700. The next digit is 5: 5 or more rounds up.",
+   "group": "round-100"
+  },
+  {
+   "id": "r100-6309",
+   "prompt": "6,309 to the nearest 100 is ?",
+   "answer": "6,300",
+   "model": {
+    "kind": "round",
+    "n": 6309,
+    "lo": 6300,
+    "hi": 6400
+   },
+   "hint": "6,309 is between 6,300 and 6,400. The next digit is 0: less than 5 rounds down.",
+   "group": "round-100"
+  },
+  {
+   "id": "r100-2319",
+   "prompt": "2,319 to the nearest 100 is ?",
+   "answer": "2,300",
+   "model": {
+    "kind": "round",
+    "n": 2319,
+    "lo": 2300,
+    "hi": 2400
+   },
+   "hint": "2,319 is between 2,300 and 2,400. The next digit is 1: less than 5 rounds down.",
+   "group": "round-100"
+  },
+  {
+   "id": "r100-7352",
+   "prompt": "7,352 to the nearest 100 is ?",
+   "answer": "7,400",
+   "model": {
+    "kind": "round",
+    "n": 7352,
+    "lo": 7300,
+    "hi": 7400
+   },
+   "hint": "7,352 is between 7,300 and 7,400. The next digit is 5: 5 or more rounds up.",
+   "group": "round-100"
+  },
+  {
+   "id": "r100-1493",
+   "prompt": "1,493 to the nearest 100 is ?",
+   "answer": "1,500",
+   "model": {
+    "kind": "round",
+    "n": 1493,
+    "lo": 1400,
+    "hi": 1500
+   },
+   "hint": "1,493 is between 1,400 and 1,500. The next digit is 9: 5 or more rounds up.",
+   "group": "round-100"
+  },
+  {
+   "id": "r100-8933",
+   "prompt": "8,933 to the nearest 100 is ?",
+   "answer": "8,900",
+   "model": {
+    "kind": "round",
+    "n": 8933,
+    "lo": 8900,
+    "hi": 9000
+   },
+   "hint": "8,933 is between 8,900 and 9,000. The next digit is 3: less than 5 rounds down.",
+   "group": "round-100"
+  },
+  {
+   "id": "r100-2324",
+   "prompt": "2,324 to the nearest 100 is ?",
+   "answer": "2,300",
+   "model": {
+    "kind": "round",
+    "n": 2324,
+    "lo": 2300,
+    "hi": 2400
+   },
+   "hint": "2,324 is between 2,300 and 2,400. The next digit is 2: less than 5 rounds down.",
+   "group": "round-100"
+  },
+  {
+   "id": "r100-1584",
+   "prompt": "1,584 to the nearest 100 is ?",
+   "answer": "1,600",
+   "model": {
+    "kind": "round",
+    "n": 1584,
+    "lo": 1500,
+    "hi": 1600
+   },
+   "hint": "1,584 is between 1,500 and 1,600. The next digit is 8: 5 or more rounds up.",
+   "group": "round-100"
+  },
+  {
+   "id": "r100-8616",
+   "prompt": "8,616 to the nearest 100 is ?",
+   "answer": "8,600",
+   "model": {
+    "kind": "round",
+    "n": 8616,
+    "lo": 8600,
+    "hi": 8700
+   },
+   "hint": "8,616 is between 8,600 and 8,700. The next digit is 1: less than 5 rounds down.",
+   "group": "round-100"
+  },
+  {
+   "id": "r100-3810",
+   "prompt": "3,810 to the nearest 100 is ?",
+   "answer": "3,800",
+   "model": {
+    "kind": "round",
+    "n": 3810,
+    "lo": 3800,
+    "hi": 3900
+   },
+   "hint": "3,810 is between 3,800 and 3,900. The next digit is 1: less than 5 rounds down.",
+   "group": "round-100"
+  },
+  {
+   "id": "r100-7992",
+   "prompt": "7,992 to the nearest 100 is ?",
+   "answer": "8,000",
+   "model": {
+    "kind": "round",
+    "n": 7992,
+    "lo": 7900,
+    "hi": 8000
+   },
+   "hint": "7,992 is between 7,900 and 8,000. The next digit is 9: 5 or more rounds up.",
+   "group": "round-100"
+  },
+  {
+   "id": "r100-8810",
+   "prompt": "8,810 to the nearest 100 is ?",
+   "answer": "8,800",
+   "model": {
+    "kind": "round",
+    "n": 8810,
+    "lo": 8800,
+    "hi": 8900
+   },
+   "hint": "8,810 is between 8,800 and 8,900. The next digit is 1: less than 5 rounds down.",
+   "group": "round-100"
+  },
+  {
+   "id": "r1000-3850",
+   "prompt": "3,850 to the nearest 1,000 is ?",
+   "answer": "4,000",
+   "model": {
+    "kind": "round",
+    "n": 3850,
+    "lo": 3000,
+    "hi": 4000
+   },
+   "hint": "3,850 is between 3,000 and 4,000. The next digit is 8: 5 or more rounds up.",
+   "group": "round-1000"
+  },
+  {
+   "id": "r1000-7273",
+   "prompt": "7,273 to the nearest 1,000 is ?",
+   "answer": "7,000",
+   "model": {
+    "kind": "round",
+    "n": 7273,
+    "lo": 7000,
+    "hi": 8000
+   },
+   "hint": "7,273 is between 7,000 and 8,000. The next digit is 2: less than 5 rounds down.",
+   "group": "round-1000"
+  },
+  {
+   "id": "r1000-5832",
+   "prompt": "5,832 to the nearest 1,000 is ?",
+   "answer": "6,000",
+   "model": {
+    "kind": "round",
+    "n": 5832,
+    "lo": 5000,
+    "hi": 6000
+   },
+   "hint": "5,832 is between 5,000 and 6,000. The next digit is 8: 5 or more rounds up.",
+   "group": "round-1000"
+  },
+  {
+   "id": "r1000-1381",
+   "prompt": "1,381 to the nearest 1,000 is ?",
+   "answer": "1,000",
+   "model": {
+    "kind": "round",
+    "n": 1381,
+    "lo": 1000,
+    "hi": 2000
+   },
+   "hint": "1,381 is between 1,000 and 2,000. The next digit is 3: less than 5 rounds down.",
+   "group": "round-1000"
+  },
+  {
+   "id": "r1000-6136",
+   "prompt": "6,136 to the nearest 1,000 is ?",
+   "answer": "6,000",
+   "model": {
+    "kind": "round",
+    "n": 6136,
+    "lo": 6000,
+    "hi": 7000
+   },
+   "hint": "6,136 is between 6,000 and 7,000. The next digit is 1: less than 5 rounds down.",
+   "group": "round-1000"
+  },
+  {
+   "id": "r1000-9085",
+   "prompt": "9,085 to the nearest 1,000 is ?",
+   "answer": "9,000",
+   "model": {
+    "kind": "round",
+    "n": 9085,
+    "lo": 9000,
+    "hi": 10000
+   },
+   "hint": "9,085 is between 9,000 and 10,000. The next digit is 0: less than 5 rounds down.",
+   "group": "round-1000"
+  },
+  {
+   "id": "r1000-6235",
+   "prompt": "6,235 to the nearest 1,000 is ?",
+   "answer": "6,000",
+   "model": {
+    "kind": "round",
+    "n": 6235,
+    "lo": 6000,
+    "hi": 7000
+   },
+   "hint": "6,235 is between 6,000 and 7,000. The next digit is 2: less than 5 rounds down.",
+   "group": "round-1000"
+  },
+  {
+   "id": "r1000-5760",
+   "prompt": "5,760 to the nearest 1,000 is ?",
+   "answer": "6,000",
+   "model": {
+    "kind": "round",
+    "n": 5760,
+    "lo": 5000,
+    "hi": 6000
+   },
+   "hint": "5,760 is between 5,000 and 6,000. The next digit is 7: 5 or more rounds up.",
+   "group": "round-1000"
+  },
+  {
+   "id": "r1000-3565",
+   "prompt": "3,565 to the nearest 1,000 is ?",
+   "answer": "4,000",
+   "model": {
+    "kind": "round",
+    "n": 3565,
+    "lo": 3000,
+    "hi": 4000
+   },
+   "hint": "3,565 is between 3,000 and 4,000. The next digit is 5: 5 or more rounds up.",
+   "group": "round-1000"
+  },
+  {
+   "id": "r1000-5225",
+   "prompt": "5,225 to the nearest 1,000 is ?",
+   "answer": "5,000",
+   "model": {
+    "kind": "round",
+    "n": 5225,
+    "lo": 5000,
+    "hi": 6000
+   },
+   "hint": "5,225 is between 5,000 and 6,000. The next digit is 2: less than 5 rounds down.",
+   "group": "round-1000"
+  },
+  {
+   "id": "r1000-3148",
+   "prompt": "3,148 to the nearest 1,000 is ?",
+   "answer": "3,000",
+   "model": {
+    "kind": "round",
+    "n": 3148,
+    "lo": 3000,
+    "hi": 4000
+   },
+   "hint": "3,148 is between 3,000 and 4,000. The next digit is 1: less than 5 rounds down.",
+   "group": "round-1000"
+  },
+  {
+   "id": "r1000-8587",
+   "prompt": "8,587 to the nearest 1,000 is ?",
+   "answer": "9,000",
+   "model": {
+    "kind": "round",
+    "n": 8587,
+    "lo": 8000,
+    "hi": 9000
+   },
+   "hint": "8,587 is between 8,000 and 9,000. The next digit is 5: 5 or more rounds up.",
+   "group": "round-1000"
+  },
+  {
+   "id": "r1000-3512",
+   "prompt": "3,512 to the nearest 1,000 is ?",
+   "answer": "4,000",
+   "model": {
+    "kind": "round",
+    "n": 3512,
+    "lo": 3000,
+    "hi": 4000
+   },
+   "hint": "3,512 is between 3,000 and 4,000. The next digit is 5: 5 or more rounds up.",
+   "group": "round-1000"
+  },
+  {
+   "id": "r1000-6739",
+   "prompt": "6,739 to the nearest 1,000 is ?",
+   "answer": "7,000",
+   "model": {
+    "kind": "round",
+    "n": 6739,
+    "lo": 6000,
+    "hi": 7000
+   },
+   "hint": "6,739 is between 6,000 and 7,000. The next digit is 7: 5 or more rounds up.",
+   "group": "round-1000"
+  },
+  {
+   "id": "r1000-9857",
+   "prompt": "9,857 to the nearest 1,000 is ?",
+   "answer": "10,000",
+   "model": {
+    "kind": "round",
+    "n": 9857,
+    "lo": 9000,
+    "hi": 10000
+   },
+   "hint": "9,857 is between 9,000 and 10,000. The next digit is 8: 5 or more rounds up.",
+   "group": "round-1000"
+  },
+  {
+   "id": "r1000-5164",
+   "prompt": "5,164 to the nearest 1,000 is ?",
+   "answer": "5,000",
+   "model": {
+    "kind": "round",
+    "n": 5164,
+    "lo": 5000,
+    "hi": 6000
+   },
+   "hint": "5,164 is between 5,000 and 6,000. The next digit is 1: less than 5 rounds down.",
+   "group": "round-1000"
+  }
+ ],
+ "recallMs": 6000
+}

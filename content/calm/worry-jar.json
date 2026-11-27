@@ -1,0 +1,15 @@
+{
+  "bodies": ["#a98bff", "#7ed957", "#5ec8f2", "#ffb347", "#ff8fb8"],
+  "pipCritter": { "color": "#ff9cc1", "line": "What if my gills get tangled?" },
+  "lines": {
+    "start": "Let's make your worry into a worry critter. Pick a color.",
+    "draw": "Give it a face and some hair. Anything you like.",
+    "say": "What does your critter say? Tap the microphone and tell me.",
+    "sayWrite": "What does your critter say? Tell me, or write it.",
+    "dropped": "Burp! The jar has it. I will keep it safe.",
+    "tellGrownUp": "Now go and tell a grown-up about your worry critter.",
+    "worryTime": "It will wait in the jar until worry time.",
+    "draw-fun": "Want to draw something you like?",
+    "closed": "The jar is closed. Worries wait here until worry time with a grown-up."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "thermometer": [
+    { "fear": 1, "icon": "〰️", "name": "a tiny ripple" },
+    { "fear": 2, "icon": "🌊", "name": "a little wave" },
+    { "fear": 3, "icon": "🌊🌊", "name": "a middle wave" },
+    { "fear": 4, "icon": "🌊🌊🌊", "name": "a big wave" },
+    { "fear": 5, "icon": "🌊🌊🌊🌊", "name": "the biggest wave" }
+  ],
+  "pictures": ["🐶", "🐱", "🌑", "🛁", "🏫", "🧑‍⚕️", "🐝", "🏊", "🗣️", "🛏️", "🎉", "🚪", "🍽️", "🚗", "✂️", "💉", "🦷", "🎤", "🧑‍🤝‍🧑", "⛈️"],
+  "lines": {
+    "empty": "A grown-up can help you build a brave reef. You pick the steps together.",
+    "rate": "How big does this one feel?",
+    "lighthouse": "The lighthouse is your goal. Pip climbs one step at a time."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "axolotl-academy",
+  "private": true,
+  "license": "BSD-3-Clause",
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "check": "tsc --noEmit && vitest run",
+    "decks": "vite-node tools/make-decks.ts",
+    "pbn": "vite-node tools/make-pbn.ts --",
+    "ingest": "vite-node tools/ingest-book.ts --",
+    "library": "vite-node tools/make-library.ts",
+    "deploy": "node tools/deploy.mjs",
+    "publish-source": "node tools/publish-source.mjs",
+    "phonics": "vite-node tools/make-phonics.ts",
+    "draft-story": "vite-node tools/ai/draft-story.ts",
+    "spelling": "vite-node tools/make-spelling.ts",
+    "decodables": "vite-node tools/make-decodables.ts"
+  },
+  "dependencies": {
+    "@capacitor-community/text-to-speech": "4.1.1",
+    "@capacitor/android": "6.2.1",
+    "@capacitor/core": "6.2.1",
+    "@capacitor/haptics": "6.0.2",
+    "idb-keyval": "^6.2.2",
+    "matter-js": "^0.20.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "6.2.1",
+    "@types/matter-js": "^0.19.8",
+    "@types/node": "^18.19.130",
+    "@types/react": "^18.3.31",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "fake-indexeddb": "^6.2.5",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.21",
+    "vite-plugin-pwa": "^0.21.2",
+    "vitest": "^2.1.9"
+  },
+  "overrides": {
+    "workbox-build": {
+      "glob": "10.4.5",
+      "@rollup/plugin-terser": "0.4.4"
+    }
+  }
+}

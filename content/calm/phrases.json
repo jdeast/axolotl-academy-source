@@ -1,0 +1,29 @@
+{
+  "phrases": [
+    { "id": "hard-things", "icon": "💪", "text": "I can do hard things." },
+    { "id": "pip-scared", "icon": "🦎", "text": "Pip is scared and does it anyway." },
+    { "id": "small-step", "icon": "👣", "text": "One small step. I can do one small step." },
+    { "id": "brave-scared", "icon": "🦁", "text": "Brave means I feel scared and I try." },
+    { "id": "wave", "icon": "🌊", "text": "Feelings are like waves. I can ride this one." }
+  ],
+  "guesses": [
+    { "id": "bad", "icon": "😱", "text": "Something bad will happen" },
+    { "id": "hard", "icon": "😬", "text": "It will be hard" },
+    { "id": "ok", "icon": "🙂", "text": "It will be okay" },
+    { "id": "unsure", "icon": "🤷", "text": "I don't know" }
+  ],
+  "outcomes": [
+    { "id": "hard", "icon": "😬", "text": "It was hard, and I did it" },
+    { "id": "ok", "icon": "🙂", "text": "It was okay" },
+    { "id": "fun", "icon": "🤩", "text": "It was fun" },
+    { "id": "not-yet", "icon": "🐢", "text": "I tried part of it" }
+  ],
+  "lines": {
+    "phrase": "Say your brave words with me.",
+    "guess": "What do you think will happen?",
+    "go": "Go and do your brave step. Come back and tap me when you are done.",
+    "back": "You came back! What happened?",
+    "fearNow": "How big does it feel now?",
+    "cheer": "You tried! That is brave. A new star for the cove."
+  }
+}

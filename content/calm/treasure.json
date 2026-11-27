@@ -1,0 +1,18 @@
+{
+  "start": "Treasure look! Find things in the room around you. Tap a shell for each one you find.",
+  "end": "You found all the treasure. Your eyes and ears were busy and brave.",
+  "cards": [
+    { "id": "blue", "sense": "see", "icon": "🔵", "max": 5, "say": "Find {n} blue things." },
+    { "id": "round", "sense": "see", "icon": "⚪", "max": 5, "say": "Find {n} round things." },
+    { "id": "green", "sense": "see", "icon": "🟢", "max": 5, "say": "Find {n} green things." },
+    { "id": "tiny", "sense": "see", "icon": "🐜", "max": 4, "say": "Find {n} tiny things." },
+    { "id": "sounds", "sense": "hear", "icon": "👂", "max": 3, "say": "Be very quiet. Listen for {n} sounds." },
+    { "id": "far-sound", "sense": "hear", "icon": "📢", "max": 2, "say": "Listen for {n} sounds far away." },
+    { "id": "soft", "sense": "touch", "icon": "🧸", "max": 3, "say": "Touch {n} soft things." },
+    { "id": "cold", "sense": "touch", "icon": "🧊", "max": 2, "say": "Touch {n} cool or smooth things." },
+    { "id": "bumpy", "sense": "touch", "icon": "🪨", "max": 3, "say": "Touch {n} bumpy things." },
+    { "id": "smell", "sense": "smell", "icon": "👃", "max": 2, "say": "Sniff for {n} smells. Your sleeve counts!" },
+    { "id": "feet", "sense": "body", "icon": "🦶", "max": 1, "say": "Feel your feet on the floor. Wiggle your toes {n} time." },
+    { "id": "breath", "sense": "body", "icon": "🫁", "max": 1, "say": "Feel {n} slow breath go in and out." }
+  ]
+}

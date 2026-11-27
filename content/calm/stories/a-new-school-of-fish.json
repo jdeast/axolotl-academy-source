@@ -1,0 +1,15 @@
+{
+  "id": "a-new-school-of-fish",
+  "title": "Pip and the New School of Fish",
+  "icon": "🐠",
+  "fearBefore": 3,
+  "fearAfter": 2,
+  "pages": [
+    { "beat": "setup", "scene": "open", "props": ["🐠", "🐟", "🐠"], "text": "A new school of fish swam by. They were playing bubble tag, and they looked like they were having so much fun." },
+    { "beat": "scared", "scene": "open", "props": ["🐠", "🐟", "🐠"], "pipScared": true, "text": "Pip wanted to play too. But Pip's cheeks got hot and Pip's knees went wobble. \"What if they say no? What if they laugh?\"" },
+    { "beat": "step", "scene": "open", "props": ["🐠", "🐟"], "pipScared": true, "text": "Pip picked a small step: just say hi. Pip's voice came out wobbly and quiet. \"Hi. I'm Pip.\"" },
+    { "beat": "happened", "scene": "reef", "props": ["🐠"], "text": "Two of the fish swam away. That felt a bit sad. But one little orange fish swam back and said, \"Hi Pip! I'm Fin. Want to be on my team?\"" },
+    { "beat": "happened", "scene": "reef", "props": ["🐠", "🫧", "🫧"], "text": "Pip and Fin played bubble tag until the sun went low. Pip got tagged, and Pip tagged Fin back!" },
+    { "beat": "after", "scene": "night", "props": ["🐠", "⭐"], "text": "Saying hi still felt wobbly to Pip. But now Pip knew something new: Pip could feel wobbly and say hi anyway." }
+  ]
+}

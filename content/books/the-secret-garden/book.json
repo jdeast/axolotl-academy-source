@@ -1,0 +1,120 @@
+{
+  "id": "the-secret-garden",
+  "level": 6,
+  "license": "PD-US",
+  "attribution": "Frances Hodgson Burnett (1911)",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/113",
+  "title": "The Secret Garden",
+  "author": "Frances Hodgson Burnett",
+  "format": "chapters",
+  "chapters": [
+    {
+      "title": "CHAPTER I. THERE IS NO ONE LEFT",
+      "file": "ch-01.json"
+    },
+    {
+      "title": "CHAPTER II. MISTRESS MARY QUITE CONTRARY",
+      "file": "ch-02.json"
+    },
+    {
+      "title": "CHAPTER III. ACROSS THE MOOR",
+      "file": "ch-03.json"
+    },
+    {
+      "title": "CHAPTER IV. MARTHA",
+      "file": "ch-04.json"
+    },
+    {
+      "title": "CHAPTER V. THE CRY IN THE CORRIDOR",
+      "file": "ch-05.json"
+    },
+    {
+      "title": "CHAPTER VI. “THERE WAS SOMEONE CRYING—THERE WAS!”",
+      "file": "ch-06.json"
+    },
+    {
+      "title": "CHAPTER VII. THE KEY TO THE GARDEN",
+      "file": "ch-07.json"
+    },
+    {
+      "title": "CHAPTER VIII. THE ROBIN WHO SHOWED THE WAY",
+      "file": "ch-08.json"
+    },
+    {
+      "title": "CHAPTER IX. THE STRANGEST HOUSE ANYONE EVER LIVED IN",
+      "file": "ch-09.json"
+    },
+    {
+      "title": "CHAPTER X. DICKON",
+      "file": "ch-10.json"
+    },
+    {
+      "title": "CHAPTER XI. THE NEST OF THE MISSEL THRUSH",
+      "file": "ch-11.json"
+    },
+    {
+      "title": "CHAPTER XII. “MIGHT I HAVE A BIT OF EARTH?”",
+      "file": "ch-12.json"
+    },
+    {
+      "title": "CHAPTER XIII. “I AM COLIN”",
+      "file": "ch-13.json"
+    },
+    {
+      "title": "CHAPTER XIV. A YOUNG RAJAH",
+      "file": "ch-14.json"
+    },
+    {
+      "title": "CHAPTER XV. NEST BUILDING",
+      "file": "ch-15.json"
+    },
+    {
+      "title": "CHAPTER XVI. “I WON’T!” SAID MARY",
+      "file": "ch-16.json"
+    },
+    {
+      "title": "CHAPTER XVII. A TANTRUM",
+      "file": "ch-17.json"
+    },
+    {
+      "title": "CHAPTER XVIII. “THA’ MUNNOT WASTE NO TIME”",
+      "file": "ch-18.json"
+    },
+    {
+      "title": "CHAPTER XIX. “IT HAS COME!”",
+      "file": "ch-19.json"
+    },
+    {
+      "title": "CHAPTER XX. “I SHALL LIVE FOREVER—AND EVER—AND EVER!”",
+      "file": "ch-20.json"
+    },
+    {
+      "title": "CHAPTER XXI. BEN WEATHERSTAFF",
+      "file": "ch-21.json"
+    },
+    {
+      "title": "CHAPTER XXII. WHEN THE SUN WENT DOWN",
+      "file": "ch-22.json"
+    },
+    {
+      "title": "CHAPTER XXIII. MAGIC",
+      "file": "ch-23.json"
+    },
+    {
+      "title": "CHAPTER XXIV. “LET THEM LAUGH”",
+      "file": "ch-24.json"
+    },
+    {
+      "title": "CHAPTER XXV. THE CURTAIN",
+      "file": "ch-25.json"
+    },
+    {
+      "title": "CHAPTER XXVI. “IT’S MOTHER!”",
+      "file": "ch-26.json"
+    },
+    {
+      "title": "CHAPTER XXVII. IN THE GARDEN",
+      "file": "ch-27.json"
+    }
+  ]
+}

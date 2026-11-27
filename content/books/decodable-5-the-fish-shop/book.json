@@ -1,0 +1,50 @@
+{
+  "id": "decodable-5-the-fish-shop",
+  "title": "The Fish Shop",
+  "author": "Axolotl Academy",
+  "level": 1,
+  "license": "CC0-1.0",
+  "attribution": "Written and drawn for Axolotl Academy",
+  "sourceUrl": "https://github.com/jdeast/axolotl-academy-source",
+  "format": "picture",
+  "pages": [
+    {
+      "text": "Pip and Mum went to the fish shop.",
+      "image": "page-01.svg"
+    },
+    {
+      "text": "The fish shop had lots of fish.",
+      "image": "page-02.svg"
+    },
+    {
+      "text": "Pip got fish and chips.",
+      "image": "page-03.svg"
+    },
+    {
+      "text": "Then a duck said, Quack!",
+      "image": "page-04.svg"
+    },
+    {
+      "text": "The duck had a chip. Pip had a chip.",
+      "image": "page-05.svg"
+    },
+    {
+      "text": "Pip shut the box.",
+      "image": "page-06.svg"
+    },
+    {
+      "text": "Yum! That was the best lunch.",
+      "image": "page-07.svg"
+    }
+  ],
+  "decodable": {
+    "group": "ck-sh-ch-th",
+    "tricky": [
+      "the",
+      "to",
+      "said",
+      "was",
+      "of"
+    ]
+  }
+}

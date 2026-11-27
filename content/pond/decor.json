@@ -1,0 +1,14 @@
+{
+  "decor": [
+    { "id": "seaweed-green", "name": "Seaweed", "kind": "seaweed", "color": "#4caf7a", "accent": "#2e8a5a", "price": 3 },
+    { "id": "seaweed-red", "name": "Red Seaweed", "kind": "seaweed", "color": "#e0607e", "accent": "#b8435f", "price": 4 },
+    { "id": "rock-round", "name": "Round Rock", "kind": "rock", "color": "#9aa5b1", "accent": "#77828e", "price": 2 },
+    { "id": "shell-pink", "name": "Shell", "kind": "shell", "color": "#ffc4d6", "accent": "#e89ab3", "price": 3 },
+    { "id": "starfish", "name": "Starfish", "kind": "starfish", "color": "#ff9f5a", "accent": "#e07a33", "price": 4 },
+    { "id": "coral-purple", "name": "Coral", "kind": "coral", "color": "#b388ff", "accent": "#8a5fe0", "price": 5 },
+    { "id": "lantern", "name": "Lantern", "kind": "lantern", "color": "#ffd166", "accent": "#d9a531", "price": 6 },
+    { "id": "bubbler", "name": "Bubble Stone", "kind": "bubbler", "color": "#ffffff", "accent": "#8d99a6", "price": 6 },
+    { "id": "chest", "name": "Treasure Chest", "kind": "chest", "color": "#b07a45", "accent": "#ffd166", "price": 8 },
+    { "id": "castle", "name": "Sand Castle", "kind": "castle", "color": "#f2d49b", "accent": "#d4b06f", "price": 10 }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "decodable-3-the-red-hen",
+  "title": "The Red Hen",
+  "author": "Axolotl Academy",
+  "level": 1,
+  "license": "CC0-1.0",
+  "attribution": "Written and drawn for Axolotl Academy",
+  "sourceUrl": "https://github.com/jdeast/axolotl-academy-source",
+  "format": "picture",
+  "pages": [
+    {
+      "text": "A red hen sat in a hut.",
+      "image": "page-01.svg"
+    },
+    {
+      "text": "The hen had a big bun.",
+      "image": "page-02.svg"
+    },
+    {
+      "text": "Pip ran up to the hut.",
+      "image": "page-03.svg"
+    },
+    {
+      "text": "Can I get a bit, hen?",
+      "image": "page-04.svg"
+    },
+    {
+      "text": "The hen got up. The hen ran and ran!",
+      "image": "page-05.svg"
+    },
+    {
+      "text": "Pip and the hen had the bun in the sun.",
+      "image": "page-06.svg"
+    },
+    {
+      "text": "Mm! A hot bun!",
+      "image": "page-07.svg"
+    }
+  ],
+  "decodable": {
+    "group": "eurhb",
+    "tricky": [
+      "the",
+      "I",
+      "to"
+    ]
+  }
+}

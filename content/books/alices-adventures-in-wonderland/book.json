@@ -1,0 +1,60 @@
+{
+  "id": "alices-adventures-in-wonderland",
+  "level": 6,
+  "license": "PD-US",
+  "attribution": "Lewis Carroll (1865)",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/11",
+  "title": "Alice's Adventures in Wonderland",
+  "author": "Lewis Carroll",
+  "format": "chapters",
+  "chapters": [
+    {
+      "title": "CHAPTER I. Down the Rabbit-Hole",
+      "file": "ch-01.json"
+    },
+    {
+      "title": "CHAPTER II. The Pool of Tears",
+      "file": "ch-02.json"
+    },
+    {
+      "title": "CHAPTER III. A Caucus-Race and a Long Tale",
+      "file": "ch-03.json"
+    },
+    {
+      "title": "CHAPTER IV. The Rabbit Sends in a Little Bill",
+      "file": "ch-04.json"
+    },
+    {
+      "title": "CHAPTER V. Advice from a Caterpillar",
+      "file": "ch-05.json"
+    },
+    {
+      "title": "CHAPTER VI. Pig and Pepper",
+      "file": "ch-06.json"
+    },
+    {
+      "title": "CHAPTER VII. A Mad Tea-Party",
+      "file": "ch-07.json"
+    },
+    {
+      "title": "CHAPTER VIII. The Queen’s Croquet-Ground",
+      "file": "ch-08.json"
+    },
+    {
+      "title": "CHAPTER IX. The Mock Turtle’s Story",
+      "file": "ch-09.json"
+    },
+    {
+      "title": "CHAPTER X. The Lobster Quadrille",
+      "file": "ch-10.json"
+    },
+    {
+      "title": "CHAPTER XI. Who Stole the Tarts?",
+      "file": "ch-11.json"
+    },
+    {
+      "title": "CHAPTER XII. Alice’s Evidence",
+      "file": "ch-12.json"
+    }
+  ]
+}

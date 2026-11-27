@@ -1,0 +1,228 @@
+/* Emoji are drawn by a bundled font (Fluent Emoji 3D, MIT; built by tools/make-emoji-font.py) so they look the same,
+   illustrated, on every device. unicode-range keeps ordinary text away from it. */
+@font-face {
+  font-family: 'AA Emoji';
+  src: url('./assets/emoji.ttf') format('truetype');
+  unicode-range: U+200D, U+FE0F, U+2190-2BFF, U+1F000-1FAFF;
+  font-display: block;
+  /* The 3D art has soft edges; a little larger reads like a normal emoji at the same font size. */
+  size-adjust: 125%;
+}
+
+/* Theme variables: the axolotl skin's palette as a first-paint default. applySkin() (src/platform/skins.ts) overrides them. */
+:root {
+  --bg: #1b3a5c;
+  --bg-2: #24507a;
+  --surface: #ffffff;
+  --ink: #1d2b3a;
+  --ink-on-bg: #f4fbff;
+  --accent: #ff8fb8;
+  --radius: 24px;
+  font-family: 'AA Emoji', system-ui, 'Segoe UI', Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: linear-gradient(160deg, var(--bg), var(--bg-2));
+  color: var(--ink-on-bg);
+  overscroll-behavior: none;
+  user-select: none;
+  touch-action: manipulation;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  border: none;
+  cursor: pointer;
+}
+
+.screen {
+  min-height: 100%;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.screen.center {
+  align-items: center;
+  justify-content: center;
+}
+
+.bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.pill {
+  min-height: 56px;
+  padding: 0 22px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  font-size: 1.15rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+}
+
+.pill.big {
+  font-size: 1.5rem;
+  background: var(--accent);
+  color: var(--ink);
+}
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 16px;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.tile {
+  aspect-ratio: 1;
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 1.1rem;
+  font-weight: 700;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.18);
+}
+
+.tile:active:not(:disabled) {
+  transform: translateY(4px);
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.18);
+}
+
+.tile:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.tile-icon {
+  font-size: 4.4rem;
+  line-height: 1;
+  filter: drop-shadow(0 4px 3px rgba(0, 0, 0, 0.12));
+}
+
+/* Each tile gets its own soft tint so a row of choices reads as colorful, not a grid of white boxes. */
+.tiles:not(.picker) .tile:nth-child(6n + 1) { background: linear-gradient(160deg, #ffffff 35%, #d8ecff); }
+.tiles:not(.picker) .tile:nth-child(6n + 2) { background: linear-gradient(160deg, #ffffff 35%, #ffe0ec); }
+.tiles:not(.picker) .tile:nth-child(6n + 3) { background: linear-gradient(160deg, #ffffff 35%, #dff7d8); }
+.tiles:not(.picker) .tile:nth-child(6n + 4) { background: linear-gradient(160deg, #ffffff 35%, #fff1c9); }
+.tiles:not(.picker) .tile:nth-child(6n + 5) { background: linear-gradient(160deg, #ffffff 35%, #eadfff); }
+.tiles:not(.picker) .tile:nth-child(6n + 6) { background: linear-gradient(160deg, #ffffff 35%, #d3f4f1); }
+
+/* Profile picker: a few big tiles, centered. */
+.tiles.picker {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.tiles.picker .tile {
+  width: min(220px, 40vw);
+  font-size: 1.4rem;
+}
+
+.tiles.picker .tile-icon {
+  font-size: 4.5rem;
+}
+
+.corner {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+}
+
+/* Pip hosts the home screen from the corner. */
+.home-pip {
+  position: fixed;
+  right: 12px;
+  bottom: 12px;
+  width: min(28vw, 200px);
+  aspect-ratio: 140 / 110;
+}
+
+.home-right {
+  display: flex;
+  gap: 10px;
+}
+
+/* Arcade limit (G-04) */
+.arcade-limit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  max-width: 560px;
+  text-align: center;
+}
+
+.arcade-limit.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  max-width: none;
+  justify-content: center;
+  padding: 24px;
+  background: linear-gradient(160deg, var(--bg), var(--bg-2));
+}
+
+.arcade-pip {
+  width: min(60vw, 260px);
+  aspect-ratio: 140 / 110;
+}
+
+.arcade-say {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.arcade-actions {
+  display: flex;
+  gap: 16px;
+}
+
+.arcade-warn {
+  position: fixed;
+  left: 16px;
+  bottom: 16px;
+  z-index: 150;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 1.6rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* The axolotl avatar is an inline drawing sized like an emoji. */
+.avatar-axolotl {
+  display: inline-block;
+  width: 1.5em;
+  height: 1em;
+  vertical-align: -0.12em;
+}

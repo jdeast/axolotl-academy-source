@@ -1,0 +1,8 @@
+{
+  "welcome": "This is the cove. Tap me to breathe with me.",
+  "breathe": {
+    "start": "Press and hold to breathe in. Let go to breathe out.",
+    "done": "You made a new light for the cove.",
+    "again": "Want one more round?"
+  }
+}

@@ -1,0 +1,384 @@
+.ss {
+  background: linear-gradient(#bfe9ff, #8fd3f4 55%, #f3dfae 55%, #ead19a);
+  color: var(--ink);
+  gap: 18px;
+}
+
+.ss .pill {
+  background: #ffffffcc;
+  color: var(--ink);
+}
+
+.ss .pill.big {
+  background: var(--accent);
+}
+
+.ss-pip {
+  position: relative;
+  width: min(48vw, 260px);
+  aspect-ratio: 140 / 100;
+}
+
+.ss-big {
+  margin: 0;
+  font-size: 3.4rem;
+}
+
+.ss-row {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.ss-go {
+  min-width: 140px;
+  min-height: 84px;
+  font-size: 2.6rem;
+  justify-content: center;
+}
+
+.ss-shells {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  max-width: 640px;
+}
+
+.ss-shell {
+  width: 52px;
+  height: 52px;
+  border-radius: 50% 50% 46% 46%;
+  background: #ffffff66;
+  border: 3px dashed #ffffffaa;
+  display: grid;
+  place-items: center;
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.ss-shell.met {
+  background: #fff3e3;
+  border-style: solid;
+  border-color: #ffc2a8;
+}
+
+.ss-shell.known {
+  background: #ffd9c4;
+  border-style: solid;
+  border-color: #e8967a;
+}
+
+.ss-play {
+  justify-content: space-evenly;
+}
+
+.ss-top {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+}
+
+.ss-play {
+  position: relative;
+  align-items: center;
+}
+
+.ss-listen {
+  width: min(40vw, 26vh, 200px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #fff;
+  font-size: min(18vw, 12vh, 96px);
+  box-shadow: 0 8px 0 rgba(0, 0, 0, 0.12);
+}
+
+.ss-meet {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.ss-trace {
+  width: min(70vw, 42vh, 360px);
+  aspect-ratio: 1;
+  background: #fff;
+  border-radius: 28px;
+  touch-action: none;
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.12);
+}
+
+.ss-trace.done {
+  outline: 6px solid #7ed957;
+}
+
+.ss-letter {
+  margin: 0;
+  color: var(--ink);
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.12);
+  font-size: min(30vw, 22vh, 200px);
+  font-weight: 800;
+  line-height: 1;
+  background: #fff;
+  border-radius: 28px;
+  padding: 10px 40px 20px;
+}
+
+.ss-skip {
+  font-size: 1.3rem;
+}
+
+.ss-choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(110px, 1fr));
+  gap: 16px;
+  width: min(92vw, 560px);
+  margin-inline: auto;
+}
+
+.ss-choices.n3 {
+  grid-template-columns: repeat(3, minmax(90px, 1fr));
+}
+
+.ss-choices.n4 {
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+}
+
+.ss-choices.n5 {
+  grid-template-columns: repeat(5, minmax(56px, 1fr));
+  width: min(96vw, 680px);
+  gap: 10px;
+}
+
+.ss-choice {
+  min-height: 110px;
+  border-radius: 28px;
+  background: #fff;
+  color: var(--ink);
+  font-size: 3.4rem;
+  font-weight: 800;
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.14);
+  touch-action: manipulation;
+}
+
+.ss-choice:active {
+  transform: translateY(3px);
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.14);
+}
+
+.ss-choice.show {
+  outline: 6px solid #7ed957;
+}
+
+.ss-choice.dim {
+  opacity: 0.35;
+}
+
+.ss-choice.ok {
+  background: #dcf7cf;
+}
+
+.ss-dunno {
+  background: #eef2f7;
+  font-size: 2.6rem;
+}
+
+.ss-summary {
+  font-size: 2rem;
+  text-align: center;
+}
+
+.ss-summary p {
+  margin: 6px 0;
+}
+
+.ss-pearls {
+  font-weight: 800;
+}
+
+/* Word games (T-03) */
+.ss-go-words {
+  background: #ffd166;
+}
+
+.ss-word {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.ss-tiles,
+.ss-tray,
+.ss-boxes {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.ss-tile {
+  min-width: 84px;
+  height: 96px;
+  padding: 0 14px;
+  border-radius: 20px;
+  background: #fff;
+  color: var(--ink);
+  font-size: 3rem;
+  font-weight: 800;
+  box-shadow: 0 6px 0 #d9c38f;
+  touch-action: none;
+  user-select: none;
+  position: relative;
+  z-index: 1;
+}
+
+.ss-tile.lit {
+  background: #ffe9a8;
+  transform: translateY(-6px);
+}
+
+.ss-slide {
+  width: 100%;
+  min-width: 260px;
+  height: 64px;
+  border-radius: 32px;
+  background: #ffffffaa;
+  border: 3px dashed #fff;
+  display: flex;
+  align-items: center;
+  padding-left: 12px;
+  font-size: 2rem;
+  touch-action: none;
+}
+
+.ss-pics {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.ss-pic {
+  width: min(28vw, 150px);
+  aspect-ratio: 1;
+  border-radius: 28px;
+  background: #fff;
+  font-size: min(16vw, 84px);
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.14);
+}
+
+.ss-pic.show {
+  outline: 6px solid #7ed957;
+}
+
+.ss-pic.dim {
+  opacity: 0.35;
+}
+
+.ss-pic.ok {
+  background: #dcf7cf;
+}
+
+.ss-picture {
+  width: min(44vw, 28vh, 220px);
+  aspect-ratio: 1;
+  border-radius: 32px;
+  background: #fff;
+  font-size: min(26vw, 16vh, 130px);
+  box-shadow: 0 8px 0 rgba(0, 0, 0, 0.12);
+}
+
+.ss-box {
+  min-width: 88px;
+  height: 104px;
+  border-radius: 20px;
+  border: 4px dashed #c9a85c;
+  background: #fff8e6;
+  color: var(--ink);
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+.ss-box.full {
+  border-style: solid;
+  background: #fff;
+}
+
+.ss-boxes.ok .ss-box {
+  border-color: #7ed957;
+  background: #dcf7cf;
+}
+
+.ss-boxes.model .ss-box.full {
+  border-color: #ffd166;
+}
+
+/* Tricky words and with a grown-up (T-05) */
+.ss-go-tricky {
+  background: #ffb3c7;
+}
+
+.ss-go-grownup {
+  background: #bfe3a8;
+}
+
+.ss-tile.odd {
+  background: #ffe3ec;
+  box-shadow: 0 6px 0 #f3a3bd;
+}
+
+.ss-heart {
+  position: absolute;
+  top: -14px;
+  right: -8px;
+  font-size: 1.6rem;
+  color: #e85d8a;
+}
+
+.ss-choice-word {
+  font-size: 2.4rem;
+}
+
+.ss-read .ss-tile {
+  display: grid;
+  place-items: center;
+  font-size: 3.6rem;
+  height: 120px;
+  min-width: 96px;
+}
+
+.ss-read.ok .ss-tile {
+  background: #dcf7cf;
+}
+
+.ss-grownup-tag {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.ss-judge {
+  display: flex;
+  gap: 24px;
+}
+
+.ss-judge .ss-choice {
+  width: 130px;
+}
+
+.ss-right {
+  background: #dcf7cf;
+}
+
+.ss-notyet {
+  background: #fff0c9;
+}
+
+.ss-grownup-help {
+  margin: 0;
+  max-width: 520px;
+  text-align: center;
+  font-size: 0.95rem;
+  opacity: 0.8;
+}

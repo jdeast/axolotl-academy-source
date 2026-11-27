@@ -1,0 +1,203 @@
+.dash {
+  max-width: 820px;
+}
+
+.dash-detail {
+  position: sticky;
+  bottom: 0;
+  padding: 10px;
+  border-radius: 12px;
+  background: var(--bg);
+  margin: 0;
+  min-height: 1.4em;
+  font-weight: 600;
+  text-align: center;
+}
+
+.dash-legend {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  font-size: 0.95rem;
+}
+
+.dash-legend li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dash-legend i {
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+}
+
+/* 11 × 11 times grid with axis labels; cells keep a 2px surface gap. */
+.dash-heat {
+  display: grid;
+  grid-template-columns: 1.6em repeat(11, 1fr);
+  gap: 2px;
+  width: 100%;
+  max-width: 520px;
+}
+
+.dash-axis {
+  font-size: 0.8rem;
+  color: var(--ink);
+  opacity: 0.7;
+  display: grid;
+  place-items: center;
+}
+
+.dash-cell {
+  aspect-ratio: 1;
+  border-radius: 4px;
+  min-width: 0;
+  padding: 0;
+}
+
+.dash-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dash-bar-row {
+  display: grid;
+  grid-template-columns: 7.5em 1fr;
+  align-items: center;
+  gap: 10px;
+}
+
+.dash-bar-label {
+  font-size: 0.9rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dash-bar {
+  display: flex;
+  gap: 2px;
+  height: 22px;
+}
+
+.dash-bar button {
+  min-width: 6px;
+  padding: 0;
+  border-radius: 0;
+}
+
+.dash-bar button:first-child {
+  border-radius: 4px 0 0 4px;
+}
+
+.dash-bar button:last-child {
+  border-radius: 0 4px 4px 0;
+}
+
+.dash-bar button:only-child {
+  border-radius: 4px;
+}
+
+.dash-sparks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.dash-spark {
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+  gap: 2px 10px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  background: #f4f6f8;
+  min-height: 56px;
+  text-align: left;
+}
+
+.dash-spark-label {
+  grid-column: 1 / -1;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.dash-spark polyline {
+  fill: none;
+  stroke: #3987e5;
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.dash-spark circle {
+  fill: #3987e5;
+  stroke: #f4f6f8;
+  stroke-width: 2;
+}
+
+.dash-spark .dash-base {
+  stroke: #d5dbe1;
+  stroke-width: 1;
+}
+
+.dash-spark-value {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.dash-table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.dash-table th,
+.dash-table td {
+  text-align: left;
+  padding: 8px 6px;
+  border-bottom: 1px solid #e3e8ed;
+}
+
+.dash-table th {
+  font-weight: 700;
+  opacity: 0.75;
+}
+
+.dash-tabs button {
+  color: var(--ink);
+}
+
+.dash-tabs button[aria-selected='true'] {
+  background: var(--accent);
+  color: var(--ink);
+}
+
+/* Sound Shore: sound by sound (T-06) */
+.dash-sounds {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(56px, 1fr));
+  gap: 6px;
+}
+
+.dash-sound {
+  min-height: 56px;
+  border-radius: 10px;
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #1b2733;
+}
+
+.dash-sound.dark {
+  color: #fff;
+}
+
+.dash-letters {
+  font-size: 1.3rem;
+  font-weight: 800;
+}

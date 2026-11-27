@@ -1,0 +1,19 @@
+{
+  "start": "Wiggle with Pip! Copy what Pip does.",
+  "end": "Now float, slow and still, like a jellyfish resting in the water. Lovely.",
+  "moveMs": 12000,
+  "floatMs": 14000,
+  "moves": [
+    { "id": "jelly", "icon": "🪼", "anim": "wobble", "say": "Jellyfish wobble! Wobble your arms and legs, all loose and wiggly." },
+    { "id": "crab", "icon": "🦀", "anim": "sideways", "say": "Crab walk! Step sideways, pinch, pinch, pinch." },
+    { "id": "seaweed", "icon": "🌿", "anim": "sway", "say": "Seaweed sway! Arms up high, sway side to side." },
+    { "id": "fish", "icon": "🐟", "anim": "dart", "say": "Fish dart! Zip forward, zip back, quick little fins." },
+    { "id": "octopus", "icon": "🐙", "anim": "wobble", "say": "Octopus arms! Wave all eight arms. Well, two will do." },
+    { "id": "dolphin", "icon": "🐬", "anim": "hop", "say": "Dolphin jumps! Bounce up and splash down." }
+  ],
+  "routines": [
+    ["jelly", "crab", "seaweed", "fish"],
+    ["octopus", "dolphin", "crab", "seaweed"],
+    ["fish", "jelly", "dolphin", "octopus"]
+  ]
+}

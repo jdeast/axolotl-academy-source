@@ -1,0 +1,208 @@
+{
+  "id": "black-beauty",
+  "level": 6,
+  "license": "PD-US",
+  "attribution": "Anna Sewell (1877)",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/271",
+  "title": "Black Beauty",
+  "author": "Anna Sewell",
+  "format": "chapters",
+  "chapters": [
+    {
+      "title": "01 My Early Home",
+      "file": "ch-01.json"
+    },
+    {
+      "title": "02 The Hunt",
+      "file": "ch-02.json"
+    },
+    {
+      "title": "03 My Breaking In",
+      "file": "ch-03.json"
+    },
+    {
+      "title": "04 Birtwick Park",
+      "file": "ch-04.json"
+    },
+    {
+      "title": "05 A Fair Start",
+      "file": "ch-05.json"
+    },
+    {
+      "title": "06 Liberty",
+      "file": "ch-06.json"
+    },
+    {
+      "title": "07 Ginger",
+      "file": "ch-07.json"
+    },
+    {
+      "title": "08 Ginger's Story Continued",
+      "file": "ch-08.json"
+    },
+    {
+      "title": "09 Merrylegs",
+      "file": "ch-09.json"
+    },
+    {
+      "title": "10 A Talk in the Orchard",
+      "file": "ch-10.json"
+    },
+    {
+      "title": "11 Plain Speaking",
+      "file": "ch-11.json"
+    },
+    {
+      "title": "12 A Stormy Day",
+      "file": "ch-12.json"
+    },
+    {
+      "title": "13 The Devil's Trade Mark",
+      "file": "ch-13.json"
+    },
+    {
+      "title": "14 James Howard",
+      "file": "ch-14.json"
+    },
+    {
+      "title": "15 The Old Hostler",
+      "file": "ch-15.json"
+    },
+    {
+      "title": "16 The Fire",
+      "file": "ch-16.json"
+    },
+    {
+      "title": "17 John Manly's Talk",
+      "file": "ch-17.json"
+    },
+    {
+      "title": "18 Going for the Doctor",
+      "file": "ch-18.json"
+    },
+    {
+      "title": "19 Only Ignorance",
+      "file": "ch-19.json"
+    },
+    {
+      "title": "20 Joe Green",
+      "file": "ch-20.json"
+    },
+    {
+      "title": "21 The Parting",
+      "file": "ch-21.json"
+    },
+    {
+      "title": "22 Earlshall",
+      "file": "ch-22.json"
+    },
+    {
+      "title": "23 A Strike for Liberty",
+      "file": "ch-23.json"
+    },
+    {
+      "title": "24 The Lady Anne, or a Runaway Horse",
+      "file": "ch-24.json"
+    },
+    {
+      "title": "25 Reuben Smith",
+      "file": "ch-25.json"
+    },
+    {
+      "title": "26 How it Ended",
+      "file": "ch-26.json"
+    },
+    {
+      "title": "27 Ruined and Going Downhill",
+      "file": "ch-27.json"
+    },
+    {
+      "title": "28 A Job Horse and His Drivers",
+      "file": "ch-28.json"
+    },
+    {
+      "title": "29 Cockneys",
+      "file": "ch-29.json"
+    },
+    {
+      "title": "30 A Thief",
+      "file": "ch-30.json"
+    },
+    {
+      "title": "31 A Humbug",
+      "file": "ch-31.json"
+    },
+    {
+      "title": "32 A Horse Fair",
+      "file": "ch-32.json"
+    },
+    {
+      "title": "33 A London Cab Horse",
+      "file": "ch-33.json"
+    },
+    {
+      "title": "34 An Old War Horse",
+      "file": "ch-34.json"
+    },
+    {
+      "title": "35 Jerry Barker",
+      "file": "ch-35.json"
+    },
+    {
+      "title": "36 The Sunday Cab",
+      "file": "ch-36.json"
+    },
+    {
+      "title": "37 The Golden Rule",
+      "file": "ch-37.json"
+    },
+    {
+      "title": "38 Dolly and a Real Gentleman",
+      "file": "ch-38.json"
+    },
+    {
+      "title": "39 Seedy Sam",
+      "file": "ch-39.json"
+    },
+    {
+      "title": "40 Poor Ginger",
+      "file": "ch-40.json"
+    },
+    {
+      "title": "41 The Butcher",
+      "file": "ch-41.json"
+    },
+    {
+      "title": "42 The Election",
+      "file": "ch-42.json"
+    },
+    {
+      "title": "43 A Friend in Need",
+      "file": "ch-43.json"
+    },
+    {
+      "title": "44 Old Captain and His Successor",
+      "file": "ch-44.json"
+    },
+    {
+      "title": "45 Jerry's New Year",
+      "file": "ch-45.json"
+    },
+    {
+      "title": "46 Jakes and the Lady",
+      "file": "ch-46.json"
+    },
+    {
+      "title": "47 Hard Times",
+      "file": "ch-47.json"
+    },
+    {
+      "title": "48 Farmer Thoroughgood and His Grandson Willie",
+      "file": "ch-48.json"
+    },
+    {
+      "title": "49 My Last Home",
+      "file": "ch-49.json"
+    }
+  ]
+}

@@ -1,0 +1,783 @@
+{
+ "id": "add-20",
+ "title": "Adding within 20",
+ "groups": [
+  "plus-10",
+  "doubles",
+  "near-doubles",
+  "plus-9",
+  "make-10"
+ ],
+ "items": [
+  {
+   "id": "a20-10p1",
+   "prompt": "10 + 1",
+   "answer": "11",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     10,
+     1
+    ]
+   },
+   "hint": "Ten and 1 is 11.",
+   "group": "plus-10"
+  },
+  {
+   "id": "a20-1p10",
+   "prompt": "1 + 10",
+   "answer": "11",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     1,
+     10
+    ]
+   },
+   "hint": "Ten and 1 is 11.",
+   "group": "plus-10"
+  },
+  {
+   "id": "a20-10p2",
+   "prompt": "10 + 2",
+   "answer": "12",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     10,
+     2
+    ]
+   },
+   "hint": "Ten and 2 is 12.",
+   "group": "plus-10"
+  },
+  {
+   "id": "a20-2p10",
+   "prompt": "2 + 10",
+   "answer": "12",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     2,
+     10
+    ]
+   },
+   "hint": "Ten and 2 is 12.",
+   "group": "plus-10"
+  },
+  {
+   "id": "a20-10p3",
+   "prompt": "10 + 3",
+   "answer": "13",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     10,
+     3
+    ]
+   },
+   "hint": "Ten and 3 is 13.",
+   "group": "plus-10"
+  },
+  {
+   "id": "a20-3p10",
+   "prompt": "3 + 10",
+   "answer": "13",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     3,
+     10
+    ]
+   },
+   "hint": "Ten and 3 is 13.",
+   "group": "plus-10"
+  },
+  {
+   "id": "a20-10p4",
+   "prompt": "10 + 4",
+   "answer": "14",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     10,
+     4
+    ]
+   },
+   "hint": "Ten and 4 is 14.",
+   "group": "plus-10"
+  },
+  {
+   "id": "a20-4p10",
+   "prompt": "4 + 10",
+   "answer": "14",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     4,
+     10
+    ]
+   },
+   "hint": "Ten and 4 is 14.",
+   "group": "plus-10"
+  },
+  {
+   "id": "a20-10p5",
+   "prompt": "10 + 5",
+   "answer": "15",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     10,
+     5
+    ]
+   },
+   "hint": "Ten and 5 is 15.",
+   "group": "plus-10"
+  },
+  {
+   "id": "a20-5p10",
+   "prompt": "5 + 10",
+   "answer": "15",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     5,
+     10
+    ]
+   },
+   "hint": "Ten and 5 is 15.",
+   "group": "plus-10"
+  },
+  {
+   "id": "a20-10p6",
+   "prompt": "10 + 6",
+   "answer": "16",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     10,
+     6
+    ]
+   },
+   "hint": "Ten and 6 is 16.",
+   "group": "plus-10"
+  },
+  {
+   "id": "a20-6p10",
+   "prompt": "6 + 10",
+   "answer": "16",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     6,
+     10
+    ]
+   },
+   "hint": "Ten and 6 is 16.",
+   "group": "plus-10"
+  },
+  {
+   "id": "a20-10p7",
+   "prompt": "10 + 7",
+   "answer": "17",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     10,
+     7
+    ]
+   },
+   "hint": "Ten and 7 is 17.",
+   "group": "plus-10"
+  },
+  {
+   "id": "a20-7p10",
+   "prompt": "7 + 10",
+   "answer": "17",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     7,
+     10
+    ]
+   },
+   "hint": "Ten and 7 is 17.",
+   "group": "plus-10"
+  },
+  {
+   "id": "a20-10p8",
+   "prompt": "10 + 8",
+   "answer": "18",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     10,
+     8
+    ]
+   },
+   "hint": "Ten and 8 is 18.",
+   "group": "plus-10"
+  },
+  {
+   "id": "a20-8p10",
+   "prompt": "8 + 10",
+   "answer": "18",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     8,
+     10
+    ]
+   },
+   "hint": "Ten and 8 is 18.",
+   "group": "plus-10"
+  },
+  {
+   "id": "a20-10p9",
+   "prompt": "10 + 9",
+   "answer": "19",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     10,
+     9
+    ]
+   },
+   "hint": "Ten and 9 is 19.",
+   "group": "plus-10"
+  },
+  {
+   "id": "a20-9p10",
+   "prompt": "9 + 10",
+   "answer": "19",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     9,
+     10
+    ]
+   },
+   "hint": "Ten and 9 is 19.",
+   "group": "plus-10"
+  },
+  {
+   "id": "a20-10p10",
+   "prompt": "10 + 10",
+   "answer": "20",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     10,
+     10
+    ]
+   },
+   "hint": "Ten and 10 is 20.",
+   "group": "plus-10"
+  },
+  {
+   "id": "a20-6p6",
+   "prompt": "6 + 6",
+   "answer": "12",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     6,
+     6
+    ]
+   },
+   "hint": "Double 6.",
+   "group": "doubles"
+  },
+  {
+   "id": "a20-7p7",
+   "prompt": "7 + 7",
+   "answer": "14",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     7,
+     7
+    ]
+   },
+   "hint": "Double 7.",
+   "group": "doubles"
+  },
+  {
+   "id": "a20-8p8",
+   "prompt": "8 + 8",
+   "answer": "16",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     8,
+     8
+    ]
+   },
+   "hint": "Double 8.",
+   "group": "doubles"
+  },
+  {
+   "id": "a20-9p9",
+   "prompt": "9 + 9",
+   "answer": "18",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     9,
+     9
+    ]
+   },
+   "hint": "Double 9.",
+   "group": "doubles"
+  },
+  {
+   "id": "a20-5p6",
+   "prompt": "5 + 6",
+   "answer": "11",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     5,
+     6
+    ]
+   },
+   "hint": "Double 5, then one more.",
+   "group": "near-doubles"
+  },
+  {
+   "id": "a20-6p5",
+   "prompt": "6 + 5",
+   "answer": "11",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     6,
+     5
+    ]
+   },
+   "hint": "Double 5, then one more.",
+   "group": "near-doubles"
+  },
+  {
+   "id": "a20-6p7",
+   "prompt": "6 + 7",
+   "answer": "13",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     6,
+     7
+    ]
+   },
+   "hint": "Double 6, then one more.",
+   "group": "near-doubles"
+  },
+  {
+   "id": "a20-7p6",
+   "prompt": "7 + 6",
+   "answer": "13",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     7,
+     6
+    ]
+   },
+   "hint": "Double 6, then one more.",
+   "group": "near-doubles"
+  },
+  {
+   "id": "a20-7p8",
+   "prompt": "7 + 8",
+   "answer": "15",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     7,
+     8
+    ]
+   },
+   "hint": "Double 7, then one more.",
+   "group": "near-doubles"
+  },
+  {
+   "id": "a20-8p7",
+   "prompt": "8 + 7",
+   "answer": "15",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     8,
+     7
+    ]
+   },
+   "hint": "Double 7, then one more.",
+   "group": "near-doubles"
+  },
+  {
+   "id": "a20-8p9",
+   "prompt": "8 + 9",
+   "answer": "17",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     8,
+     9
+    ]
+   },
+   "hint": "Double 8, then one more.",
+   "group": "near-doubles"
+  },
+  {
+   "id": "a20-9p8",
+   "prompt": "9 + 8",
+   "answer": "17",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     9,
+     8
+    ]
+   },
+   "hint": "Double 8, then one more.",
+   "group": "near-doubles"
+  },
+  {
+   "id": "a20-2p9",
+   "prompt": "2 + 9",
+   "answer": "11",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     2,
+     9
+    ]
+   },
+   "hint": "Add 10 to 2, then take 1 away.",
+   "group": "plus-9"
+  },
+  {
+   "id": "a20-3p9",
+   "prompt": "3 + 9",
+   "answer": "12",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     3,
+     9
+    ]
+   },
+   "hint": "Add 10 to 3, then take 1 away.",
+   "group": "plus-9"
+  },
+  {
+   "id": "a20-4p9",
+   "prompt": "4 + 9",
+   "answer": "13",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     4,
+     9
+    ]
+   },
+   "hint": "Add 10 to 4, then take 1 away.",
+   "group": "plus-9"
+  },
+  {
+   "id": "a20-5p9",
+   "prompt": "5 + 9",
+   "answer": "14",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     5,
+     9
+    ]
+   },
+   "hint": "Add 10 to 5, then take 1 away.",
+   "group": "plus-9"
+  },
+  {
+   "id": "a20-6p9",
+   "prompt": "6 + 9",
+   "answer": "15",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     6,
+     9
+    ]
+   },
+   "hint": "Add 10 to 6, then take 1 away.",
+   "group": "plus-9"
+  },
+  {
+   "id": "a20-7p9",
+   "prompt": "7 + 9",
+   "answer": "16",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     7,
+     9
+    ]
+   },
+   "hint": "Add 10 to 7, then take 1 away.",
+   "group": "plus-9"
+  },
+  {
+   "id": "a20-9p2",
+   "prompt": "9 + 2",
+   "answer": "11",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     9,
+     2
+    ]
+   },
+   "hint": "Add 10 to 2, then take 1 away.",
+   "group": "plus-9"
+  },
+  {
+   "id": "a20-9p3",
+   "prompt": "9 + 3",
+   "answer": "12",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     9,
+     3
+    ]
+   },
+   "hint": "Add 10 to 3, then take 1 away.",
+   "group": "plus-9"
+  },
+  {
+   "id": "a20-9p4",
+   "prompt": "9 + 4",
+   "answer": "13",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     9,
+     4
+    ]
+   },
+   "hint": "Add 10 to 4, then take 1 away.",
+   "group": "plus-9"
+  },
+  {
+   "id": "a20-9p5",
+   "prompt": "9 + 5",
+   "answer": "14",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     9,
+     5
+    ]
+   },
+   "hint": "Add 10 to 5, then take 1 away.",
+   "group": "plus-9"
+  },
+  {
+   "id": "a20-9p6",
+   "prompt": "9 + 6",
+   "answer": "15",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     9,
+     6
+    ]
+   },
+   "hint": "Add 10 to 6, then take 1 away.",
+   "group": "plus-9"
+  },
+  {
+   "id": "a20-9p7",
+   "prompt": "9 + 7",
+   "answer": "16",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     9,
+     7
+    ]
+   },
+   "hint": "Add 10 to 7, then take 1 away.",
+   "group": "plus-9"
+  },
+  {
+   "id": "a20-3p8",
+   "prompt": "3 + 8",
+   "answer": "11",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     3,
+     8
+    ]
+   },
+   "hint": "Make 10 first: 8 + 2 = 10, then add 1.",
+   "group": "make-10"
+  },
+  {
+   "id": "a20-4p7",
+   "prompt": "4 + 7",
+   "answer": "11",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     4,
+     7
+    ]
+   },
+   "hint": "Make 10 first: 7 + 3 = 10, then add 1.",
+   "group": "make-10"
+  },
+  {
+   "id": "a20-4p8",
+   "prompt": "4 + 8",
+   "answer": "12",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     4,
+     8
+    ]
+   },
+   "hint": "Make 10 first: 8 + 2 = 10, then add 2.",
+   "group": "make-10"
+  },
+  {
+   "id": "a20-5p7",
+   "prompt": "5 + 7",
+   "answer": "12",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     5,
+     7
+    ]
+   },
+   "hint": "Make 10 first: 7 + 3 = 10, then add 2.",
+   "group": "make-10"
+  },
+  {
+   "id": "a20-5p8",
+   "prompt": "5 + 8",
+   "answer": "13",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     5,
+     8
+    ]
+   },
+   "hint": "Make 10 first: 8 + 2 = 10, then add 3.",
+   "group": "make-10"
+  },
+  {
+   "id": "a20-6p8",
+   "prompt": "6 + 8",
+   "answer": "14",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     6,
+     8
+    ]
+   },
+   "hint": "Make 10 first: 8 + 2 = 10, then add 4.",
+   "group": "make-10"
+  },
+  {
+   "id": "a20-7p4",
+   "prompt": "7 + 4",
+   "answer": "11",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     7,
+     4
+    ]
+   },
+   "hint": "Make 10 first: 7 + 3 = 10, then add 1.",
+   "group": "make-10"
+  },
+  {
+   "id": "a20-7p5",
+   "prompt": "7 + 5",
+   "answer": "12",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     7,
+     5
+    ]
+   },
+   "hint": "Make 10 first: 7 + 3 = 10, then add 2.",
+   "group": "make-10"
+  },
+  {
+   "id": "a20-8p3",
+   "prompt": "8 + 3",
+   "answer": "11",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     8,
+     3
+    ]
+   },
+   "hint": "Make 10 first: 8 + 2 = 10, then add 1.",
+   "group": "make-10"
+  },
+  {
+   "id": "a20-8p4",
+   "prompt": "8 + 4",
+   "answer": "12",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     8,
+     4
+    ]
+   },
+   "hint": "Make 10 first: 8 + 2 = 10, then add 2.",
+   "group": "make-10"
+  },
+  {
+   "id": "a20-8p5",
+   "prompt": "8 + 5",
+   "answer": "13",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     8,
+     5
+    ]
+   },
+   "hint": "Make 10 first: 8 + 2 = 10, then add 3.",
+   "group": "make-10"
+  },
+  {
+   "id": "a20-8p6",
+   "prompt": "8 + 6",
+   "answer": "14",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     8,
+     6
+    ]
+   },
+   "hint": "Make 10 first: 8 + 2 = 10, then add 4.",
+   "group": "make-10"
+  }
+ ]
+}

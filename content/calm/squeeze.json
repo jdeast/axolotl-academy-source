@@ -1,0 +1,10 @@
+{
+  "poses": [
+    { "id": "sponge", "icon": "🧽", "tense": "Squeeze your hands tight, like squeezing a wet sponge. Squeeze the dumpling too!", "melt": "And let go. Your hands go soft and floppy." },
+    { "id": "turtle", "icon": "🐢", "tense": "Be a turtle. Pull your shoulders up to your ears, and squeeze!", "melt": "Now come out of your shell. Shoulders drop down, down, down." },
+    { "id": "puffer", "icon": "🐡", "tense": "Puff up your cheeks like a pufferfish, and squeeze the dumpling!", "melt": "Pop! Let the air out. Your face goes soft." },
+    { "id": "starfish", "icon": "⭐", "tense": "Stretch out like a starfish, as big as you can, and squeeze!", "melt": "Melt into a puddle. All soft, like the dumpling." }
+  ],
+  "start": "Let's squeeze and melt. Press and hold the dumpling while you squeeze, and let go to melt.",
+  "end": "All melted. Notice how soft your body feels."
+}

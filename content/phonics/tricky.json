@@ -1,0 +1,1185 @@
+{
+ "id": "tricky",
+ "title": "Tricky words",
+ "groups": [
+  "mdgock",
+  "eurhb",
+  "fljvw",
+  "xyzqu",
+  "ck-sh-ch-th",
+  "ng-ee-oo-ai"
+ ],
+ "items": [
+  {
+   "id": "t-i",
+   "prompt": "I",
+   "answer": "I",
+   "group": "mdgock",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "I",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-to",
+   "prompt": "to",
+   "answer": "to",
+   "group": "mdgock",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "t",
+      "odd": false
+     },
+     {
+      "text": "o",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-no",
+   "prompt": "no",
+   "answer": "no",
+   "group": "mdgock",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "n",
+      "odd": false
+     },
+     {
+      "text": "o",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-go",
+   "prompt": "go",
+   "answer": "go",
+   "group": "mdgock",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "g",
+      "odd": false
+     },
+     {
+      "text": "o",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-the",
+   "prompt": "the",
+   "answer": "the",
+   "group": "eurhb",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "th",
+      "odd": true
+     },
+     {
+      "text": "e",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-he",
+   "prompt": "he",
+   "answer": "he",
+   "group": "eurhb",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "h",
+      "odd": false
+     },
+     {
+      "text": "e",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-me",
+   "prompt": "me",
+   "answer": "me",
+   "group": "eurhb",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "m",
+      "odd": false
+     },
+     {
+      "text": "e",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-be",
+   "prompt": "be",
+   "answer": "be",
+   "group": "eurhb",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "b",
+      "odd": false
+     },
+     {
+      "text": "e",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-we",
+   "prompt": "we",
+   "answer": "we",
+   "group": "fljvw",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "w",
+      "odd": false
+     },
+     {
+      "text": "e",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-was",
+   "prompt": "was",
+   "answer": "was",
+   "group": "fljvw",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "w",
+      "odd": false
+     },
+     {
+      "text": "a",
+      "odd": true
+     },
+     {
+      "text": "s",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-of",
+   "prompt": "of",
+   "answer": "of",
+   "group": "fljvw",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "o",
+      "odd": false
+     },
+     {
+      "text": "f",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-you",
+   "prompt": "you",
+   "answer": "you",
+   "group": "xyzqu",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "y",
+      "odd": false
+     },
+     {
+      "text": "ou",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-my",
+   "prompt": "my",
+   "answer": "my",
+   "group": "xyzqu",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "m",
+      "odd": false
+     },
+     {
+      "text": "y",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-all",
+   "prompt": "all",
+   "answer": "all",
+   "group": "xyzqu",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "a",
+      "odd": true
+     },
+     {
+      "text": "ll",
+      "odd": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-she",
+   "prompt": "she",
+   "answer": "she",
+   "group": "ck-sh-ch-th",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "sh",
+      "odd": false
+     },
+     {
+      "text": "e",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-they",
+   "prompt": "they",
+   "answer": "they",
+   "group": "ck-sh-ch-th",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "th",
+      "odd": false
+     },
+     {
+      "text": "ey",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-said",
+   "prompt": "said",
+   "answer": "said",
+   "group": "ck-sh-ch-th",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "s",
+      "odd": false
+     },
+     {
+      "text": "ai",
+      "odd": true
+     },
+     {
+      "text": "d",
+      "odd": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-are",
+   "prompt": "are",
+   "answer": "are",
+   "group": "ck-sh-ch-th",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "a",
+      "odd": true
+     },
+     {
+      "text": "r",
+      "odd": true
+     },
+     {
+      "text": "e",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-do",
+   "prompt": "do",
+   "answer": "do",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "d",
+      "odd": false
+     },
+     {
+      "text": "o",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-come",
+   "prompt": "come",
+   "answer": "come",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "c",
+      "odd": false
+     },
+     {
+      "text": "o",
+      "odd": true
+     },
+     {
+      "text": "m",
+      "odd": false
+     },
+     {
+      "text": "e",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-some",
+   "prompt": "some",
+   "answer": "some",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "s",
+      "odd": false
+     },
+     {
+      "text": "o",
+      "odd": true
+     },
+     {
+      "text": "m",
+      "odd": false
+     },
+     {
+      "text": "e",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-one",
+   "prompt": "one",
+   "answer": "one",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "one",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-once",
+   "prompt": "once",
+   "answer": "once",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "o",
+      "odd": true
+     },
+     {
+      "text": "n",
+      "odd": false
+     },
+     {
+      "text": "ce",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-two",
+   "prompt": "two",
+   "answer": "two",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "t",
+      "odd": false
+     },
+     {
+      "text": "wo",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-were",
+   "prompt": "were",
+   "answer": "were",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "w",
+      "odd": false
+     },
+     {
+      "text": "ere",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-there",
+   "prompt": "there",
+   "answer": "there",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "th",
+      "odd": false
+     },
+     {
+      "text": "ere",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-where",
+   "prompt": "where",
+   "answer": "where",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "wh",
+      "odd": true
+     },
+     {
+      "text": "ere",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-what",
+   "prompt": "what",
+   "answer": "what",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "wh",
+      "odd": true
+     },
+     {
+      "text": "a",
+      "odd": true
+     },
+     {
+      "text": "t",
+      "odd": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-who",
+   "prompt": "who",
+   "answer": "who",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "wh",
+      "odd": true
+     },
+     {
+      "text": "o",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-have",
+   "prompt": "have",
+   "answer": "have",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "h",
+      "odd": false
+     },
+     {
+      "text": "a",
+      "odd": false
+     },
+     {
+      "text": "v",
+      "odd": false
+     },
+     {
+      "text": "e",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-give",
+   "prompt": "give",
+   "answer": "give",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "g",
+      "odd": false
+     },
+     {
+      "text": "i",
+      "odd": false
+     },
+     {
+      "text": "v",
+      "odd": false
+     },
+     {
+      "text": "e",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-live",
+   "prompt": "live",
+   "answer": "live",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "l",
+      "odd": false
+     },
+     {
+      "text": "i",
+      "odd": false
+     },
+     {
+      "text": "v",
+      "odd": false
+     },
+     {
+      "text": "e",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-love",
+   "prompt": "love",
+   "answer": "love",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "l",
+      "odd": false
+     },
+     {
+      "text": "o",
+      "odd": true
+     },
+     {
+      "text": "v",
+      "odd": false
+     },
+     {
+      "text": "e",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-your",
+   "prompt": "your",
+   "answer": "your",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "y",
+      "odd": false
+     },
+     {
+      "text": "our",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-put",
+   "prompt": "put",
+   "answer": "put",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "p",
+      "odd": false
+     },
+     {
+      "text": "u",
+      "odd": true
+     },
+     {
+      "text": "t",
+      "odd": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-push",
+   "prompt": "push",
+   "answer": "push",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "p",
+      "odd": false
+     },
+     {
+      "text": "u",
+      "odd": true
+     },
+     {
+      "text": "sh",
+      "odd": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-pull",
+   "prompt": "pull",
+   "answer": "pull",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "p",
+      "odd": false
+     },
+     {
+      "text": "u",
+      "odd": true
+     },
+     {
+      "text": "ll",
+      "odd": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-full",
+   "prompt": "full",
+   "answer": "full",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "f",
+      "odd": false
+     },
+     {
+      "text": "u",
+      "odd": true
+     },
+     {
+      "text": "ll",
+      "odd": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-could",
+   "prompt": "could",
+   "answer": "could",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "c",
+      "odd": false
+     },
+     {
+      "text": "oul",
+      "odd": true
+     },
+     {
+      "text": "d",
+      "odd": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-would",
+   "prompt": "would",
+   "answer": "would",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "w",
+      "odd": false
+     },
+     {
+      "text": "oul",
+      "odd": true
+     },
+     {
+      "text": "d",
+      "odd": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-should",
+   "prompt": "should",
+   "answer": "should",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "sh",
+      "odd": false
+     },
+     {
+      "text": "oul",
+      "odd": true
+     },
+     {
+      "text": "d",
+      "odd": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-want",
+   "prompt": "want",
+   "answer": "want",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "w",
+      "odd": false
+     },
+     {
+      "text": "a",
+      "odd": true
+     },
+     {
+      "text": "n",
+      "odd": false
+     },
+     {
+      "text": "t",
+      "odd": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-many",
+   "prompt": "many",
+   "answer": "many",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "m",
+      "odd": false
+     },
+     {
+      "text": "a",
+      "odd": true
+     },
+     {
+      "text": "n",
+      "odd": false
+     },
+     {
+      "text": "y",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-any",
+   "prompt": "any",
+   "answer": "any",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "a",
+      "odd": true
+     },
+     {
+      "text": "n",
+      "odd": false
+     },
+     {
+      "text": "y",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-says",
+   "prompt": "says",
+   "answer": "says",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "s",
+      "odd": false
+     },
+     {
+      "text": "ay",
+      "odd": true
+     },
+     {
+      "text": "s",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-does",
+   "prompt": "does",
+   "answer": "does",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "d",
+      "odd": false
+     },
+     {
+      "text": "oe",
+      "odd": true
+     },
+     {
+      "text": "s",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-friend",
+   "prompt": "friend",
+   "answer": "friend",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "f",
+      "odd": false
+     },
+     {
+      "text": "r",
+      "odd": false
+     },
+     {
+      "text": "ie",
+      "odd": true
+     },
+     {
+      "text": "n",
+      "odd": false
+     },
+     {
+      "text": "d",
+      "odd": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-little",
+   "prompt": "little",
+   "answer": "little",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "l",
+      "odd": false
+     },
+     {
+      "text": "i",
+      "odd": false
+     },
+     {
+      "text": "ttle",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-people",
+   "prompt": "people",
+   "answer": "people",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "p",
+      "odd": false
+     },
+     {
+      "text": "eo",
+      "odd": true
+     },
+     {
+      "text": "p",
+      "odd": false
+     },
+     {
+      "text": "le",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-water",
+   "prompt": "water",
+   "answer": "water",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "w",
+      "odd": false
+     },
+     {
+      "text": "a",
+      "odd": true
+     },
+     {
+      "text": "t",
+      "odd": false
+     },
+     {
+      "text": "er",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-because",
+   "prompt": "because",
+   "answer": "because",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "b",
+      "odd": false
+     },
+     {
+      "text": "e",
+      "odd": true
+     },
+     {
+      "text": "c",
+      "odd": false
+     },
+     {
+      "text": "au",
+      "odd": true
+     },
+     {
+      "text": "se",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-their",
+   "prompt": "their",
+   "answer": "their",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "th",
+      "odd": false
+     },
+     {
+      "text": "eir",
+      "odd": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-other",
+   "prompt": "other",
+   "answer": "other",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "tricky",
+    "parts": [
+     {
+      "text": "o",
+      "odd": true
+     },
+     {
+      "text": "th",
+      "odd": false
+     },
+     {
+      "text": "er",
+      "odd": true
+     }
+    ]
+   }
+  }
+ ]
+}

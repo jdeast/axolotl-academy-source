@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" data-title="Fish" data-level="easy">
+  <g id="step-1">
+    <path d="M50 100a55 35 0 1 0 110 0a55 35 0 1 0 -110 0"/>
+  </g>
+  <g id="step-2">
+    <path d="M50 100L18 70L18 130Z"/>
+  </g>
+  <g id="step-3">
+    <path d="M128 92a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"/>
+    <path d="M125 112q10 6 18 0"/>
+  </g>
+  <g id="step-4">
+    <path d="M95 66q10-22 30-14"/>
+    <path d="M85 75q8 25 0 50"/>
+    <path d="M100 72q8 28 0 56"/>
+  </g>
+</svg>

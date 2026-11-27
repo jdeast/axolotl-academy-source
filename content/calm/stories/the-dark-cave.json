@@ -1,0 +1,15 @@
+{
+  "id": "the-dark-cave",
+  "title": "Pip and the Dark Cave",
+  "icon": "🕳️",
+  "fearBefore": 4,
+  "fearAfter": 2,
+  "pages": [
+    { "beat": "setup", "scene": "reef", "props": ["🐌", "🪨"], "text": "Pip's friend Shelly the snail lives in a cave. \"Come and see my glowing room!\" said Shelly." },
+    { "beat": "scared", "scene": "cave", "props": ["🕳️"], "pipScared": true, "text": "The cave was very dark. Pip's tummy went tight and Pip's knees went wobble, wobble. \"I'm scared,\" said Pip. \"What if something is in there?\"" },
+    { "beat": "scared", "scene": "cave", "props": ["🕳️", "🐌"], "pipScared": true, "text": "Shelly said, \"You don't have to go all the way in. What is a little step?\" Pip thought hard. \"I could go to the edge. Just the edge.\"" },
+    { "beat": "step", "scene": "cave", "props": ["🕳️"], "pipScared": true, "text": "Pip took a big breath and swam to the edge of the cave. Pip's knees still wobbled. Pip stayed there, and counted to five." },
+    { "beat": "happened", "scene": "night", "props": ["✨", "🐌", "✨"], "text": "Then Pip's eyes got used to the dark. Little lights twinkled on the walls. They were glow snails! Nothing scary jumped out." },
+    { "beat": "after", "scene": "night", "props": ["✨", "🐌", "✨", "⭐"], "text": "Pip was still a tiny bit scared. That's okay. Pip's fear was smaller than before, and next time, Pip might go one more fin-length in." }
+  ]
+}

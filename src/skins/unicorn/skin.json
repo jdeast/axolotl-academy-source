@@ -1,0 +1,25 @@
+{
+  "id": "unicorn",
+  "name": "Unicorn",
+  "mascot": "🦄",
+  "palette": {
+    "bg": "#4b2a6b",
+    "bg-2": "#7a4a9e",
+    "surface": "#fffaff",
+    "ink": "#2e1a3d",
+    "ink-on-bg": "#fff4fb",
+    "accent": "#ffd166"
+  },
+  "progress": {
+    "glyph": "⭐",
+    "label": "star"
+  },
+  "gameColors": [
+    "#ff9ecf",
+    "#ffe066",
+    "#9be564",
+    "#7fd8ff",
+    "#c3a6ff",
+    "#ffb38a"
+  ]
+}

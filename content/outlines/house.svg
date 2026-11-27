@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path class="r" id="sun" d="M145 35a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z"/>
+  <path class="r" id="ground" d="M0 165h200v35h-200Z"/>
+  <path class="r" id="chimney" d="M125 40h18v40h-18Z"/>
+  <path class="r" id="roof" d="M30 90L100 35L170 90Z"/>
+  <path class="r" id="walls" d="M42 90h116v75h-116Z"/>
+  <path class="r" id="door" d="M88 120h24v45h-24Z"/>
+  <path class="r" id="window1" d="M55 105h24v22h-24Z"/>
+  <path class="r" id="window2" d="M121 105h24v22h-24Z"/>
+</svg>

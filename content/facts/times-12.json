@@ -1,0 +1,540 @@
+{
+ "id": "times-12",
+ "title": "Times tables to 12",
+ "groups": [
+  "x11",
+  "x12",
+  "big"
+ ],
+ "items": [
+  {
+   "id": "t12-1x11",
+   "prompt": "1 × 11",
+   "answer": "11",
+   "model": {
+    "kind": "array",
+    "rows": 1,
+    "cols": 11
+   },
+   "hint": "1 × 10 is 10. Add one more 1.",
+   "group": "x11"
+  },
+  {
+   "id": "t12-11x1",
+   "prompt": "11 × 1",
+   "answer": "11",
+   "model": {
+    "kind": "array",
+    "rows": 11,
+    "cols": 1
+   },
+   "hint": "1 × 10 is 10. Add one more 1.",
+   "group": "x11"
+  },
+  {
+   "id": "t12-2x11",
+   "prompt": "2 × 11",
+   "answer": "22",
+   "model": {
+    "kind": "array",
+    "rows": 2,
+    "cols": 11
+   },
+   "hint": "2 × 10 is 20. Add one more 2.",
+   "group": "x11"
+  },
+  {
+   "id": "t12-11x2",
+   "prompt": "11 × 2",
+   "answer": "22",
+   "model": {
+    "kind": "array",
+    "rows": 11,
+    "cols": 2
+   },
+   "hint": "2 × 10 is 20. Add one more 2.",
+   "group": "x11"
+  },
+  {
+   "id": "t12-3x11",
+   "prompt": "3 × 11",
+   "answer": "33",
+   "model": {
+    "kind": "array",
+    "rows": 3,
+    "cols": 11
+   },
+   "hint": "3 × 10 is 30. Add one more 3.",
+   "group": "x11"
+  },
+  {
+   "id": "t12-11x3",
+   "prompt": "11 × 3",
+   "answer": "33",
+   "model": {
+    "kind": "array",
+    "rows": 11,
+    "cols": 3
+   },
+   "hint": "3 × 10 is 30. Add one more 3.",
+   "group": "x11"
+  },
+  {
+   "id": "t12-4x11",
+   "prompt": "4 × 11",
+   "answer": "44",
+   "model": {
+    "kind": "array",
+    "rows": 4,
+    "cols": 11
+   },
+   "hint": "4 × 10 is 40. Add one more 4.",
+   "group": "x11"
+  },
+  {
+   "id": "t12-11x4",
+   "prompt": "11 × 4",
+   "answer": "44",
+   "model": {
+    "kind": "array",
+    "rows": 11,
+    "cols": 4
+   },
+   "hint": "4 × 10 is 40. Add one more 4.",
+   "group": "x11"
+  },
+  {
+   "id": "t12-5x11",
+   "prompt": "5 × 11",
+   "answer": "55",
+   "model": {
+    "kind": "array",
+    "rows": 5,
+    "cols": 11
+   },
+   "hint": "5 × 10 is 50. Add one more 5.",
+   "group": "x11"
+  },
+  {
+   "id": "t12-11x5",
+   "prompt": "11 × 5",
+   "answer": "55",
+   "model": {
+    "kind": "array",
+    "rows": 11,
+    "cols": 5
+   },
+   "hint": "5 × 10 is 50. Add one more 5.",
+   "group": "x11"
+  },
+  {
+   "id": "t12-6x11",
+   "prompt": "6 × 11",
+   "answer": "66",
+   "model": {
+    "kind": "array",
+    "rows": 6,
+    "cols": 11
+   },
+   "hint": "6 × 10 is 60. Add one more 6.",
+   "group": "x11"
+  },
+  {
+   "id": "t12-11x6",
+   "prompt": "11 × 6",
+   "answer": "66",
+   "model": {
+    "kind": "array",
+    "rows": 11,
+    "cols": 6
+   },
+   "hint": "6 × 10 is 60. Add one more 6.",
+   "group": "x11"
+  },
+  {
+   "id": "t12-7x11",
+   "prompt": "7 × 11",
+   "answer": "77",
+   "model": {
+    "kind": "array",
+    "rows": 7,
+    "cols": 11
+   },
+   "hint": "7 × 10 is 70. Add one more 7.",
+   "group": "x11"
+  },
+  {
+   "id": "t12-11x7",
+   "prompt": "11 × 7",
+   "answer": "77",
+   "model": {
+    "kind": "array",
+    "rows": 11,
+    "cols": 7
+   },
+   "hint": "7 × 10 is 70. Add one more 7.",
+   "group": "x11"
+  },
+  {
+   "id": "t12-8x11",
+   "prompt": "8 × 11",
+   "answer": "88",
+   "model": {
+    "kind": "array",
+    "rows": 8,
+    "cols": 11
+   },
+   "hint": "8 × 10 is 80. Add one more 8.",
+   "group": "x11"
+  },
+  {
+   "id": "t12-11x8",
+   "prompt": "11 × 8",
+   "answer": "88",
+   "model": {
+    "kind": "array",
+    "rows": 11,
+    "cols": 8
+   },
+   "hint": "8 × 10 is 80. Add one more 8.",
+   "group": "x11"
+  },
+  {
+   "id": "t12-9x11",
+   "prompt": "9 × 11",
+   "answer": "99",
+   "model": {
+    "kind": "array",
+    "rows": 9,
+    "cols": 11
+   },
+   "hint": "9 × 10 is 90. Add one more 9.",
+   "group": "x11"
+  },
+  {
+   "id": "t12-11x9",
+   "prompt": "11 × 9",
+   "answer": "99",
+   "model": {
+    "kind": "array",
+    "rows": 11,
+    "cols": 9
+   },
+   "hint": "9 × 10 is 90. Add one more 9.",
+   "group": "x11"
+  },
+  {
+   "id": "t12-10x11",
+   "prompt": "10 × 11",
+   "answer": "110",
+   "model": {
+    "kind": "array",
+    "rows": 10,
+    "cols": 11
+   },
+   "hint": "10 × 10 is 100. Add one more 10.",
+   "group": "x11"
+  },
+  {
+   "id": "t12-11x10",
+   "prompt": "11 × 10",
+   "answer": "110",
+   "model": {
+    "kind": "array",
+    "rows": 11,
+    "cols": 10
+   },
+   "hint": "10 × 10 is 100. Add one more 10.",
+   "group": "x11"
+  },
+  {
+   "id": "t12-1x12",
+   "prompt": "1 × 12",
+   "answer": "12",
+   "model": {
+    "kind": "array",
+    "rows": 1,
+    "cols": 12
+   },
+   "hint": "1 × 10 is 10 and 1 × 2 is 2. Add them.",
+   "group": "x12"
+  },
+  {
+   "id": "t12-12x1",
+   "prompt": "12 × 1",
+   "answer": "12",
+   "model": {
+    "kind": "array",
+    "rows": 12,
+    "cols": 1
+   },
+   "hint": "1 × 10 is 10 and 1 × 2 is 2. Add them.",
+   "group": "x12"
+  },
+  {
+   "id": "t12-2x12",
+   "prompt": "2 × 12",
+   "answer": "24",
+   "model": {
+    "kind": "array",
+    "rows": 2,
+    "cols": 12
+   },
+   "hint": "2 × 10 is 20 and 2 × 2 is 4. Add them.",
+   "group": "x12"
+  },
+  {
+   "id": "t12-12x2",
+   "prompt": "12 × 2",
+   "answer": "24",
+   "model": {
+    "kind": "array",
+    "rows": 12,
+    "cols": 2
+   },
+   "hint": "2 × 10 is 20 and 2 × 2 is 4. Add them.",
+   "group": "x12"
+  },
+  {
+   "id": "t12-3x12",
+   "prompt": "3 × 12",
+   "answer": "36",
+   "model": {
+    "kind": "array",
+    "rows": 3,
+    "cols": 12
+   },
+   "hint": "3 × 10 is 30 and 3 × 2 is 6. Add them.",
+   "group": "x12"
+  },
+  {
+   "id": "t12-12x3",
+   "prompt": "12 × 3",
+   "answer": "36",
+   "model": {
+    "kind": "array",
+    "rows": 12,
+    "cols": 3
+   },
+   "hint": "3 × 10 is 30 and 3 × 2 is 6. Add them.",
+   "group": "x12"
+  },
+  {
+   "id": "t12-4x12",
+   "prompt": "4 × 12",
+   "answer": "48",
+   "model": {
+    "kind": "array",
+    "rows": 4,
+    "cols": 12
+   },
+   "hint": "4 × 10 is 40 and 4 × 2 is 8. Add them.",
+   "group": "x12"
+  },
+  {
+   "id": "t12-12x4",
+   "prompt": "12 × 4",
+   "answer": "48",
+   "model": {
+    "kind": "array",
+    "rows": 12,
+    "cols": 4
+   },
+   "hint": "4 × 10 is 40 and 4 × 2 is 8. Add them.",
+   "group": "x12"
+  },
+  {
+   "id": "t12-5x12",
+   "prompt": "5 × 12",
+   "answer": "60",
+   "model": {
+    "kind": "array",
+    "rows": 5,
+    "cols": 12
+   },
+   "hint": "5 × 10 is 50 and 5 × 2 is 10. Add them.",
+   "group": "x12"
+  },
+  {
+   "id": "t12-12x5",
+   "prompt": "12 × 5",
+   "answer": "60",
+   "model": {
+    "kind": "array",
+    "rows": 12,
+    "cols": 5
+   },
+   "hint": "5 × 10 is 50 and 5 × 2 is 10. Add them.",
+   "group": "x12"
+  },
+  {
+   "id": "t12-6x12",
+   "prompt": "6 × 12",
+   "answer": "72",
+   "model": {
+    "kind": "array",
+    "rows": 6,
+    "cols": 12
+   },
+   "hint": "6 × 10 is 60 and 6 × 2 is 12. Add them.",
+   "group": "x12"
+  },
+  {
+   "id": "t12-12x6",
+   "prompt": "12 × 6",
+   "answer": "72",
+   "model": {
+    "kind": "array",
+    "rows": 12,
+    "cols": 6
+   },
+   "hint": "6 × 10 is 60 and 6 × 2 is 12. Add them.",
+   "group": "x12"
+  },
+  {
+   "id": "t12-7x12",
+   "prompt": "7 × 12",
+   "answer": "84",
+   "model": {
+    "kind": "array",
+    "rows": 7,
+    "cols": 12
+   },
+   "hint": "7 × 10 is 70 and 7 × 2 is 14. Add them.",
+   "group": "x12"
+  },
+  {
+   "id": "t12-12x7",
+   "prompt": "12 × 7",
+   "answer": "84",
+   "model": {
+    "kind": "array",
+    "rows": 12,
+    "cols": 7
+   },
+   "hint": "7 × 10 is 70 and 7 × 2 is 14. Add them.",
+   "group": "x12"
+  },
+  {
+   "id": "t12-8x12",
+   "prompt": "8 × 12",
+   "answer": "96",
+   "model": {
+    "kind": "array",
+    "rows": 8,
+    "cols": 12
+   },
+   "hint": "8 × 10 is 80 and 8 × 2 is 16. Add them.",
+   "group": "x12"
+  },
+  {
+   "id": "t12-12x8",
+   "prompt": "12 × 8",
+   "answer": "96",
+   "model": {
+    "kind": "array",
+    "rows": 12,
+    "cols": 8
+   },
+   "hint": "8 × 10 is 80 and 8 × 2 is 16. Add them.",
+   "group": "x12"
+  },
+  {
+   "id": "t12-9x12",
+   "prompt": "9 × 12",
+   "answer": "108",
+   "model": {
+    "kind": "array",
+    "rows": 9,
+    "cols": 12
+   },
+   "hint": "9 × 10 is 90 and 9 × 2 is 18. Add them.",
+   "group": "x12"
+  },
+  {
+   "id": "t12-12x9",
+   "prompt": "12 × 9",
+   "answer": "108",
+   "model": {
+    "kind": "array",
+    "rows": 12,
+    "cols": 9
+   },
+   "hint": "9 × 10 is 90 and 9 × 2 is 18. Add them.",
+   "group": "x12"
+  },
+  {
+   "id": "t12-10x12",
+   "prompt": "10 × 12",
+   "answer": "120",
+   "model": {
+    "kind": "array",
+    "rows": 10,
+    "cols": 12
+   },
+   "hint": "10 × 10 is 100 and 10 × 2 is 20. Add them.",
+   "group": "x12"
+  },
+  {
+   "id": "t12-12x10",
+   "prompt": "12 × 10",
+   "answer": "120",
+   "model": {
+    "kind": "array",
+    "rows": 12,
+    "cols": 10
+   },
+   "hint": "10 × 10 is 100 and 10 × 2 is 20. Add them.",
+   "group": "x12"
+  },
+  {
+   "id": "t12-11x11",
+   "prompt": "11 × 11",
+   "answer": "121",
+   "model": {
+    "kind": "array",
+    "rows": 11,
+    "cols": 11
+   },
+   "hint": "11 × 10 is 110. Add one more 11.",
+   "group": "big"
+  },
+  {
+   "id": "t12-11x12",
+   "prompt": "11 × 12",
+   "answer": "132",
+   "model": {
+    "kind": "array",
+    "rows": 11,
+    "cols": 12
+   },
+   "hint": "11 × 10 is 110 and 11 × 2 is 22. Add them.",
+   "group": "big"
+  },
+  {
+   "id": "t12-12x11",
+   "prompt": "12 × 11",
+   "answer": "132",
+   "model": {
+    "kind": "array",
+    "rows": 12,
+    "cols": 11
+   },
+   "hint": "12 × 10 is 120. Add one more 12.",
+   "group": "big"
+  },
+  {
+   "id": "t12-12x12",
+   "prompt": "12 × 12",
+   "answer": "144",
+   "model": {
+    "kind": "array",
+    "rows": 12,
+    "cols": 12
+   },
+   "hint": "12 × 10 is 120 and 12 × 2 is 24. Add them.",
+   "group": "big"
+  }
+ ],
+ "recallMs": 4000
+}

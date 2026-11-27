@@ -1,0 +1,50 @@
+{
+  "id": "decodable-8-pip-and-a-tin",
+  "title": "Pip and a Tin",
+  "author": "Axolotl Academy",
+  "level": 1,
+  "license": "CC0-1.0",
+  "attribution": "Written and drawn for Axolotl Academy",
+  "sourceUrl": "https://github.com/jdeast/axolotl-academy-source",
+  "format": "picture",
+  "pages": [
+    {
+      "text": "Pip sat on a mat.",
+      "image": "page-01.svg"
+    },
+    {
+      "text": "Pip got a tin.",
+      "image": "page-02.svg"
+    },
+    {
+      "text": "Pip taps a tin. Tap, tap!",
+      "image": "page-03.svg"
+    },
+    {
+      "text": "Pip pops a top. Pop!",
+      "image": "page-04.svg"
+    },
+    {
+      "text": "Is it a dog? No.",
+      "image": "page-05.svg"
+    },
+    {
+      "text": "Is it a cat? No.",
+      "image": "page-06.svg"
+    },
+    {
+      "text": "It is a sock!",
+      "image": "page-07.svg"
+    },
+    {
+      "text": "Pip naps in a sock.",
+      "image": "page-08.svg"
+    }
+  ],
+  "decodable": {
+    "group": "mdgock",
+    "tricky": [
+      "no"
+    ]
+  }
+}

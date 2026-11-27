@@ -1,0 +1,33 @@
+.sk {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.sk-canvas {
+  width: min(80vw, 46vh);
+  aspect-ratio: 1;
+  border-radius: 18px;
+  background: #fff;
+  touch-action: none;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+}
+
+.sk-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.sk-color {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+}
+
+.sk-color[aria-pressed='true'] {
+  box-shadow: 0 0 0 3px var(--ink);
+}

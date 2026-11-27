@@ -1,0 +1,1218 @@
+{
+ "id": "divide",
+ "title": "Division",
+ "groups": [
+  "d2",
+  "d10",
+  "d5",
+  "d1",
+  "d3",
+  "d4",
+  "d9",
+  "d6",
+  "d7",
+  "d8"
+ ],
+ "items": [
+  {
+   "id": "d-2/2",
+   "prompt": "2 ÷ 2",
+   "answer": "1",
+   "model": {
+    "kind": "array",
+    "rows": 1,
+    "cols": 2
+   },
+   "hint": "Think: 2 × ? = 2.",
+   "group": "d2"
+  },
+  {
+   "id": "d-4/2",
+   "prompt": "4 ÷ 2",
+   "answer": "2",
+   "model": {
+    "kind": "array",
+    "rows": 2,
+    "cols": 2
+   },
+   "hint": "Think: 2 × ? = 4.",
+   "group": "d2"
+  },
+  {
+   "id": "d-6/2",
+   "prompt": "6 ÷ 2",
+   "answer": "3",
+   "model": {
+    "kind": "array",
+    "rows": 3,
+    "cols": 2
+   },
+   "hint": "Think: 2 × ? = 6.",
+   "group": "d2"
+  },
+  {
+   "id": "d-8/2",
+   "prompt": "8 ÷ 2",
+   "answer": "4",
+   "model": {
+    "kind": "array",
+    "rows": 4,
+    "cols": 2
+   },
+   "hint": "Think: 2 × ? = 8.",
+   "group": "d2"
+  },
+  {
+   "id": "d-10/2",
+   "prompt": "10 ÷ 2",
+   "answer": "5",
+   "model": {
+    "kind": "array",
+    "rows": 5,
+    "cols": 2
+   },
+   "hint": "Think: 2 × ? = 10.",
+   "group": "d2"
+  },
+  {
+   "id": "d-12/2",
+   "prompt": "12 ÷ 2",
+   "answer": "6",
+   "model": {
+    "kind": "array",
+    "rows": 6,
+    "cols": 2
+   },
+   "hint": "Think: 2 × ? = 12.",
+   "group": "d2"
+  },
+  {
+   "id": "d-14/2",
+   "prompt": "14 ÷ 2",
+   "answer": "7",
+   "model": {
+    "kind": "array",
+    "rows": 7,
+    "cols": 2
+   },
+   "hint": "Think: 2 × ? = 14.",
+   "group": "d2"
+  },
+  {
+   "id": "d-16/2",
+   "prompt": "16 ÷ 2",
+   "answer": "8",
+   "model": {
+    "kind": "array",
+    "rows": 8,
+    "cols": 2
+   },
+   "hint": "Think: 2 × ? = 16.",
+   "group": "d2"
+  },
+  {
+   "id": "d-18/2",
+   "prompt": "18 ÷ 2",
+   "answer": "9",
+   "model": {
+    "kind": "array",
+    "rows": 9,
+    "cols": 2
+   },
+   "hint": "Think: 2 × ? = 18.",
+   "group": "d2"
+  },
+  {
+   "id": "d-20/2",
+   "prompt": "20 ÷ 2",
+   "answer": "10",
+   "model": {
+    "kind": "array",
+    "rows": 10,
+    "cols": 2
+   },
+   "hint": "Think: 2 × ? = 20.",
+   "group": "d2"
+  },
+  {
+   "id": "d-10/10",
+   "prompt": "10 ÷ 10",
+   "answer": "1",
+   "model": {
+    "kind": "array",
+    "rows": 1,
+    "cols": 10
+   },
+   "hint": "Think: 10 × ? = 10.",
+   "group": "d10"
+  },
+  {
+   "id": "d-20/10",
+   "prompt": "20 ÷ 10",
+   "answer": "2",
+   "model": {
+    "kind": "array",
+    "rows": 2,
+    "cols": 10
+   },
+   "hint": "Think: 10 × ? = 20.",
+   "group": "d10"
+  },
+  {
+   "id": "d-30/10",
+   "prompt": "30 ÷ 10",
+   "answer": "3",
+   "model": {
+    "kind": "array",
+    "rows": 3,
+    "cols": 10
+   },
+   "hint": "Think: 10 × ? = 30.",
+   "group": "d10"
+  },
+  {
+   "id": "d-40/10",
+   "prompt": "40 ÷ 10",
+   "answer": "4",
+   "model": {
+    "kind": "array",
+    "rows": 4,
+    "cols": 10
+   },
+   "hint": "Think: 10 × ? = 40.",
+   "group": "d10"
+  },
+  {
+   "id": "d-50/10",
+   "prompt": "50 ÷ 10",
+   "answer": "5",
+   "model": {
+    "kind": "array",
+    "rows": 5,
+    "cols": 10
+   },
+   "hint": "Think: 10 × ? = 50.",
+   "group": "d10"
+  },
+  {
+   "id": "d-60/10",
+   "prompt": "60 ÷ 10",
+   "answer": "6",
+   "model": {
+    "kind": "array",
+    "rows": 6,
+    "cols": 10
+   },
+   "hint": "Think: 10 × ? = 60.",
+   "group": "d10"
+  },
+  {
+   "id": "d-70/10",
+   "prompt": "70 ÷ 10",
+   "answer": "7",
+   "model": {
+    "kind": "array",
+    "rows": 7,
+    "cols": 10
+   },
+   "hint": "Think: 10 × ? = 70.",
+   "group": "d10"
+  },
+  {
+   "id": "d-80/10",
+   "prompt": "80 ÷ 10",
+   "answer": "8",
+   "model": {
+    "kind": "array",
+    "rows": 8,
+    "cols": 10
+   },
+   "hint": "Think: 10 × ? = 80.",
+   "group": "d10"
+  },
+  {
+   "id": "d-90/10",
+   "prompt": "90 ÷ 10",
+   "answer": "9",
+   "model": {
+    "kind": "array",
+    "rows": 9,
+    "cols": 10
+   },
+   "hint": "Think: 10 × ? = 90.",
+   "group": "d10"
+  },
+  {
+   "id": "d-100/10",
+   "prompt": "100 ÷ 10",
+   "answer": "10",
+   "model": {
+    "kind": "array",
+    "rows": 10,
+    "cols": 10
+   },
+   "hint": "Think: 10 × ? = 100.",
+   "group": "d10"
+  },
+  {
+   "id": "d-5/5",
+   "prompt": "5 ÷ 5",
+   "answer": "1",
+   "model": {
+    "kind": "array",
+    "rows": 1,
+    "cols": 5
+   },
+   "hint": "Think: 5 × ? = 5.",
+   "group": "d5"
+  },
+  {
+   "id": "d-10/5",
+   "prompt": "10 ÷ 5",
+   "answer": "2",
+   "model": {
+    "kind": "array",
+    "rows": 2,
+    "cols": 5
+   },
+   "hint": "Think: 5 × ? = 10.",
+   "group": "d5"
+  },
+  {
+   "id": "d-15/5",
+   "prompt": "15 ÷ 5",
+   "answer": "3",
+   "model": {
+    "kind": "array",
+    "rows": 3,
+    "cols": 5
+   },
+   "hint": "Think: 5 × ? = 15.",
+   "group": "d5"
+  },
+  {
+   "id": "d-20/5",
+   "prompt": "20 ÷ 5",
+   "answer": "4",
+   "model": {
+    "kind": "array",
+    "rows": 4,
+    "cols": 5
+   },
+   "hint": "Think: 5 × ? = 20.",
+   "group": "d5"
+  },
+  {
+   "id": "d-25/5",
+   "prompt": "25 ÷ 5",
+   "answer": "5",
+   "model": {
+    "kind": "array",
+    "rows": 5,
+    "cols": 5
+   },
+   "hint": "Think: 5 × ? = 25.",
+   "group": "d5"
+  },
+  {
+   "id": "d-30/5",
+   "prompt": "30 ÷ 5",
+   "answer": "6",
+   "model": {
+    "kind": "array",
+    "rows": 6,
+    "cols": 5
+   },
+   "hint": "Think: 5 × ? = 30.",
+   "group": "d5"
+  },
+  {
+   "id": "d-35/5",
+   "prompt": "35 ÷ 5",
+   "answer": "7",
+   "model": {
+    "kind": "array",
+    "rows": 7,
+    "cols": 5
+   },
+   "hint": "Think: 5 × ? = 35.",
+   "group": "d5"
+  },
+  {
+   "id": "d-40/5",
+   "prompt": "40 ÷ 5",
+   "answer": "8",
+   "model": {
+    "kind": "array",
+    "rows": 8,
+    "cols": 5
+   },
+   "hint": "Think: 5 × ? = 40.",
+   "group": "d5"
+  },
+  {
+   "id": "d-45/5",
+   "prompt": "45 ÷ 5",
+   "answer": "9",
+   "model": {
+    "kind": "array",
+    "rows": 9,
+    "cols": 5
+   },
+   "hint": "Think: 5 × ? = 45.",
+   "group": "d5"
+  },
+  {
+   "id": "d-50/5",
+   "prompt": "50 ÷ 5",
+   "answer": "10",
+   "model": {
+    "kind": "array",
+    "rows": 10,
+    "cols": 5
+   },
+   "hint": "Think: 5 × ? = 50.",
+   "group": "d5"
+  },
+  {
+   "id": "d-1/1",
+   "prompt": "1 ÷ 1",
+   "answer": "1",
+   "model": {
+    "kind": "array",
+    "rows": 1,
+    "cols": 1
+   },
+   "hint": "Think: 1 × ? = 1.",
+   "group": "d1"
+  },
+  {
+   "id": "d-2/1",
+   "prompt": "2 ÷ 1",
+   "answer": "2",
+   "model": {
+    "kind": "array",
+    "rows": 2,
+    "cols": 1
+   },
+   "hint": "Think: 1 × ? = 2.",
+   "group": "d1"
+  },
+  {
+   "id": "d-3/1",
+   "prompt": "3 ÷ 1",
+   "answer": "3",
+   "model": {
+    "kind": "array",
+    "rows": 3,
+    "cols": 1
+   },
+   "hint": "Think: 1 × ? = 3.",
+   "group": "d1"
+  },
+  {
+   "id": "d-4/1",
+   "prompt": "4 ÷ 1",
+   "answer": "4",
+   "model": {
+    "kind": "array",
+    "rows": 4,
+    "cols": 1
+   },
+   "hint": "Think: 1 × ? = 4.",
+   "group": "d1"
+  },
+  {
+   "id": "d-5/1",
+   "prompt": "5 ÷ 1",
+   "answer": "5",
+   "model": {
+    "kind": "array",
+    "rows": 5,
+    "cols": 1
+   },
+   "hint": "Think: 1 × ? = 5.",
+   "group": "d1"
+  },
+  {
+   "id": "d-6/1",
+   "prompt": "6 ÷ 1",
+   "answer": "6",
+   "model": {
+    "kind": "array",
+    "rows": 6,
+    "cols": 1
+   },
+   "hint": "Think: 1 × ? = 6.",
+   "group": "d1"
+  },
+  {
+   "id": "d-7/1",
+   "prompt": "7 ÷ 1",
+   "answer": "7",
+   "model": {
+    "kind": "array",
+    "rows": 7,
+    "cols": 1
+   },
+   "hint": "Think: 1 × ? = 7.",
+   "group": "d1"
+  },
+  {
+   "id": "d-8/1",
+   "prompt": "8 ÷ 1",
+   "answer": "8",
+   "model": {
+    "kind": "array",
+    "rows": 8,
+    "cols": 1
+   },
+   "hint": "Think: 1 × ? = 8.",
+   "group": "d1"
+  },
+  {
+   "id": "d-9/1",
+   "prompt": "9 ÷ 1",
+   "answer": "9",
+   "model": {
+    "kind": "array",
+    "rows": 9,
+    "cols": 1
+   },
+   "hint": "Think: 1 × ? = 9.",
+   "group": "d1"
+  },
+  {
+   "id": "d-10/1",
+   "prompt": "10 ÷ 1",
+   "answer": "10",
+   "model": {
+    "kind": "array",
+    "rows": 10,
+    "cols": 1
+   },
+   "hint": "Think: 1 × ? = 10.",
+   "group": "d1"
+  },
+  {
+   "id": "d-3/3",
+   "prompt": "3 ÷ 3",
+   "answer": "1",
+   "model": {
+    "kind": "array",
+    "rows": 1,
+    "cols": 3
+   },
+   "hint": "Think: 3 × ? = 3.",
+   "group": "d3"
+  },
+  {
+   "id": "d-6/3",
+   "prompt": "6 ÷ 3",
+   "answer": "2",
+   "model": {
+    "kind": "array",
+    "rows": 2,
+    "cols": 3
+   },
+   "hint": "Think: 3 × ? = 6.",
+   "group": "d3"
+  },
+  {
+   "id": "d-9/3",
+   "prompt": "9 ÷ 3",
+   "answer": "3",
+   "model": {
+    "kind": "array",
+    "rows": 3,
+    "cols": 3
+   },
+   "hint": "Think: 3 × ? = 9.",
+   "group": "d3"
+  },
+  {
+   "id": "d-12/3",
+   "prompt": "12 ÷ 3",
+   "answer": "4",
+   "model": {
+    "kind": "array",
+    "rows": 4,
+    "cols": 3
+   },
+   "hint": "Think: 3 × ? = 12.",
+   "group": "d3"
+  },
+  {
+   "id": "d-15/3",
+   "prompt": "15 ÷ 3",
+   "answer": "5",
+   "model": {
+    "kind": "array",
+    "rows": 5,
+    "cols": 3
+   },
+   "hint": "Think: 3 × ? = 15.",
+   "group": "d3"
+  },
+  {
+   "id": "d-18/3",
+   "prompt": "18 ÷ 3",
+   "answer": "6",
+   "model": {
+    "kind": "array",
+    "rows": 6,
+    "cols": 3
+   },
+   "hint": "Think: 3 × ? = 18.",
+   "group": "d3"
+  },
+  {
+   "id": "d-21/3",
+   "prompt": "21 ÷ 3",
+   "answer": "7",
+   "model": {
+    "kind": "array",
+    "rows": 7,
+    "cols": 3
+   },
+   "hint": "Think: 3 × ? = 21.",
+   "group": "d3"
+  },
+  {
+   "id": "d-24/3",
+   "prompt": "24 ÷ 3",
+   "answer": "8",
+   "model": {
+    "kind": "array",
+    "rows": 8,
+    "cols": 3
+   },
+   "hint": "Think: 3 × ? = 24.",
+   "group": "d3"
+  },
+  {
+   "id": "d-27/3",
+   "prompt": "27 ÷ 3",
+   "answer": "9",
+   "model": {
+    "kind": "array",
+    "rows": 9,
+    "cols": 3
+   },
+   "hint": "Think: 3 × ? = 27.",
+   "group": "d3"
+  },
+  {
+   "id": "d-30/3",
+   "prompt": "30 ÷ 3",
+   "answer": "10",
+   "model": {
+    "kind": "array",
+    "rows": 10,
+    "cols": 3
+   },
+   "hint": "Think: 3 × ? = 30.",
+   "group": "d3"
+  },
+  {
+   "id": "d-4/4",
+   "prompt": "4 ÷ 4",
+   "answer": "1",
+   "model": {
+    "kind": "array",
+    "rows": 1,
+    "cols": 4
+   },
+   "hint": "Think: 4 × ? = 4.",
+   "group": "d4"
+  },
+  {
+   "id": "d-8/4",
+   "prompt": "8 ÷ 4",
+   "answer": "2",
+   "model": {
+    "kind": "array",
+    "rows": 2,
+    "cols": 4
+   },
+   "hint": "Think: 4 × ? = 8.",
+   "group": "d4"
+  },
+  {
+   "id": "d-12/4",
+   "prompt": "12 ÷ 4",
+   "answer": "3",
+   "model": {
+    "kind": "array",
+    "rows": 3,
+    "cols": 4
+   },
+   "hint": "Think: 4 × ? = 12.",
+   "group": "d4"
+  },
+  {
+   "id": "d-16/4",
+   "prompt": "16 ÷ 4",
+   "answer": "4",
+   "model": {
+    "kind": "array",
+    "rows": 4,
+    "cols": 4
+   },
+   "hint": "Think: 4 × ? = 16.",
+   "group": "d4"
+  },
+  {
+   "id": "d-20/4",
+   "prompt": "20 ÷ 4",
+   "answer": "5",
+   "model": {
+    "kind": "array",
+    "rows": 5,
+    "cols": 4
+   },
+   "hint": "Think: 4 × ? = 20.",
+   "group": "d4"
+  },
+  {
+   "id": "d-24/4",
+   "prompt": "24 ÷ 4",
+   "answer": "6",
+   "model": {
+    "kind": "array",
+    "rows": 6,
+    "cols": 4
+   },
+   "hint": "Think: 4 × ? = 24.",
+   "group": "d4"
+  },
+  {
+   "id": "d-28/4",
+   "prompt": "28 ÷ 4",
+   "answer": "7",
+   "model": {
+    "kind": "array",
+    "rows": 7,
+    "cols": 4
+   },
+   "hint": "Think: 4 × ? = 28.",
+   "group": "d4"
+  },
+  {
+   "id": "d-32/4",
+   "prompt": "32 ÷ 4",
+   "answer": "8",
+   "model": {
+    "kind": "array",
+    "rows": 8,
+    "cols": 4
+   },
+   "hint": "Think: 4 × ? = 32.",
+   "group": "d4"
+  },
+  {
+   "id": "d-36/4",
+   "prompt": "36 ÷ 4",
+   "answer": "9",
+   "model": {
+    "kind": "array",
+    "rows": 9,
+    "cols": 4
+   },
+   "hint": "Think: 4 × ? = 36.",
+   "group": "d4"
+  },
+  {
+   "id": "d-40/4",
+   "prompt": "40 ÷ 4",
+   "answer": "10",
+   "model": {
+    "kind": "array",
+    "rows": 10,
+    "cols": 4
+   },
+   "hint": "Think: 4 × ? = 40.",
+   "group": "d4"
+  },
+  {
+   "id": "d-9/9",
+   "prompt": "9 ÷ 9",
+   "answer": "1",
+   "model": {
+    "kind": "array",
+    "rows": 1,
+    "cols": 9
+   },
+   "hint": "Think: 9 × ? = 9.",
+   "group": "d9"
+  },
+  {
+   "id": "d-18/9",
+   "prompt": "18 ÷ 9",
+   "answer": "2",
+   "model": {
+    "kind": "array",
+    "rows": 2,
+    "cols": 9
+   },
+   "hint": "Think: 9 × ? = 18.",
+   "group": "d9"
+  },
+  {
+   "id": "d-27/9",
+   "prompt": "27 ÷ 9",
+   "answer": "3",
+   "model": {
+    "kind": "array",
+    "rows": 3,
+    "cols": 9
+   },
+   "hint": "Think: 9 × ? = 27.",
+   "group": "d9"
+  },
+  {
+   "id": "d-36/9",
+   "prompt": "36 ÷ 9",
+   "answer": "4",
+   "model": {
+    "kind": "array",
+    "rows": 4,
+    "cols": 9
+   },
+   "hint": "Think: 9 × ? = 36.",
+   "group": "d9"
+  },
+  {
+   "id": "d-45/9",
+   "prompt": "45 ÷ 9",
+   "answer": "5",
+   "model": {
+    "kind": "array",
+    "rows": 5,
+    "cols": 9
+   },
+   "hint": "Think: 9 × ? = 45.",
+   "group": "d9"
+  },
+  {
+   "id": "d-54/9",
+   "prompt": "54 ÷ 9",
+   "answer": "6",
+   "model": {
+    "kind": "array",
+    "rows": 6,
+    "cols": 9
+   },
+   "hint": "Think: 9 × ? = 54.",
+   "group": "d9"
+  },
+  {
+   "id": "d-63/9",
+   "prompt": "63 ÷ 9",
+   "answer": "7",
+   "model": {
+    "kind": "array",
+    "rows": 7,
+    "cols": 9
+   },
+   "hint": "Think: 9 × ? = 63.",
+   "group": "d9"
+  },
+  {
+   "id": "d-72/9",
+   "prompt": "72 ÷ 9",
+   "answer": "8",
+   "model": {
+    "kind": "array",
+    "rows": 8,
+    "cols": 9
+   },
+   "hint": "Think: 9 × ? = 72.",
+   "group": "d9"
+  },
+  {
+   "id": "d-81/9",
+   "prompt": "81 ÷ 9",
+   "answer": "9",
+   "model": {
+    "kind": "array",
+    "rows": 9,
+    "cols": 9
+   },
+   "hint": "Think: 9 × ? = 81.",
+   "group": "d9"
+  },
+  {
+   "id": "d-90/9",
+   "prompt": "90 ÷ 9",
+   "answer": "10",
+   "model": {
+    "kind": "array",
+    "rows": 10,
+    "cols": 9
+   },
+   "hint": "Think: 9 × ? = 90.",
+   "group": "d9"
+  },
+  {
+   "id": "d-6/6",
+   "prompt": "6 ÷ 6",
+   "answer": "1",
+   "model": {
+    "kind": "array",
+    "rows": 1,
+    "cols": 6
+   },
+   "hint": "Think: 6 × ? = 6.",
+   "group": "d6"
+  },
+  {
+   "id": "d-12/6",
+   "prompt": "12 ÷ 6",
+   "answer": "2",
+   "model": {
+    "kind": "array",
+    "rows": 2,
+    "cols": 6
+   },
+   "hint": "Think: 6 × ? = 12.",
+   "group": "d6"
+  },
+  {
+   "id": "d-18/6",
+   "prompt": "18 ÷ 6",
+   "answer": "3",
+   "model": {
+    "kind": "array",
+    "rows": 3,
+    "cols": 6
+   },
+   "hint": "Think: 6 × ? = 18.",
+   "group": "d6"
+  },
+  {
+   "id": "d-24/6",
+   "prompt": "24 ÷ 6",
+   "answer": "4",
+   "model": {
+    "kind": "array",
+    "rows": 4,
+    "cols": 6
+   },
+   "hint": "Think: 6 × ? = 24.",
+   "group": "d6"
+  },
+  {
+   "id": "d-30/6",
+   "prompt": "30 ÷ 6",
+   "answer": "5",
+   "model": {
+    "kind": "array",
+    "rows": 5,
+    "cols": 6
+   },
+   "hint": "Think: 6 × ? = 30.",
+   "group": "d6"
+  },
+  {
+   "id": "d-36/6",
+   "prompt": "36 ÷ 6",
+   "answer": "6",
+   "model": {
+    "kind": "array",
+    "rows": 6,
+    "cols": 6
+   },
+   "hint": "Think: 6 × ? = 36.",
+   "group": "d6"
+  },
+  {
+   "id": "d-42/6",
+   "prompt": "42 ÷ 6",
+   "answer": "7",
+   "model": {
+    "kind": "array",
+    "rows": 7,
+    "cols": 6
+   },
+   "hint": "Think: 6 × ? = 42.",
+   "group": "d6"
+  },
+  {
+   "id": "d-48/6",
+   "prompt": "48 ÷ 6",
+   "answer": "8",
+   "model": {
+    "kind": "array",
+    "rows": 8,
+    "cols": 6
+   },
+   "hint": "Think: 6 × ? = 48.",
+   "group": "d6"
+  },
+  {
+   "id": "d-54/6",
+   "prompt": "54 ÷ 6",
+   "answer": "9",
+   "model": {
+    "kind": "array",
+    "rows": 9,
+    "cols": 6
+   },
+   "hint": "Think: 6 × ? = 54.",
+   "group": "d6"
+  },
+  {
+   "id": "d-60/6",
+   "prompt": "60 ÷ 6",
+   "answer": "10",
+   "model": {
+    "kind": "array",
+    "rows": 10,
+    "cols": 6
+   },
+   "hint": "Think: 6 × ? = 60.",
+   "group": "d6"
+  },
+  {
+   "id": "d-7/7",
+   "prompt": "7 ÷ 7",
+   "answer": "1",
+   "model": {
+    "kind": "array",
+    "rows": 1,
+    "cols": 7
+   },
+   "hint": "Think: 7 × ? = 7.",
+   "group": "d7"
+  },
+  {
+   "id": "d-14/7",
+   "prompt": "14 ÷ 7",
+   "answer": "2",
+   "model": {
+    "kind": "array",
+    "rows": 2,
+    "cols": 7
+   },
+   "hint": "Think: 7 × ? = 14.",
+   "group": "d7"
+  },
+  {
+   "id": "d-21/7",
+   "prompt": "21 ÷ 7",
+   "answer": "3",
+   "model": {
+    "kind": "array",
+    "rows": 3,
+    "cols": 7
+   },
+   "hint": "Think: 7 × ? = 21.",
+   "group": "d7"
+  },
+  {
+   "id": "d-28/7",
+   "prompt": "28 ÷ 7",
+   "answer": "4",
+   "model": {
+    "kind": "array",
+    "rows": 4,
+    "cols": 7
+   },
+   "hint": "Think: 7 × ? = 28.",
+   "group": "d7"
+  },
+  {
+   "id": "d-35/7",
+   "prompt": "35 ÷ 7",
+   "answer": "5",
+   "model": {
+    "kind": "array",
+    "rows": 5,
+    "cols": 7
+   },
+   "hint": "Think: 7 × ? = 35.",
+   "group": "d7"
+  },
+  {
+   "id": "d-42/7",
+   "prompt": "42 ÷ 7",
+   "answer": "6",
+   "model": {
+    "kind": "array",
+    "rows": 6,
+    "cols": 7
+   },
+   "hint": "Think: 7 × ? = 42.",
+   "group": "d7"
+  },
+  {
+   "id": "d-49/7",
+   "prompt": "49 ÷ 7",
+   "answer": "7",
+   "model": {
+    "kind": "array",
+    "rows": 7,
+    "cols": 7
+   },
+   "hint": "Think: 7 × ? = 49.",
+   "group": "d7"
+  },
+  {
+   "id": "d-56/7",
+   "prompt": "56 ÷ 7",
+   "answer": "8",
+   "model": {
+    "kind": "array",
+    "rows": 8,
+    "cols": 7
+   },
+   "hint": "Think: 7 × ? = 56.",
+   "group": "d7"
+  },
+  {
+   "id": "d-63/7",
+   "prompt": "63 ÷ 7",
+   "answer": "9",
+   "model": {
+    "kind": "array",
+    "rows": 9,
+    "cols": 7
+   },
+   "hint": "Think: 7 × ? = 63.",
+   "group": "d7"
+  },
+  {
+   "id": "d-70/7",
+   "prompt": "70 ÷ 7",
+   "answer": "10",
+   "model": {
+    "kind": "array",
+    "rows": 10,
+    "cols": 7
+   },
+   "hint": "Think: 7 × ? = 70.",
+   "group": "d7"
+  },
+  {
+   "id": "d-8/8",
+   "prompt": "8 ÷ 8",
+   "answer": "1",
+   "model": {
+    "kind": "array",
+    "rows": 1,
+    "cols": 8
+   },
+   "hint": "Think: 8 × ? = 8.",
+   "group": "d8"
+  },
+  {
+   "id": "d-16/8",
+   "prompt": "16 ÷ 8",
+   "answer": "2",
+   "model": {
+    "kind": "array",
+    "rows": 2,
+    "cols": 8
+   },
+   "hint": "Think: 8 × ? = 16.",
+   "group": "d8"
+  },
+  {
+   "id": "d-24/8",
+   "prompt": "24 ÷ 8",
+   "answer": "3",
+   "model": {
+    "kind": "array",
+    "rows": 3,
+    "cols": 8
+   },
+   "hint": "Think: 8 × ? = 24.",
+   "group": "d8"
+  },
+  {
+   "id": "d-32/8",
+   "prompt": "32 ÷ 8",
+   "answer": "4",
+   "model": {
+    "kind": "array",
+    "rows": 4,
+    "cols": 8
+   },
+   "hint": "Think: 8 × ? = 32.",
+   "group": "d8"
+  },
+  {
+   "id": "d-40/8",
+   "prompt": "40 ÷ 8",
+   "answer": "5",
+   "model": {
+    "kind": "array",
+    "rows": 5,
+    "cols": 8
+   },
+   "hint": "Think: 8 × ? = 40.",
+   "group": "d8"
+  },
+  {
+   "id": "d-48/8",
+   "prompt": "48 ÷ 8",
+   "answer": "6",
+   "model": {
+    "kind": "array",
+    "rows": 6,
+    "cols": 8
+   },
+   "hint": "Think: 8 × ? = 48.",
+   "group": "d8"
+  },
+  {
+   "id": "d-56/8",
+   "prompt": "56 ÷ 8",
+   "answer": "7",
+   "model": {
+    "kind": "array",
+    "rows": 7,
+    "cols": 8
+   },
+   "hint": "Think: 8 × ? = 56.",
+   "group": "d8"
+  },
+  {
+   "id": "d-64/8",
+   "prompt": "64 ÷ 8",
+   "answer": "8",
+   "model": {
+    "kind": "array",
+    "rows": 8,
+    "cols": 8
+   },
+   "hint": "Think: 8 × ? = 64.",
+   "group": "d8"
+  },
+  {
+   "id": "d-72/8",
+   "prompt": "72 ÷ 8",
+   "answer": "9",
+   "model": {
+    "kind": "array",
+    "rows": 9,
+    "cols": 8
+   },
+   "hint": "Think: 8 × ? = 72.",
+   "group": "d8"
+  },
+  {
+   "id": "d-80/8",
+   "prompt": "80 ÷ 8",
+   "answer": "10",
+   "model": {
+    "kind": "array",
+    "rows": 10,
+    "cols": 8
+   },
+   "hint": "Think: 8 × ? = 80.",
+   "group": "d8"
+  }
+ ]
+}

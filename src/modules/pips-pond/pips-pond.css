@@ -1,0 +1,299 @@
+.pp {
+  align-items: center;
+}
+
+.pp-bar {
+  gap: 10px;
+  max-width: 1000px;
+}
+
+.pp-nav {
+  display: flex;
+  gap: 8px;
+}
+
+.pp .pill.on {
+  background: var(--accent);
+  color: var(--ink);
+}
+
+/* ---- pond scene ---- */
+.pp-pond-wrap {
+  width: 100%;
+  max-width: 1000px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pp-pond {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  max-height: 68vh;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: linear-gradient(#8fd8f0 0%, #4fb3d9 45%, #2f8fb8 100%);
+  touch-action: none;
+}
+
+.pp-sand {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 42%;
+  background: linear-gradient(#f3dca8, #e2c27f);
+  border-radius: 50% 50% 0 0 / 18% 18% 0 0;
+}
+
+.pp-decor {
+  position: absolute;
+  aspect-ratio: 1;
+  transform: translate(-50%, -100%);
+  touch-action: none;
+  cursor: grab;
+}
+
+.pp-decor.dragging {
+  transform: translate(-50%, -100%) scale(1.12);
+  cursor: grabbing;
+  z-index: 100 !important;
+}
+
+.pp-decor-art {
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: visible;
+}
+
+.pp-bubbles {
+  animation: pp-rise 2.4s ease-in infinite;
+}
+
+@keyframes pp-rise {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-30px);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pp-bubbles {
+    animation: none;
+  }
+}
+
+.pp-basket {
+  min-height: 88px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 3px dashed transparent;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  overflow-x: auto;
+}
+
+.pp-basket.open {
+  border-color: var(--accent);
+  background: rgba(255, 255, 255, 0.24);
+}
+
+.pp-basket-icon {
+  font-size: 2.4rem;
+}
+
+.pp-basket-item {
+  position: relative;
+  flex: 0 0 auto;
+  width: 72px;
+  height: 72px;
+  padding: 6px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.pp-basket-item b {
+  position: absolute;
+  right: 4px;
+  bottom: 2px;
+  font-size: 0.9rem;
+  color: var(--ink);
+}
+
+/* ---- shop ---- */
+.pp-shop {
+  width: 100%;
+  max-width: 1000px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pp-tabs {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.pp-tabs button {
+  width: 72px;
+  height: 64px;
+  border-radius: 18px;
+  font-size: 2rem;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.pp-tabs button[aria-selected='true'] {
+  background: var(--accent);
+}
+
+.pp-shop-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 14px;
+}
+
+.pp-card {
+  position: relative;
+  aspect-ratio: 1;
+  border-radius: 22px;
+  background: var(--surface);
+  color: var(--ink);
+  padding: 14px 14px 40px;
+  border: 5px solid transparent;
+  box-shadow: 0 5px 0 rgba(0, 0, 0, 0.18);
+}
+
+.pp-card svg {
+  width: 100%;
+  height: 100%;
+}
+
+.pp-card.picked {
+  border-color: var(--accent);
+}
+
+.pp-card.owned {
+  opacity: 0.55;
+}
+
+.pp-price {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 8px;
+  font-weight: 800;
+  font-size: 1.1rem;
+}
+
+.pp-have {
+  position: absolute;
+  top: 6px;
+  right: 10px;
+  font-weight: 800;
+}
+
+.pp-buybar {
+  position: sticky;
+  bottom: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 12px;
+  border-radius: 20px;
+  background: var(--bg);
+}
+
+.pp-buy-name {
+  font-weight: 800;
+  font-size: 1.2rem;
+}
+
+.pp-buybar .pill:disabled {
+  opacity: 0.45;
+}
+
+.pp-need {
+  font-weight: 700;
+}
+
+/* Shelves: rows of squishies standing on planks. */
+.pp-shelf {
+  width: 100%;
+  max-width: 900px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  row-gap: 28px;
+  padding: 8px 12px;
+}
+
+.pp-slot {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  padding-bottom: 14px;
+}
+
+/* the plank under each row segment */
+.pp-slot::after {
+  content: '';
+  position: absolute;
+  left: -6px;
+  right: -6px;
+  bottom: 30px;
+  height: 14px;
+  border-radius: 4px;
+  background: linear-gradient(#c8925c, #a3713f);
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.18);
+  z-index: 0;
+}
+
+.pp-slot figcaption {
+  margin-top: 30px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.sq-toy {
+  width: clamp(120px, 26vw, 170px);
+  aspect-ratio: 120 / 104;
+  position: relative;
+  z-index: 1;
+  touch-action: none;
+  -webkit-touch-callout: none;
+  cursor: pointer;
+}
+
+.sq-body {
+  width: 100%;
+  height: 100%;
+  transform-origin: 50% 94%;
+  will-change: transform;
+}
+
+.sq-art {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  display: block;
+}
+
+.pp-shelf-pip {
+  width: 150px;
+  height: 100px;
+  align-self: flex-end;
+  margin: -10px 20px -40px 0;
+}

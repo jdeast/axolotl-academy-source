@@ -1,0 +1,49 @@
+{
+  "id": "decodable-2-pip-and-a-dog",
+  "title": "Pip and a Dog",
+  "author": "Axolotl Academy",
+  "level": 1,
+  "license": "CC0-1.0",
+  "attribution": "Written and drawn for Axolotl Academy",
+  "sourceUrl": "https://github.com/jdeast/axolotl-academy-source",
+  "format": "picture",
+  "pages": [
+    {
+      "text": "Pip and a dog sit on a mat.",
+      "image": "page-01.svg"
+    },
+    {
+      "text": "A dog digs.",
+      "image": "page-02.svg"
+    },
+    {
+      "text": "Pip digs and digs. Pip can not dig a pit.",
+      "image": "page-03.svg"
+    },
+    {
+      "text": "I can dig! I dig a pit.",
+      "image": "page-04.svg"
+    },
+    {
+      "text": "A cat taps on a pot.",
+      "image": "page-05.svg"
+    },
+    {
+      "text": "No, dog, no! Go to a mat.",
+      "image": "page-06.svg"
+    },
+    {
+      "text": "Pip and a dog nap on a mat.",
+      "image": "page-07.svg"
+    }
+  ],
+  "decodable": {
+    "group": "mdgock",
+    "tricky": [
+      "I",
+      "no",
+      "go",
+      "to"
+    ]
+  }
+}

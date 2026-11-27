@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" data-title="Dumpling" data-level="medium">
+  <g id="step-1">
+    <path d="M30 150C25 100 60 60 100 60C140 60 175 100 170 150Z"/>
+  </g>
+  <g id="step-2">
+    <path d="M100 60L82 92M100 60L95 96M100 60L105 96M100 60L118 92"/>
+  </g>
+  <g id="step-3">
+    <path d="M73 112a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"/>
+    <path d="M117 112a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"/>
+    <path d="M90 125q10 8 20 0"/>
+  </g>
+  <g id="step-4">
+    <path d="M56 128a9 5 0 1 0 18 0a9 5 0 1 0 -18 0"/>
+    <path d="M126 128a9 5 0 1 0 18 0a9 5 0 1 0 -18 0"/>
+  </g>
+  <g id="step-5">
+    <path d="M10 160a90 16 0 1 0 180 0a90 16 0 1 0 -180 0"/>
+  </g>
+</svg>

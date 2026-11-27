@@ -1,0 +1,68 @@
+{
+  "id": "the-railway-children",
+  "level": 6,
+  "license": "PD-US",
+  "attribution": "E. Nesbit (1906)",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1874",
+  "title": "The Railway Children",
+  "author": "E. Nesbit",
+  "format": "chapters",
+  "chapters": [
+    {
+      "title": "Chapter I. The beginning of things.",
+      "file": "ch-01.json"
+    },
+    {
+      "title": "Chapter II. Peter's coal-mine.",
+      "file": "ch-02.json"
+    },
+    {
+      "title": "Chapter III. The old gentleman.",
+      "file": "ch-03.json"
+    },
+    {
+      "title": "Chapter IV. The engine-burglar.",
+      "file": "ch-04.json"
+    },
+    {
+      "title": "Chapter V. Prisoners and captives.",
+      "file": "ch-05.json"
+    },
+    {
+      "title": "Chapter VI. Saviours of the train.",
+      "file": "ch-06.json"
+    },
+    {
+      "title": "Chapter VII. For valour.",
+      "file": "ch-07.json"
+    },
+    {
+      "title": "Chapter VIII. The amateur firemen.",
+      "file": "ch-08.json"
+    },
+    {
+      "title": "Chapter IX. The pride of Perks.",
+      "file": "ch-09.json"
+    },
+    {
+      "title": "Chapter X. The terrible secret.",
+      "file": "ch-10.json"
+    },
+    {
+      "title": "Chapter XI. The hound in the red jersey.",
+      "file": "ch-11.json"
+    },
+    {
+      "title": "Chapter XII. What Bobbie brought home.",
+      "file": "ch-12.json"
+    },
+    {
+      "title": "Chapter XIII. The hound's grandfather.",
+      "file": "ch-13.json"
+    },
+    {
+      "title": "Chapter XIV. The End.",
+      "file": "ch-14.json"
+    }
+  ]
+}

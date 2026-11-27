@@ -1,0 +1,104 @@
+{
+  "id": "heidi",
+  "level": 6,
+  "license": "PD-US",
+  "attribution": "Johanna Spyri, translated by Helen B. Dole (1880, 1899)",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1448",
+  "title": "Heidi",
+  "author": "Johanna Spyri",
+  "format": "chapters",
+  "chapters": [
+    {
+      "title": "CHAPTER I. UP THE MOUNTAIN TO ALM-UNCLE",
+      "file": "ch-01.json"
+    },
+    {
+      "title": "CHAPTER II. AT HOME WITH GRANDFATHER",
+      "file": "ch-02.json"
+    },
+    {
+      "title": "CHAPTER III. OUT WITH THE GOATS",
+      "file": "ch-03.json"
+    },
+    {
+      "title": "CHAPTER IV. THE VISIT TO GRANDMOTHER",
+      "file": "ch-04.json"
+    },
+    {
+      "title": "CHAPTER V. TWO VISITS AND WHAT CAME OF THEM",
+      "file": "ch-05.json"
+    },
+    {
+      "title": "CHAPTER VI. A NEW CHAPTER ABOUT NEW THINGS",
+      "file": "ch-06.json"
+    },
+    {
+      "title": "CHAPTER VII. FRAULEIN ROTTENMEIER SPENDS AN UNCOMFORTABLE DAY",
+      "file": "ch-07.json"
+    },
+    {
+      "title": "CHAPTER VIII. THERE IS GREAT COMMOTION IN THE LARGE HOUSE",
+      "file": "ch-08.json"
+    },
+    {
+      "title": "CHAPTER IX. HERR SESEMANN HEARS OF THINGS WHICH ARE NEW TO HIM",
+      "file": "ch-09.json"
+    },
+    {
+      "title": "CHAPTER X. ANOTHER GRANDMOTHER",
+      "file": "ch-10.json"
+    },
+    {
+      "title": "CHAPTER XI. HEIDI GAINS IN ONE WAY AND LOSES IN ANOTHER",
+      "file": "ch-11.json"
+    },
+    {
+      "title": "CHAPTER XII. A GHOST IN THE HOUSE",
+      "file": "ch-12.json"
+    },
+    {
+      "title": "CHAPTER XIII. A SUMMER EVENING ON THE MOUNTAIN",
+      "file": "ch-13.json"
+    },
+    {
+      "title": "CHAPTER XIV. SUNDAY BELLS",
+      "file": "ch-14.json"
+    },
+    {
+      "title": "CHAPTER XV. PREPARATIONS FOR A JOURNEY",
+      "file": "ch-15.json"
+    },
+    {
+      "title": "CHAPTER XVI. A VISITOR",
+      "file": "ch-16.json"
+    },
+    {
+      "title": "CHAPTER XVII. A COMPENSATION",
+      "file": "ch-17.json"
+    },
+    {
+      "title": "CHAPTER XVIII. WINTER IN DORFLI",
+      "file": "ch-18.json"
+    },
+    {
+      "title": "CHAPTER XIX. THE WINTER CONTINUES",
+      "file": "ch-19.json"
+    },
+    {
+      "title": "CHAPTER XX. NEWS FROM DISTANT FRIENDS",
+      "file": "ch-20.json"
+    },
+    {
+      "title": "CHAPTER XXI. HOW LIFE WENT ON AT GRANDFATHER'S",
+      "file": "ch-21.json"
+    },
+    {
+      "title": "CHAPTER XXII. SOMETHING UNEXPECTED HAPPENS",
+      "file": "ch-22.json"
+    },
+    {
+      "title": "CHAPTER XXIII. \"GOOD-BYE TILL WE MEET AGAIN\"",
+      "file": "ch-23.json"
+    }
+  ]
+}

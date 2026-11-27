@@ -1,0 +1,36 @@
+{
+  "id": "pip-and-the-shiny-pebble",
+  "title": "Pip and the Shiny Pebble",
+  "author": "Axolotl Academy",
+  "level": 1,
+  "license": "CC0-1.0",
+  "attribution": "Written and drawn for Axolotl Academy",
+  "sourceUrl": "https://github.com/jdeast/axolotl-academy-source",
+  "format": "picture",
+  "pages": [
+    {
+      "text": "Pip swims in the pond.",
+      "image": "page-01.svg"
+    },
+    {
+      "text": "Pip sees a shiny pebble.",
+      "image": "page-02.svg"
+    },
+    {
+      "text": "Pip wants the pebble.",
+      "image": "page-03.svg"
+    },
+    {
+      "text": "Oh no! A crab has it.",
+      "image": "page-04.svg"
+    },
+    {
+      "text": "\"Can we share?\" asks Pip.",
+      "image": "page-05.svg"
+    },
+    {
+      "text": "Now the pebble is in the middle. Pip and Crab are friends.",
+      "image": "page-06.svg"
+    }
+  ]
+}

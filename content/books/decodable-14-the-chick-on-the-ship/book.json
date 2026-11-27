@@ -1,0 +1,51 @@
+{
+  "id": "decodable-14-the-chick-on-the-ship",
+  "title": "The Chick on the Ship",
+  "author": "Axolotl Academy",
+  "level": 1,
+  "license": "CC0-1.0",
+  "attribution": "Written and drawn for Axolotl Academy",
+  "sourceUrl": "https://github.com/jdeast/axolotl-academy-source",
+  "format": "picture",
+  "pages": [
+    {
+      "text": "Pip and a chick get on a ship.",
+      "image": "page-01.svg"
+    },
+    {
+      "text": "The ship can chug. Chug, chug, chug!",
+      "image": "page-02.svg"
+    },
+    {
+      "text": "The ship is quick! Splash!",
+      "image": "page-03.svg"
+    },
+    {
+      "text": "The chick has a red hat. Pip has a net.",
+      "image": "page-04.svg"
+    },
+    {
+      "text": "Pip gets a fish in the net.",
+      "image": "page-05.svg"
+    },
+    {
+      "text": "The chick gets a bug.",
+      "image": "page-06.svg"
+    },
+    {
+      "text": "Yum, said the chick. This is fun, said Pip.",
+      "image": "page-07.svg"
+    },
+    {
+      "text": "The ship chugs back. Pip and the chick nap on the deck.",
+      "image": "page-08.svg"
+    }
+  ],
+  "decodable": {
+    "group": "ck-sh-ch-th",
+    "tricky": [
+      "the",
+      "said"
+    ]
+  }
+}

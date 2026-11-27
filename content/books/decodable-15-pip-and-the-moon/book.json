@@ -1,0 +1,52 @@
+{
+  "id": "decodable-15-pip-and-the-moon",
+  "title": "Pip and the Moon",
+  "author": "Axolotl Academy",
+  "level": 1,
+  "license": "CC0-1.0",
+  "attribution": "Written and drawn for Axolotl Academy",
+  "sourceUrl": "https://github.com/jdeast/axolotl-academy-source",
+  "format": "picture",
+  "pages": [
+    {
+      "text": "Pip is in bed. Pip can not sleep.",
+      "image": "page-01.svg"
+    },
+    {
+      "text": "Pip looks up. Pip sees the moon!",
+      "image": "page-02.svg"
+    },
+    {
+      "text": "Pip sings a song to the moon.",
+      "image": "page-03.svg"
+    },
+    {
+      "text": "Sing, sing, sing! A moon song!",
+      "image": "page-04.svg"
+    },
+    {
+      "text": "A frog sings back. Ribbit!",
+      "image": "page-05.svg"
+    },
+    {
+      "text": "Then a bee sings. Buzz, buzz!",
+      "image": "page-06.svg"
+    },
+    {
+      "text": "Pip and the frog and the bee all sing.",
+      "image": "page-07.svg"
+    },
+    {
+      "text": "Then Pip sleeps. Shh!",
+      "image": "page-08.svg"
+    }
+  ],
+  "decodable": {
+    "group": "ng-ee-oo-ai",
+    "tricky": [
+      "the",
+      "to",
+      "all"
+    ]
+  }
+}

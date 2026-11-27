@@ -1,0 +1,40 @@
+{
+  "id": "decodable-6-an-ant-in-a-pit",
+  "title": "An Ant in a Pit",
+  "author": "Axolotl Academy",
+  "level": 1,
+  "license": "CC0-1.0",
+  "attribution": "Written and drawn for Axolotl Academy",
+  "sourceUrl": "https://github.com/jdeast/axolotl-academy-source",
+  "format": "picture",
+  "pages": [
+    {
+      "text": "Pip sits in a pit.",
+      "image": "page-01.svg"
+    },
+    {
+      "text": "An ant! An ant sits in a pit.",
+      "image": "page-02.svg"
+    },
+    {
+      "text": "Pip pats an ant. Pat, pat, pat.",
+      "image": "page-03.svg"
+    },
+    {
+      "text": "An ant taps Pip. Tap, tap, tap.",
+      "image": "page-04.svg"
+    },
+    {
+      "text": "Pip tips a tin. An ant sits in a tin.",
+      "image": "page-05.svg"
+    },
+    {
+      "text": "Pip naps in a pit. An ant naps in a tin.",
+      "image": "page-06.svg"
+    }
+  ],
+  "decodable": {
+    "group": "satpin",
+    "tricky": []
+  }
+}

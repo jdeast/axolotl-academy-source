@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" data-title="Flower" data-level="medium">
+  <g id="step-1">
+    <path d="M84 75a16 16 0 1 0 32 0a16 16 0 1 0 -32 0"/>
+  </g>
+  <g id="step-2">
+    <path d="M88 45a12 16 0 1 0 24 0a12 16 0 1 0 -24 0"/>
+    <path d="M88 105a12 16 0 1 0 24 0a12 16 0 1 0 -24 0"/>
+    <path d="M54 75a16 12 0 1 0 32 0a16 12 0 1 0 -32 0"/>
+    <path d="M114 75a16 12 0 1 0 32 0a16 12 0 1 0 -32 0"/>
+  </g>
+  <g id="step-3">
+    <path d="M100 105Q96 150 100 185"/>
+  </g>
+  <g id="step-4">
+    <path d="M99 150Q75 130 60 140Q80 160 99 152"/>
+    <path d="M100 165Q125 145 140 155Q120 175 100 167"/>
+  </g>
+  <g id="step-5">
+    <path d="M60 185h80"/>
+  </g>
+</svg>

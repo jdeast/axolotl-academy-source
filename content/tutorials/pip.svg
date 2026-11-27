@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" data-title="Pip the Axolotl" data-level="medium">
+  <g id="step-1">
+    <path d="M92 95a38 38 0 1 0 76 0a38 38 0 1 0 -76 0"/>
+  </g>
+  <g id="step-2">
+    <path d="M43 125a42 24 0 1 0 84 0a42 24 0 1 0 -84 0"/>
+  </g>
+  <g id="step-3">
+    <path d="M45 125Q20 105 12 128Q25 145 45 135"/>
+  </g>
+  <g id="step-4">
+    <path d="M98 70q-14-10-24-6"/>
+    <path d="M104 60q-8-16-20-18"/>
+    <path d="M156 70q14-10 24-6"/>
+    <path d="M150 60q8-16 20-18"/>
+  </g>
+  <g id="step-5">
+    <path d="M113 88a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"/>
+    <path d="M141 88a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"/>
+    <path d="M120 108q12 10 24 0"/>
+  </g>
+  <g id="step-6">
+    <path d="M70 147v20M100 147v20"/>
+  </g>
+</svg>

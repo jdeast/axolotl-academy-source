@@ -1,0 +1,1472 @@
+{
+ "id": "times",
+ "title": "Times tables",
+ "groups": [
+  "x2",
+  "x10",
+  "x5",
+  "x1",
+  "x0",
+  "squares",
+  "x3",
+  "x4",
+  "x9",
+  "x6",
+  "x7"
+ ],
+ "items": [
+  {
+   "id": "t-2x2",
+   "prompt": "2 × 2",
+   "answer": "4",
+   "model": {
+    "kind": "array",
+    "rows": 2,
+    "cols": 2
+   },
+   "hint": "Double 2: 2 + 2.",
+   "group": "x2"
+  },
+  {
+   "id": "t-2x3",
+   "prompt": "2 × 3",
+   "answer": "6",
+   "model": {
+    "kind": "array",
+    "rows": 2,
+    "cols": 3
+   },
+   "hint": "Double 3: 3 + 3.",
+   "group": "x2"
+  },
+  {
+   "id": "t-3x2",
+   "prompt": "3 × 2",
+   "answer": "6",
+   "model": {
+    "kind": "array",
+    "rows": 3,
+    "cols": 2
+   },
+   "hint": "Double 3: 3 + 3.",
+   "group": "x2"
+  },
+  {
+   "id": "t-2x4",
+   "prompt": "2 × 4",
+   "answer": "8",
+   "model": {
+    "kind": "array",
+    "rows": 2,
+    "cols": 4
+   },
+   "hint": "Double 4: 4 + 4.",
+   "group": "x2"
+  },
+  {
+   "id": "t-4x2",
+   "prompt": "4 × 2",
+   "answer": "8",
+   "model": {
+    "kind": "array",
+    "rows": 4,
+    "cols": 2
+   },
+   "hint": "Double 4: 4 + 4.",
+   "group": "x2"
+  },
+  {
+   "id": "t-2x5",
+   "prompt": "2 × 5",
+   "answer": "10",
+   "model": {
+    "kind": "array",
+    "rows": 2,
+    "cols": 5
+   },
+   "hint": "Double 5: 5 + 5.",
+   "group": "x2"
+  },
+  {
+   "id": "t-5x2",
+   "prompt": "5 × 2",
+   "answer": "10",
+   "model": {
+    "kind": "array",
+    "rows": 5,
+    "cols": 2
+   },
+   "hint": "Double 5: 5 + 5.",
+   "group": "x2"
+  },
+  {
+   "id": "t-2x6",
+   "prompt": "2 × 6",
+   "answer": "12",
+   "model": {
+    "kind": "array",
+    "rows": 2,
+    "cols": 6
+   },
+   "hint": "Double 6: 6 + 6.",
+   "group": "x2"
+  },
+  {
+   "id": "t-6x2",
+   "prompt": "6 × 2",
+   "answer": "12",
+   "model": {
+    "kind": "array",
+    "rows": 6,
+    "cols": 2
+   },
+   "hint": "Double 6: 6 + 6.",
+   "group": "x2"
+  },
+  {
+   "id": "t-2x7",
+   "prompt": "2 × 7",
+   "answer": "14",
+   "model": {
+    "kind": "array",
+    "rows": 2,
+    "cols": 7
+   },
+   "hint": "Double 7: 7 + 7.",
+   "group": "x2"
+  },
+  {
+   "id": "t-7x2",
+   "prompt": "7 × 2",
+   "answer": "14",
+   "model": {
+    "kind": "array",
+    "rows": 7,
+    "cols": 2
+   },
+   "hint": "Double 7: 7 + 7.",
+   "group": "x2"
+  },
+  {
+   "id": "t-2x8",
+   "prompt": "2 × 8",
+   "answer": "16",
+   "model": {
+    "kind": "array",
+    "rows": 2,
+    "cols": 8
+   },
+   "hint": "Double 8: 8 + 8.",
+   "group": "x2"
+  },
+  {
+   "id": "t-8x2",
+   "prompt": "8 × 2",
+   "answer": "16",
+   "model": {
+    "kind": "array",
+    "rows": 8,
+    "cols": 2
+   },
+   "hint": "Double 8: 8 + 8.",
+   "group": "x2"
+  },
+  {
+   "id": "t-2x9",
+   "prompt": "2 × 9",
+   "answer": "18",
+   "model": {
+    "kind": "array",
+    "rows": 2,
+    "cols": 9
+   },
+   "hint": "Double 9: 9 + 9.",
+   "group": "x2"
+  },
+  {
+   "id": "t-9x2",
+   "prompt": "9 × 2",
+   "answer": "18",
+   "model": {
+    "kind": "array",
+    "rows": 9,
+    "cols": 2
+   },
+   "hint": "Double 9: 9 + 9.",
+   "group": "x2"
+  },
+  {
+   "id": "t-2x10",
+   "prompt": "2 × 10",
+   "answer": "20",
+   "model": {
+    "kind": "array",
+    "rows": 2,
+    "cols": 10
+   },
+   "hint": "Double 10: 10 + 10.",
+   "group": "x2"
+  },
+  {
+   "id": "t-10x2",
+   "prompt": "10 × 2",
+   "answer": "20",
+   "model": {
+    "kind": "array",
+    "rows": 10,
+    "cols": 2
+   },
+   "hint": "Double 10: 10 + 10.",
+   "group": "x2"
+  },
+  {
+   "id": "t-10x3",
+   "prompt": "10 × 3",
+   "answer": "30",
+   "model": {
+    "kind": "array",
+    "rows": 10,
+    "cols": 3
+   },
+   "hint": "3 tens. Put a zero after 3.",
+   "group": "x10"
+  },
+  {
+   "id": "t-3x10",
+   "prompt": "3 × 10",
+   "answer": "30",
+   "model": {
+    "kind": "array",
+    "rows": 3,
+    "cols": 10
+   },
+   "hint": "3 tens. Put a zero after 3.",
+   "group": "x10"
+  },
+  {
+   "id": "t-10x4",
+   "prompt": "10 × 4",
+   "answer": "40",
+   "model": {
+    "kind": "array",
+    "rows": 10,
+    "cols": 4
+   },
+   "hint": "4 tens. Put a zero after 4.",
+   "group": "x10"
+  },
+  {
+   "id": "t-4x10",
+   "prompt": "4 × 10",
+   "answer": "40",
+   "model": {
+    "kind": "array",
+    "rows": 4,
+    "cols": 10
+   },
+   "hint": "4 tens. Put a zero after 4.",
+   "group": "x10"
+  },
+  {
+   "id": "t-10x5",
+   "prompt": "10 × 5",
+   "answer": "50",
+   "model": {
+    "kind": "array",
+    "rows": 10,
+    "cols": 5
+   },
+   "hint": "5 tens. Put a zero after 5.",
+   "group": "x10"
+  },
+  {
+   "id": "t-5x10",
+   "prompt": "5 × 10",
+   "answer": "50",
+   "model": {
+    "kind": "array",
+    "rows": 5,
+    "cols": 10
+   },
+   "hint": "5 tens. Put a zero after 5.",
+   "group": "x10"
+  },
+  {
+   "id": "t-10x6",
+   "prompt": "10 × 6",
+   "answer": "60",
+   "model": {
+    "kind": "array",
+    "rows": 10,
+    "cols": 6
+   },
+   "hint": "6 tens. Put a zero after 6.",
+   "group": "x10"
+  },
+  {
+   "id": "t-6x10",
+   "prompt": "6 × 10",
+   "answer": "60",
+   "model": {
+    "kind": "array",
+    "rows": 6,
+    "cols": 10
+   },
+   "hint": "6 tens. Put a zero after 6.",
+   "group": "x10"
+  },
+  {
+   "id": "t-10x7",
+   "prompt": "10 × 7",
+   "answer": "70",
+   "model": {
+    "kind": "array",
+    "rows": 10,
+    "cols": 7
+   },
+   "hint": "7 tens. Put a zero after 7.",
+   "group": "x10"
+  },
+  {
+   "id": "t-7x10",
+   "prompt": "7 × 10",
+   "answer": "70",
+   "model": {
+    "kind": "array",
+    "rows": 7,
+    "cols": 10
+   },
+   "hint": "7 tens. Put a zero after 7.",
+   "group": "x10"
+  },
+  {
+   "id": "t-10x8",
+   "prompt": "10 × 8",
+   "answer": "80",
+   "model": {
+    "kind": "array",
+    "rows": 10,
+    "cols": 8
+   },
+   "hint": "8 tens. Put a zero after 8.",
+   "group": "x10"
+  },
+  {
+   "id": "t-8x10",
+   "prompt": "8 × 10",
+   "answer": "80",
+   "model": {
+    "kind": "array",
+    "rows": 8,
+    "cols": 10
+   },
+   "hint": "8 tens. Put a zero after 8.",
+   "group": "x10"
+  },
+  {
+   "id": "t-10x9",
+   "prompt": "10 × 9",
+   "answer": "90",
+   "model": {
+    "kind": "array",
+    "rows": 10,
+    "cols": 9
+   },
+   "hint": "9 tens. Put a zero after 9.",
+   "group": "x10"
+  },
+  {
+   "id": "t-9x10",
+   "prompt": "9 × 10",
+   "answer": "90",
+   "model": {
+    "kind": "array",
+    "rows": 9,
+    "cols": 10
+   },
+   "hint": "9 tens. Put a zero after 9.",
+   "group": "x10"
+  },
+  {
+   "id": "t-10x10",
+   "prompt": "10 × 10",
+   "answer": "100",
+   "model": {
+    "kind": "array",
+    "rows": 10,
+    "cols": 10
+   },
+   "hint": "10 tens. Put a zero after 10.",
+   "group": "x10"
+  },
+  {
+   "id": "t-5x3",
+   "prompt": "5 × 3",
+   "answer": "15",
+   "model": {
+    "kind": "array",
+    "rows": 5,
+    "cols": 3
+   },
+   "hint": "3 × 10 is 30. Half of that.",
+   "group": "x5"
+  },
+  {
+   "id": "t-3x5",
+   "prompt": "3 × 5",
+   "answer": "15",
+   "model": {
+    "kind": "array",
+    "rows": 3,
+    "cols": 5
+   },
+   "hint": "3 × 10 is 30. Half of that.",
+   "group": "x5"
+  },
+  {
+   "id": "t-5x4",
+   "prompt": "5 × 4",
+   "answer": "20",
+   "model": {
+    "kind": "array",
+    "rows": 5,
+    "cols": 4
+   },
+   "hint": "4 × 10 is 40. Half of that.",
+   "group": "x5"
+  },
+  {
+   "id": "t-4x5",
+   "prompt": "4 × 5",
+   "answer": "20",
+   "model": {
+    "kind": "array",
+    "rows": 4,
+    "cols": 5
+   },
+   "hint": "4 × 10 is 40. Half of that.",
+   "group": "x5"
+  },
+  {
+   "id": "t-5x5",
+   "prompt": "5 × 5",
+   "answer": "25",
+   "model": {
+    "kind": "array",
+    "rows": 5,
+    "cols": 5
+   },
+   "hint": "5 × 10 is 50. Half of that.",
+   "group": "x5"
+  },
+  {
+   "id": "t-5x6",
+   "prompt": "5 × 6",
+   "answer": "30",
+   "model": {
+    "kind": "array",
+    "rows": 5,
+    "cols": 6
+   },
+   "hint": "6 × 10 is 60. Half of that.",
+   "group": "x5"
+  },
+  {
+   "id": "t-6x5",
+   "prompt": "6 × 5",
+   "answer": "30",
+   "model": {
+    "kind": "array",
+    "rows": 6,
+    "cols": 5
+   },
+   "hint": "6 × 10 is 60. Half of that.",
+   "group": "x5"
+  },
+  {
+   "id": "t-5x7",
+   "prompt": "5 × 7",
+   "answer": "35",
+   "model": {
+    "kind": "array",
+    "rows": 5,
+    "cols": 7
+   },
+   "hint": "7 × 10 is 70. Half of that.",
+   "group": "x5"
+  },
+  {
+   "id": "t-7x5",
+   "prompt": "7 × 5",
+   "answer": "35",
+   "model": {
+    "kind": "array",
+    "rows": 7,
+    "cols": 5
+   },
+   "hint": "7 × 10 is 70. Half of that.",
+   "group": "x5"
+  },
+  {
+   "id": "t-5x8",
+   "prompt": "5 × 8",
+   "answer": "40",
+   "model": {
+    "kind": "array",
+    "rows": 5,
+    "cols": 8
+   },
+   "hint": "8 × 10 is 80. Half of that.",
+   "group": "x5"
+  },
+  {
+   "id": "t-8x5",
+   "prompt": "8 × 5",
+   "answer": "40",
+   "model": {
+    "kind": "array",
+    "rows": 8,
+    "cols": 5
+   },
+   "hint": "8 × 10 is 80. Half of that.",
+   "group": "x5"
+  },
+  {
+   "id": "t-5x9",
+   "prompt": "5 × 9",
+   "answer": "45",
+   "model": {
+    "kind": "array",
+    "rows": 5,
+    "cols": 9
+   },
+   "hint": "9 × 10 is 90. Half of that.",
+   "group": "x5"
+  },
+  {
+   "id": "t-9x5",
+   "prompt": "9 × 5",
+   "answer": "45",
+   "model": {
+    "kind": "array",
+    "rows": 9,
+    "cols": 5
+   },
+   "hint": "9 × 10 is 90. Half of that.",
+   "group": "x5"
+  },
+  {
+   "id": "t-1x1",
+   "prompt": "1 × 1",
+   "answer": "1",
+   "model": {
+    "kind": "array",
+    "rows": 1,
+    "cols": 1
+   },
+   "hint": "One group of a number is that number.",
+   "group": "x1"
+  },
+  {
+   "id": "t-1x2",
+   "prompt": "1 × 2",
+   "answer": "2",
+   "model": {
+    "kind": "array",
+    "rows": 1,
+    "cols": 2
+   },
+   "hint": "One group of a number is that number.",
+   "group": "x1"
+  },
+  {
+   "id": "t-2x1",
+   "prompt": "2 × 1",
+   "answer": "2",
+   "model": {
+    "kind": "array",
+    "rows": 2,
+    "cols": 1
+   },
+   "hint": "One group of a number is that number.",
+   "group": "x1"
+  },
+  {
+   "id": "t-1x3",
+   "prompt": "1 × 3",
+   "answer": "3",
+   "model": {
+    "kind": "array",
+    "rows": 1,
+    "cols": 3
+   },
+   "hint": "One group of a number is that number.",
+   "group": "x1"
+  },
+  {
+   "id": "t-3x1",
+   "prompt": "3 × 1",
+   "answer": "3",
+   "model": {
+    "kind": "array",
+    "rows": 3,
+    "cols": 1
+   },
+   "hint": "One group of a number is that number.",
+   "group": "x1"
+  },
+  {
+   "id": "t-1x4",
+   "prompt": "1 × 4",
+   "answer": "4",
+   "model": {
+    "kind": "array",
+    "rows": 1,
+    "cols": 4
+   },
+   "hint": "One group of a number is that number.",
+   "group": "x1"
+  },
+  {
+   "id": "t-4x1",
+   "prompt": "4 × 1",
+   "answer": "4",
+   "model": {
+    "kind": "array",
+    "rows": 4,
+    "cols": 1
+   },
+   "hint": "One group of a number is that number.",
+   "group": "x1"
+  },
+  {
+   "id": "t-1x5",
+   "prompt": "1 × 5",
+   "answer": "5",
+   "model": {
+    "kind": "array",
+    "rows": 1,
+    "cols": 5
+   },
+   "hint": "One group of a number is that number.",
+   "group": "x1"
+  },
+  {
+   "id": "t-5x1",
+   "prompt": "5 × 1",
+   "answer": "5",
+   "model": {
+    "kind": "array",
+    "rows": 5,
+    "cols": 1
+   },
+   "hint": "One group of a number is that number.",
+   "group": "x1"
+  },
+  {
+   "id": "t-1x6",
+   "prompt": "1 × 6",
+   "answer": "6",
+   "model": {
+    "kind": "array",
+    "rows": 1,
+    "cols": 6
+   },
+   "hint": "One group of a number is that number.",
+   "group": "x1"
+  },
+  {
+   "id": "t-6x1",
+   "prompt": "6 × 1",
+   "answer": "6",
+   "model": {
+    "kind": "array",
+    "rows": 6,
+    "cols": 1
+   },
+   "hint": "One group of a number is that number.",
+   "group": "x1"
+  },
+  {
+   "id": "t-1x7",
+   "prompt": "1 × 7",
+   "answer": "7",
+   "model": {
+    "kind": "array",
+    "rows": 1,
+    "cols": 7
+   },
+   "hint": "One group of a number is that number.",
+   "group": "x1"
+  },
+  {
+   "id": "t-7x1",
+   "prompt": "7 × 1",
+   "answer": "7",
+   "model": {
+    "kind": "array",
+    "rows": 7,
+    "cols": 1
+   },
+   "hint": "One group of a number is that number.",
+   "group": "x1"
+  },
+  {
+   "id": "t-1x8",
+   "prompt": "1 × 8",
+   "answer": "8",
+   "model": {
+    "kind": "array",
+    "rows": 1,
+    "cols": 8
+   },
+   "hint": "One group of a number is that number.",
+   "group": "x1"
+  },
+  {
+   "id": "t-8x1",
+   "prompt": "8 × 1",
+   "answer": "8",
+   "model": {
+    "kind": "array",
+    "rows": 8,
+    "cols": 1
+   },
+   "hint": "One group of a number is that number.",
+   "group": "x1"
+  },
+  {
+   "id": "t-1x9",
+   "prompt": "1 × 9",
+   "answer": "9",
+   "model": {
+    "kind": "array",
+    "rows": 1,
+    "cols": 9
+   },
+   "hint": "One group of a number is that number.",
+   "group": "x1"
+  },
+  {
+   "id": "t-9x1",
+   "prompt": "9 × 1",
+   "answer": "9",
+   "model": {
+    "kind": "array",
+    "rows": 9,
+    "cols": 1
+   },
+   "hint": "One group of a number is that number.",
+   "group": "x1"
+  },
+  {
+   "id": "t-1x10",
+   "prompt": "1 × 10",
+   "answer": "10",
+   "model": {
+    "kind": "array",
+    "rows": 1,
+    "cols": 10
+   },
+   "hint": "One group of a number is that number.",
+   "group": "x1"
+  },
+  {
+   "id": "t-10x1",
+   "prompt": "10 × 1",
+   "answer": "10",
+   "model": {
+    "kind": "array",
+    "rows": 10,
+    "cols": 1
+   },
+   "hint": "One group of a number is that number.",
+   "group": "x1"
+  },
+  {
+   "id": "t-0x0",
+   "prompt": "0 × 0",
+   "answer": "0",
+   "model": {
+    "kind": "array",
+    "rows": 0,
+    "cols": 0
+   },
+   "hint": "Zero groups of anything is 0.",
+   "group": "x0"
+  },
+  {
+   "id": "t-0x1",
+   "prompt": "0 × 1",
+   "answer": "0",
+   "model": {
+    "kind": "array",
+    "rows": 0,
+    "cols": 1
+   },
+   "hint": "Zero groups of anything is 0.",
+   "group": "x0"
+  },
+  {
+   "id": "t-1x0",
+   "prompt": "1 × 0",
+   "answer": "0",
+   "model": {
+    "kind": "array",
+    "rows": 1,
+    "cols": 0
+   },
+   "hint": "Zero groups of anything is 0.",
+   "group": "x0"
+  },
+  {
+   "id": "t-0x2",
+   "prompt": "0 × 2",
+   "answer": "0",
+   "model": {
+    "kind": "array",
+    "rows": 0,
+    "cols": 2
+   },
+   "hint": "Zero groups of anything is 0.",
+   "group": "x0"
+  },
+  {
+   "id": "t-2x0",
+   "prompt": "2 × 0",
+   "answer": "0",
+   "model": {
+    "kind": "array",
+    "rows": 2,
+    "cols": 0
+   },
+   "hint": "Zero groups of anything is 0.",
+   "group": "x0"
+  },
+  {
+   "id": "t-0x3",
+   "prompt": "0 × 3",
+   "answer": "0",
+   "model": {
+    "kind": "array",
+    "rows": 0,
+    "cols": 3
+   },
+   "hint": "Zero groups of anything is 0.",
+   "group": "x0"
+  },
+  {
+   "id": "t-3x0",
+   "prompt": "3 × 0",
+   "answer": "0",
+   "model": {
+    "kind": "array",
+    "rows": 3,
+    "cols": 0
+   },
+   "hint": "Zero groups of anything is 0.",
+   "group": "x0"
+  },
+  {
+   "id": "t-0x4",
+   "prompt": "0 × 4",
+   "answer": "0",
+   "model": {
+    "kind": "array",
+    "rows": 0,
+    "cols": 4
+   },
+   "hint": "Zero groups of anything is 0.",
+   "group": "x0"
+  },
+  {
+   "id": "t-4x0",
+   "prompt": "4 × 0",
+   "answer": "0",
+   "model": {
+    "kind": "array",
+    "rows": 4,
+    "cols": 0
+   },
+   "hint": "Zero groups of anything is 0.",
+   "group": "x0"
+  },
+  {
+   "id": "t-0x5",
+   "prompt": "0 × 5",
+   "answer": "0",
+   "model": {
+    "kind": "array",
+    "rows": 0,
+    "cols": 5
+   },
+   "hint": "Zero groups of anything is 0.",
+   "group": "x0"
+  },
+  {
+   "id": "t-5x0",
+   "prompt": "5 × 0",
+   "answer": "0",
+   "model": {
+    "kind": "array",
+    "rows": 5,
+    "cols": 0
+   },
+   "hint": "Zero groups of anything is 0.",
+   "group": "x0"
+  },
+  {
+   "id": "t-0x6",
+   "prompt": "0 × 6",
+   "answer": "0",
+   "model": {
+    "kind": "array",
+    "rows": 0,
+    "cols": 6
+   },
+   "hint": "Zero groups of anything is 0.",
+   "group": "x0"
+  },
+  {
+   "id": "t-6x0",
+   "prompt": "6 × 0",
+   "answer": "0",
+   "model": {
+    "kind": "array",
+    "rows": 6,
+    "cols": 0
+   },
+   "hint": "Zero groups of anything is 0.",
+   "group": "x0"
+  },
+  {
+   "id": "t-0x7",
+   "prompt": "0 × 7",
+   "answer": "0",
+   "model": {
+    "kind": "array",
+    "rows": 0,
+    "cols": 7
+   },
+   "hint": "Zero groups of anything is 0.",
+   "group": "x0"
+  },
+  {
+   "id": "t-7x0",
+   "prompt": "7 × 0",
+   "answer": "0",
+   "model": {
+    "kind": "array",
+    "rows": 7,
+    "cols": 0
+   },
+   "hint": "Zero groups of anything is 0.",
+   "group": "x0"
+  },
+  {
+   "id": "t-0x8",
+   "prompt": "0 × 8",
+   "answer": "0",
+   "model": {
+    "kind": "array",
+    "rows": 0,
+    "cols": 8
+   },
+   "hint": "Zero groups of anything is 0.",
+   "group": "x0"
+  },
+  {
+   "id": "t-8x0",
+   "prompt": "8 × 0",
+   "answer": "0",
+   "model": {
+    "kind": "array",
+    "rows": 8,
+    "cols": 0
+   },
+   "hint": "Zero groups of anything is 0.",
+   "group": "x0"
+  },
+  {
+   "id": "t-0x9",
+   "prompt": "0 × 9",
+   "answer": "0",
+   "model": {
+    "kind": "array",
+    "rows": 0,
+    "cols": 9
+   },
+   "hint": "Zero groups of anything is 0.",
+   "group": "x0"
+  },
+  {
+   "id": "t-9x0",
+   "prompt": "9 × 0",
+   "answer": "0",
+   "model": {
+    "kind": "array",
+    "rows": 9,
+    "cols": 0
+   },
+   "hint": "Zero groups of anything is 0.",
+   "group": "x0"
+  },
+  {
+   "id": "t-0x10",
+   "prompt": "0 × 10",
+   "answer": "0",
+   "model": {
+    "kind": "array",
+    "rows": 0,
+    "cols": 10
+   },
+   "hint": "Zero groups of anything is 0.",
+   "group": "x0"
+  },
+  {
+   "id": "t-10x0",
+   "prompt": "10 × 0",
+   "answer": "0",
+   "model": {
+    "kind": "array",
+    "rows": 10,
+    "cols": 0
+   },
+   "hint": "Zero groups of anything is 0.",
+   "group": "x0"
+  },
+  {
+   "id": "t-3x3",
+   "prompt": "3 × 3",
+   "answer": "9",
+   "model": {
+    "kind": "array",
+    "rows": 3,
+    "cols": 3
+   },
+   "hint": "3 rows of 3.",
+   "group": "squares"
+  },
+  {
+   "id": "t-4x4",
+   "prompt": "4 × 4",
+   "answer": "16",
+   "model": {
+    "kind": "array",
+    "rows": 4,
+    "cols": 4
+   },
+   "hint": "4 rows of 4.",
+   "group": "squares"
+  },
+  {
+   "id": "t-6x6",
+   "prompt": "6 × 6",
+   "answer": "36",
+   "model": {
+    "kind": "array",
+    "rows": 6,
+    "cols": 6
+   },
+   "hint": "6 rows of 6.",
+   "group": "squares"
+  },
+  {
+   "id": "t-7x7",
+   "prompt": "7 × 7",
+   "answer": "49",
+   "model": {
+    "kind": "array",
+    "rows": 7,
+    "cols": 7
+   },
+   "hint": "7 rows of 7.",
+   "group": "squares"
+  },
+  {
+   "id": "t-8x8",
+   "prompt": "8 × 8",
+   "answer": "64",
+   "model": {
+    "kind": "array",
+    "rows": 8,
+    "cols": 8
+   },
+   "hint": "8 rows of 8.",
+   "group": "squares"
+  },
+  {
+   "id": "t-9x9",
+   "prompt": "9 × 9",
+   "answer": "81",
+   "model": {
+    "kind": "array",
+    "rows": 9,
+    "cols": 9
+   },
+   "hint": "9 rows of 9.",
+   "group": "squares"
+  },
+  {
+   "id": "t-3x4",
+   "prompt": "3 × 4",
+   "answer": "12",
+   "model": {
+    "kind": "array",
+    "rows": 3,
+    "cols": 4
+   },
+   "hint": "Double 4, then add one more 4.",
+   "group": "x3"
+  },
+  {
+   "id": "t-4x3",
+   "prompt": "4 × 3",
+   "answer": "12",
+   "model": {
+    "kind": "array",
+    "rows": 4,
+    "cols": 3
+   },
+   "hint": "Double 4, then add one more 4.",
+   "group": "x3"
+  },
+  {
+   "id": "t-3x6",
+   "prompt": "3 × 6",
+   "answer": "18",
+   "model": {
+    "kind": "array",
+    "rows": 3,
+    "cols": 6
+   },
+   "hint": "Double 6, then add one more 6.",
+   "group": "x3"
+  },
+  {
+   "id": "t-6x3",
+   "prompt": "6 × 3",
+   "answer": "18",
+   "model": {
+    "kind": "array",
+    "rows": 6,
+    "cols": 3
+   },
+   "hint": "Double 6, then add one more 6.",
+   "group": "x3"
+  },
+  {
+   "id": "t-3x7",
+   "prompt": "3 × 7",
+   "answer": "21",
+   "model": {
+    "kind": "array",
+    "rows": 3,
+    "cols": 7
+   },
+   "hint": "Double 7, then add one more 7.",
+   "group": "x3"
+  },
+  {
+   "id": "t-7x3",
+   "prompt": "7 × 3",
+   "answer": "21",
+   "model": {
+    "kind": "array",
+    "rows": 7,
+    "cols": 3
+   },
+   "hint": "Double 7, then add one more 7.",
+   "group": "x3"
+  },
+  {
+   "id": "t-3x8",
+   "prompt": "3 × 8",
+   "answer": "24",
+   "model": {
+    "kind": "array",
+    "rows": 3,
+    "cols": 8
+   },
+   "hint": "Double 8, then add one more 8.",
+   "group": "x3"
+  },
+  {
+   "id": "t-8x3",
+   "prompt": "8 × 3",
+   "answer": "24",
+   "model": {
+    "kind": "array",
+    "rows": 8,
+    "cols": 3
+   },
+   "hint": "Double 8, then add one more 8.",
+   "group": "x3"
+  },
+  {
+   "id": "t-3x9",
+   "prompt": "3 × 9",
+   "answer": "27",
+   "model": {
+    "kind": "array",
+    "rows": 3,
+    "cols": 9
+   },
+   "hint": "Double 9, then add one more 9.",
+   "group": "x3"
+  },
+  {
+   "id": "t-9x3",
+   "prompt": "9 × 3",
+   "answer": "27",
+   "model": {
+    "kind": "array",
+    "rows": 9,
+    "cols": 3
+   },
+   "hint": "Double 9, then add one more 9.",
+   "group": "x3"
+  },
+  {
+   "id": "t-4x6",
+   "prompt": "4 × 6",
+   "answer": "24",
+   "model": {
+    "kind": "array",
+    "rows": 4,
+    "cols": 6
+   },
+   "hint": "Double 6, then double again.",
+   "group": "x4"
+  },
+  {
+   "id": "t-6x4",
+   "prompt": "6 × 4",
+   "answer": "24",
+   "model": {
+    "kind": "array",
+    "rows": 6,
+    "cols": 4
+   },
+   "hint": "Double 6, then double again.",
+   "group": "x4"
+  },
+  {
+   "id": "t-4x7",
+   "prompt": "4 × 7",
+   "answer": "28",
+   "model": {
+    "kind": "array",
+    "rows": 4,
+    "cols": 7
+   },
+   "hint": "Double 7, then double again.",
+   "group": "x4"
+  },
+  {
+   "id": "t-7x4",
+   "prompt": "7 × 4",
+   "answer": "28",
+   "model": {
+    "kind": "array",
+    "rows": 7,
+    "cols": 4
+   },
+   "hint": "Double 7, then double again.",
+   "group": "x4"
+  },
+  {
+   "id": "t-4x8",
+   "prompt": "4 × 8",
+   "answer": "32",
+   "model": {
+    "kind": "array",
+    "rows": 4,
+    "cols": 8
+   },
+   "hint": "Double 8, then double again.",
+   "group": "x4"
+  },
+  {
+   "id": "t-8x4",
+   "prompt": "8 × 4",
+   "answer": "32",
+   "model": {
+    "kind": "array",
+    "rows": 8,
+    "cols": 4
+   },
+   "hint": "Double 8, then double again.",
+   "group": "x4"
+  },
+  {
+   "id": "t-4x9",
+   "prompt": "4 × 9",
+   "answer": "36",
+   "model": {
+    "kind": "array",
+    "rows": 4,
+    "cols": 9
+   },
+   "hint": "Double 9, then double again.",
+   "group": "x4"
+  },
+  {
+   "id": "t-9x4",
+   "prompt": "9 × 4",
+   "answer": "36",
+   "model": {
+    "kind": "array",
+    "rows": 9,
+    "cols": 4
+   },
+   "hint": "Double 9, then double again.",
+   "group": "x4"
+  },
+  {
+   "id": "t-9x6",
+   "prompt": "9 × 6",
+   "answer": "54",
+   "model": {
+    "kind": "array",
+    "rows": 9,
+    "cols": 6
+   },
+   "hint": "6 × 10 is 60. Take away one 6.",
+   "group": "x9"
+  },
+  {
+   "id": "t-6x9",
+   "prompt": "6 × 9",
+   "answer": "54",
+   "model": {
+    "kind": "array",
+    "rows": 6,
+    "cols": 9
+   },
+   "hint": "6 × 10 is 60. Take away one 6.",
+   "group": "x9"
+  },
+  {
+   "id": "t-9x7",
+   "prompt": "9 × 7",
+   "answer": "63",
+   "model": {
+    "kind": "array",
+    "rows": 9,
+    "cols": 7
+   },
+   "hint": "7 × 10 is 70. Take away one 7.",
+   "group": "x9"
+  },
+  {
+   "id": "t-7x9",
+   "prompt": "7 × 9",
+   "answer": "63",
+   "model": {
+    "kind": "array",
+    "rows": 7,
+    "cols": 9
+   },
+   "hint": "7 × 10 is 70. Take away one 7.",
+   "group": "x9"
+  },
+  {
+   "id": "t-9x8",
+   "prompt": "9 × 8",
+   "answer": "72",
+   "model": {
+    "kind": "array",
+    "rows": 9,
+    "cols": 8
+   },
+   "hint": "8 × 10 is 80. Take away one 8.",
+   "group": "x9"
+  },
+  {
+   "id": "t-8x9",
+   "prompt": "8 × 9",
+   "answer": "72",
+   "model": {
+    "kind": "array",
+    "rows": 8,
+    "cols": 9
+   },
+   "hint": "8 × 10 is 80. Take away one 8.",
+   "group": "x9"
+  },
+  {
+   "id": "t-6x7",
+   "prompt": "6 × 7",
+   "answer": "42",
+   "model": {
+    "kind": "array",
+    "rows": 6,
+    "cols": 7
+   },
+   "hint": "7 × 5 is 35. Add one more 7.",
+   "group": "x6"
+  },
+  {
+   "id": "t-7x6",
+   "prompt": "7 × 6",
+   "answer": "42",
+   "model": {
+    "kind": "array",
+    "rows": 7,
+    "cols": 6
+   },
+   "hint": "7 × 5 is 35. Add one more 7.",
+   "group": "x6"
+  },
+  {
+   "id": "t-6x8",
+   "prompt": "6 × 8",
+   "answer": "48",
+   "model": {
+    "kind": "array",
+    "rows": 6,
+    "cols": 8
+   },
+   "hint": "8 × 5 is 40. Add one more 8.",
+   "group": "x6"
+  },
+  {
+   "id": "t-8x6",
+   "prompt": "8 × 6",
+   "answer": "48",
+   "model": {
+    "kind": "array",
+    "rows": 8,
+    "cols": 6
+   },
+   "hint": "8 × 5 is 40. Add one more 8.",
+   "group": "x6"
+  },
+  {
+   "id": "t-7x8",
+   "prompt": "7 × 8",
+   "answer": "56",
+   "model": {
+    "kind": "array",
+    "rows": 7,
+    "cols": 8
+   },
+   "hint": "8 × 5 plus 8 × 2.",
+   "group": "x7"
+  },
+  {
+   "id": "t-8x7",
+   "prompt": "8 × 7",
+   "answer": "56",
+   "model": {
+    "kind": "array",
+    "rows": 8,
+    "cols": 7
+   },
+   "hint": "8 × 5 plus 8 × 2.",
+   "group": "x7"
+  }
+ ],
+ "checkUnseen": true
+}

@@ -1,0 +1,44 @@
+{
+  "id": "decodable-1-pip-sits",
+  "title": "Pip Sits",
+  "author": "Axolotl Academy",
+  "level": 1,
+  "license": "CC0-1.0",
+  "attribution": "Written and drawn for Axolotl Academy",
+  "sourceUrl": "https://github.com/jdeast/axolotl-academy-source",
+  "format": "picture",
+  "pages": [
+    {
+      "text": "Pip sits.",
+      "image": "page-01.svg"
+    },
+    {
+      "text": "Pip sits in a tin.",
+      "image": "page-02.svg"
+    },
+    {
+      "text": "Pip taps a tin. Tap, tap, tap!",
+      "image": "page-03.svg"
+    },
+    {
+      "text": "An ant!",
+      "image": "page-04.svg"
+    },
+    {
+      "text": "An ant sits in a pan.",
+      "image": "page-05.svg"
+    },
+    {
+      "text": "Pip spins. Spin, spin, spin!",
+      "image": "page-06.svg"
+    },
+    {
+      "text": "Pip naps.",
+      "image": "page-07.svg"
+    }
+  ],
+  "decodable": {
+    "group": "satpin",
+    "tricky": []
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "decodable-9-the-bug-in-the-tub",
+  "title": "The Bug in the Tub",
+  "author": "Axolotl Academy",
+  "level": 1,
+  "license": "CC0-1.0",
+  "attribution": "Written and drawn for Axolotl Academy",
+  "sourceUrl": "https://github.com/jdeast/axolotl-academy-source",
+  "format": "picture",
+  "pages": [
+    {
+      "text": "Pip is in a big tub.",
+      "image": "page-01.svg"
+    },
+    {
+      "text": "A bug is on the tub.",
+      "image": "page-02.svg"
+    },
+    {
+      "text": "The bug can hop. Hop, hop, hop!",
+      "image": "page-03.svg"
+    },
+    {
+      "text": "Up, up, up! The bug hops in the tub.",
+      "image": "page-04.svg"
+    },
+    {
+      "text": "Pip and the bug get suds. Rub, rub, rub!",
+      "image": "page-05.svg"
+    },
+    {
+      "text": "Pip hugs the bug.",
+      "image": "page-06.svg"
+    },
+    {
+      "text": "Rub-a-dub-dub! Pip and the bug in the tub.",
+      "image": "page-07.svg"
+    }
+  ],
+  "decodable": {
+    "group": "eurhb",
+    "tricky": [
+      "the"
+    ]
+  }
+}

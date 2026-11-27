@@ -1,0 +1,179 @@
+{
+ "id": "bonds-10",
+ "title": "Pairs that make 10",
+ "groups": [
+  "10-0",
+  "5-5",
+  "9-1",
+  "8-2",
+  "7-3",
+  "6-4"
+ ],
+ "items": [
+  {
+   "id": "b10-10",
+   "prompt": "10 + ? = 10",
+   "answer": "0",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     10,
+     0
+    ],
+    "hideSecond": true
+   },
+   "hint": "Count the empty squares in the ten-frame.",
+   "group": "10-0"
+  },
+  {
+   "id": "b10-0",
+   "prompt": "0 + ? = 10",
+   "answer": "10",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     0,
+     10
+    ],
+    "hideSecond": true
+   },
+   "hint": "Count the empty squares in the ten-frame.",
+   "group": "10-0"
+  },
+  {
+   "id": "b10-5",
+   "prompt": "5 + ? = 10",
+   "answer": "5",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     5,
+     5
+    ],
+    "hideSecond": true
+   },
+   "hint": "Count the empty squares in the ten-frame.",
+   "group": "5-5"
+  },
+  {
+   "id": "b10-9",
+   "prompt": "9 + ? = 10",
+   "answer": "1",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     9,
+     1
+    ],
+    "hideSecond": true
+   },
+   "hint": "Count the empty squares in the ten-frame.",
+   "group": "9-1"
+  },
+  {
+   "id": "b10-1",
+   "prompt": "1 + ? = 10",
+   "answer": "9",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     1,
+     9
+    ],
+    "hideSecond": true
+   },
+   "hint": "Count the empty squares in the ten-frame.",
+   "group": "9-1"
+  },
+  {
+   "id": "b10-8",
+   "prompt": "8 + ? = 10",
+   "answer": "2",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     8,
+     2
+    ],
+    "hideSecond": true
+   },
+   "hint": "Count the empty squares in the ten-frame.",
+   "group": "8-2"
+  },
+  {
+   "id": "b10-2",
+   "prompt": "2 + ? = 10",
+   "answer": "8",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     2,
+     8
+    ],
+    "hideSecond": true
+   },
+   "hint": "Count the empty squares in the ten-frame.",
+   "group": "8-2"
+  },
+  {
+   "id": "b10-7",
+   "prompt": "7 + ? = 10",
+   "answer": "3",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     7,
+     3
+    ],
+    "hideSecond": true
+   },
+   "hint": "Count the empty squares in the ten-frame.",
+   "group": "7-3"
+  },
+  {
+   "id": "b10-3",
+   "prompt": "3 + ? = 10",
+   "answer": "7",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     3,
+     7
+    ],
+    "hideSecond": true
+   },
+   "hint": "Count the empty squares in the ten-frame.",
+   "group": "7-3"
+  },
+  {
+   "id": "b10-6",
+   "prompt": "6 + ? = 10",
+   "answer": "4",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     6,
+     4
+    ],
+    "hideSecond": true
+   },
+   "hint": "Count the empty squares in the ten-frame.",
+   "group": "6-4"
+  },
+  {
+   "id": "b10-4",
+   "prompt": "4 + ? = 10",
+   "answer": "6",
+   "model": {
+    "kind": "ten-frame",
+    "parts": [
+     4,
+     6
+    ],
+    "hideSecond": true
+   },
+   "hint": "Count the empty squares in the ten-frame.",
+   "group": "6-4"
+  }
+ ]
+}

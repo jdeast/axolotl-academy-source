@@ -1,0 +1,15 @@
+{
+  "tiers": [
+    { "id": "pea", "name": "Pea Dumpling", "radius": 0.035, "body": "#f6efe2", "shade": "#e2d3b8", "points": 1 },
+    { "id": "wonton", "name": "Wonton", "radius": 0.048, "body": "#fff3c9", "shade": "#ecd690", "points": 3 },
+    { "id": "gyoza", "name": "Gyoza", "radius": 0.062, "body": "#ffe7a3", "shade": "#f5c96b", "points": 6 },
+    { "id": "shumai", "name": "Shumai", "radius": 0.077, "body": "#ffd3a8", "shade": "#f2ad6e", "points": 10 },
+    { "id": "har-gow", "name": "Shrimp Dumpling", "radius": 0.093, "body": "#ffe1e8", "shade": "#f6b4c4", "points": 15 },
+    { "id": "tangyuan", "name": "Tangyuan", "radius": 0.11, "body": "#e7c6ff", "shade": "#c79bed", "points": 21 },
+    { "id": "mochi", "name": "Mochi", "radius": 0.128, "body": "#c9e8b5", "shade": "#9fd18a", "points": 28 },
+    { "id": "soup", "name": "Soup Dumpling", "radius": 0.147, "body": "#f6f1ea", "shade": "#ddd0bf", "points": 36 },
+    { "id": "bun", "name": "Steamed Bun", "radius": 0.167, "body": "#fff8ee", "shade": "#ecdcc4", "points": 45 },
+    { "id": "peach-bao", "name": "Peach Bao", "radius": 0.188, "body": "#ffc9b8", "shade": "#f59f86", "points": 55 },
+    { "id": "giant-bao", "name": "Giant Bao", "radius": 0.21, "body": "#fffdf7", "shade": "#eadfcb", "points": 66 }
+  ]
+}

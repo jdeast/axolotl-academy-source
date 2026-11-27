@@ -1,0 +1,52 @@
+{
+  "id": "decodable-13-the-fox-and-the-box",
+  "title": "The Fox and the Box",
+  "author": "Axolotl Academy",
+  "level": 1,
+  "license": "CC0-1.0",
+  "attribution": "Written and drawn for Axolotl Academy",
+  "sourceUrl": "https://github.com/jdeast/axolotl-academy-source",
+  "format": "picture",
+  "pages": [
+    {
+      "text": "Pip met a fox.",
+      "image": "page-01.svg"
+    },
+    {
+      "text": "The fox had a big box.",
+      "image": "page-02.svg"
+    },
+    {
+      "text": "The box had a rip. The fox was sad.",
+      "image": "page-03.svg"
+    },
+    {
+      "text": "Pip got a kit.",
+      "image": "page-04.svg"
+    },
+    {
+      "text": "Pip and the fox fix the box.",
+      "image": "page-05.svg"
+    },
+    {
+      "text": "Tap, tap, tap! Pip can fix the top.",
+      "image": "page-06.svg"
+    },
+    {
+      "text": "The fox is glad. We can sit in it!",
+      "image": "page-07.svg"
+    },
+    {
+      "text": "The fox naps in the box. Zzz!",
+      "image": "page-08.svg"
+    }
+  ],
+  "decodable": {
+    "group": "xyzqu",
+    "tricky": [
+      "the",
+      "was",
+      "we"
+    ]
+  }
+}

@@ -1,0 +1,1119 @@
+{
+ "id": "spelling",
+ "title": "Spelling",
+ "groups": [
+  "short-vowels",
+  "digraphs",
+  "magic-e",
+  "vowel-teams",
+  "oo-ew-ou-ow",
+  "r-controlled",
+  "endings",
+  "tricky-words",
+  "homophones",
+  "silent-letters",
+  "longer-words"
+ ],
+ "items": [
+  {
+   "id": "s-stamp",
+   "prompt": "Put a stamp on the letter.",
+   "answer": "stamp",
+   "model": {
+    "kind": "spell",
+    "sentence": "Put a stamp on the letter."
+   },
+   "group": "short-vowels"
+  },
+  {
+   "id": "s-crust",
+   "prompt": "I left the crust on my plate.",
+   "answer": "crust",
+   "model": {
+    "kind": "spell",
+    "sentence": "I left the crust on my plate."
+   },
+   "group": "short-vowels"
+  },
+  {
+   "id": "s-blend",
+   "prompt": "Blend the sounds to read the word.",
+   "answer": "blend",
+   "model": {
+    "kind": "spell",
+    "sentence": "Blend the sounds to read the word."
+   },
+   "group": "short-vowels"
+  },
+  {
+   "id": "s-twist",
+   "prompt": "Twist the lid to open the jar.",
+   "answer": "twist",
+   "model": {
+    "kind": "spell",
+    "sentence": "Twist the lid to open the jar."
+   },
+   "group": "short-vowels"
+  },
+  {
+   "id": "s-plump",
+   "prompt": "The plump hen sat on her eggs.",
+   "answer": "plump",
+   "model": {
+    "kind": "spell",
+    "sentence": "The plump hen sat on her eggs."
+   },
+   "group": "short-vowels"
+  },
+  {
+   "id": "s-frost",
+   "prompt": "There was frost on the grass this morning.",
+   "answer": "frost",
+   "model": {
+    "kind": "spell",
+    "sentence": "There was frost on the grass this morning."
+   },
+   "group": "short-vowels"
+  },
+  {
+   "id": "s-sprint",
+   "prompt": "We had to sprint to catch the bus.",
+   "answer": "sprint",
+   "model": {
+    "kind": "spell",
+    "sentence": "We had to sprint to catch the bus."
+   },
+   "group": "short-vowels"
+  },
+  {
+   "id": "s-trunk",
+   "prompt": "The elephant lifted its trunk.",
+   "answer": "trunk",
+   "model": {
+    "kind": "spell",
+    "sentence": "The elephant lifted its trunk."
+   },
+   "group": "short-vowels"
+  },
+  {
+   "id": "s-cliff",
+   "prompt": "The bird nested on the cliff.",
+   "answer": "cliff",
+   "model": {
+    "kind": "spell",
+    "sentence": "The bird nested on the cliff."
+   },
+   "group": "short-vowels"
+  },
+  {
+   "id": "s-smell",
+   "prompt": "I love the smell of fresh bread.",
+   "answer": "smell",
+   "model": {
+    "kind": "spell",
+    "sentence": "I love the smell of fresh bread."
+   },
+   "group": "short-vowels"
+  },
+  {
+   "id": "s-chest",
+   "prompt": "The pirate opened the chest.",
+   "answer": "chest",
+   "model": {
+    "kind": "spell",
+    "sentence": "The pirate opened the chest."
+   },
+   "group": "digraphs"
+  },
+  {
+   "id": "s-thick",
+   "prompt": "The soup was thick and warm.",
+   "answer": "thick",
+   "model": {
+    "kind": "spell",
+    "sentence": "The soup was thick and warm."
+   },
+   "group": "digraphs"
+  },
+  {
+   "id": "s-whisk",
+   "prompt": "Whisk the eggs in a bowl.",
+   "answer": "whisk",
+   "model": {
+    "kind": "spell",
+    "sentence": "Whisk the eggs in a bowl."
+   },
+   "group": "digraphs"
+  },
+  {
+   "id": "s-shrink",
+   "prompt": "Wool can shrink in hot water.",
+   "answer": "shrink",
+   "model": {
+    "kind": "spell",
+    "sentence": "Wool can shrink in hot water."
+   },
+   "group": "digraphs"
+  },
+  {
+   "id": "s-which",
+   "prompt": "Which hat do you like best?",
+   "answer": "which",
+   "model": {
+    "kind": "spell",
+    "sentence": "Which hat do you like best?"
+   },
+   "group": "digraphs"
+  },
+  {
+   "id": "s-crunch",
+   "prompt": "The leaves crunch under my boots.",
+   "answer": "crunch",
+   "model": {
+    "kind": "spell",
+    "sentence": "The leaves crunch under my boots."
+   },
+   "group": "digraphs"
+  },
+  {
+   "id": "s-thrash",
+   "prompt": "The fish began to thrash in the net.",
+   "answer": "thrash",
+   "model": {
+    "kind": "spell",
+    "sentence": "The fish began to thrash in the net."
+   },
+   "group": "digraphs"
+  },
+  {
+   "id": "s-speck",
+   "prompt": "There is a speck of paint on your nose.",
+   "answer": "speck",
+   "model": {
+    "kind": "spell",
+    "sentence": "There is a speck of paint on your nose."
+   },
+   "group": "digraphs"
+  },
+  {
+   "id": "s-when",
+   "prompt": "When is your birthday?",
+   "answer": "when",
+   "model": {
+    "kind": "spell",
+    "sentence": "When is your birthday?"
+   },
+   "group": "digraphs"
+  },
+  {
+   "id": "s-month",
+   "prompt": "My birthday is next month.",
+   "answer": "month",
+   "model": {
+    "kind": "spell",
+    "sentence": "My birthday is next month."
+   },
+   "group": "digraphs"
+  },
+  {
+   "id": "s-snake",
+   "prompt": "The snake slid under a rock.",
+   "answer": "snake",
+   "model": {
+    "kind": "spell",
+    "sentence": "The snake slid under a rock."
+   },
+   "group": "magic-e"
+  },
+  {
+   "id": "s-shine",
+   "prompt": "The stars shine at night.",
+   "answer": "shine",
+   "model": {
+    "kind": "spell",
+    "sentence": "The stars shine at night."
+   },
+   "group": "magic-e"
+  },
+  {
+   "id": "s-stone",
+   "prompt": "She skipped a stone across the pond.",
+   "answer": "stone",
+   "model": {
+    "kind": "spell",
+    "sentence": "She skipped a stone across the pond."
+   },
+   "group": "magic-e"
+  },
+  {
+   "id": "s-flute",
+   "prompt": "He plays the flute in the band.",
+   "answer": "flute",
+   "model": {
+    "kind": "spell",
+    "sentence": "He plays the flute in the band."
+   },
+   "group": "magic-e"
+  },
+  {
+   "id": "s-plane",
+   "prompt": "The plane flew above the clouds.",
+   "answer": "plane",
+   "model": {
+    "kind": "spell",
+    "sentence": "The plane flew above the clouds."
+   },
+   "group": "magic-e"
+  },
+  {
+   "id": "s-smile",
+   "prompt": "Your smile makes me happy.",
+   "answer": "smile",
+   "model": {
+    "kind": "spell",
+    "sentence": "Your smile makes me happy."
+   },
+   "group": "magic-e"
+  },
+  {
+   "id": "s-globe",
+   "prompt": "Find our country on the globe.",
+   "answer": "globe",
+   "model": {
+    "kind": "spell",
+    "sentence": "Find our country on the globe."
+   },
+   "group": "magic-e"
+  },
+  {
+   "id": "s-cube",
+   "prompt": "Drop an ice cube in the glass.",
+   "answer": "cube",
+   "model": {
+    "kind": "spell",
+    "sentence": "Drop an ice cube in the glass."
+   },
+   "group": "magic-e"
+  },
+  {
+   "id": "s-theme",
+   "prompt": "The party had an ocean theme.",
+   "answer": "theme",
+   "model": {
+    "kind": "spell",
+    "sentence": "The party had an ocean theme."
+   },
+   "group": "magic-e"
+  },
+  {
+   "id": "s-while",
+   "prompt": "Read a book while you wait.",
+   "answer": "while",
+   "model": {
+    "kind": "spell",
+    "sentence": "Read a book while you wait."
+   },
+   "group": "magic-e"
+  },
+  {
+   "id": "s-train",
+   "prompt": "The train stopped at the station.",
+   "answer": "train",
+   "model": {
+    "kind": "spell",
+    "sentence": "The train stopped at the station."
+   },
+   "group": "vowel-teams"
+  },
+  {
+   "id": "s-spray",
+   "prompt": "The waves sent spray into the air.",
+   "answer": "spray",
+   "model": {
+    "kind": "spell",
+    "sentence": "The waves sent spray into the air."
+   },
+   "group": "vowel-teams"
+  },
+  {
+   "id": "s-sleep",
+   "prompt": "The cat likes to sleep in the sun.",
+   "answer": "sleep",
+   "model": {
+    "kind": "spell",
+    "sentence": "The cat likes to sleep in the sun."
+   },
+   "group": "vowel-teams"
+  },
+  {
+   "id": "s-beach",
+   "prompt": "We built a castle on the beach.",
+   "answer": "beach",
+   "model": {
+    "kind": "spell",
+    "sentence": "We built a castle on the beach."
+   },
+   "group": "vowel-teams"
+  },
+  {
+   "id": "s-float",
+   "prompt": "Boats float on the water.",
+   "answer": "float",
+   "model": {
+    "kind": "spell",
+    "sentence": "Boats float on the water."
+   },
+   "group": "vowel-teams"
+  },
+  {
+   "id": "s-snow",
+   "prompt": "The snow fell all night.",
+   "answer": "snow",
+   "model": {
+    "kind": "spell",
+    "sentence": "The snow fell all night."
+   },
+   "group": "vowel-teams"
+  },
+  {
+   "id": "s-paint",
+   "prompt": "Let us paint a picture.",
+   "answer": "paint",
+   "model": {
+    "kind": "spell",
+    "sentence": "Let us paint a picture."
+   },
+   "group": "vowel-teams"
+  },
+  {
+   "id": "s-dream",
+   "prompt": "I had a dream about dragons.",
+   "answer": "dream",
+   "model": {
+    "kind": "spell",
+    "sentence": "I had a dream about dragons."
+   },
+   "group": "vowel-teams"
+  },
+  {
+   "id": "s-toast",
+   "prompt": "I like jam on my toast.",
+   "answer": "toast",
+   "model": {
+    "kind": "spell",
+    "sentence": "I like jam on my toast."
+   },
+   "group": "vowel-teams"
+  },
+  {
+   "id": "s-yellow",
+   "prompt": "The sunflower is bright yellow.",
+   "answer": "yellow",
+   "model": {
+    "kind": "spell",
+    "sentence": "The sunflower is bright yellow."
+   },
+   "group": "vowel-teams"
+  },
+  {
+   "id": "s-spoon",
+   "prompt": "Stir the soup with a spoon.",
+   "answer": "spoon",
+   "model": {
+    "kind": "spell",
+    "sentence": "Stir the soup with a spoon."
+   },
+   "group": "oo-ew-ou-ow"
+  },
+  {
+   "id": "s-blew",
+   "prompt": "The wind blew my hat away.",
+   "answer": "blew",
+   "model": {
+    "kind": "spell",
+    "sentence": "The wind blew my hat away."
+   },
+   "group": "oo-ew-ou-ow"
+  },
+  {
+   "id": "s-cloud",
+   "prompt": "That cloud looks like a rabbit.",
+   "answer": "cloud",
+   "model": {
+    "kind": "spell",
+    "sentence": "That cloud looks like a rabbit."
+   },
+   "group": "oo-ew-ou-ow"
+  },
+  {
+   "id": "s-crown",
+   "prompt": "The queen wore a gold crown.",
+   "answer": "crown",
+   "model": {
+    "kind": "spell",
+    "sentence": "The queen wore a gold crown."
+   },
+   "group": "oo-ew-ou-ow"
+  },
+  {
+   "id": "s-coin",
+   "prompt": "I found a coin under the sofa.",
+   "answer": "coin",
+   "model": {
+    "kind": "spell",
+    "sentence": "I found a coin under the sofa."
+   },
+   "group": "oo-ew-ou-ow"
+  },
+  {
+   "id": "s-enjoy",
+   "prompt": "I hope you enjoy the show.",
+   "answer": "enjoy",
+   "model": {
+    "kind": "spell",
+    "sentence": "I hope you enjoy the show."
+   },
+   "group": "oo-ew-ou-ow"
+  },
+  {
+   "id": "s-shook",
+   "prompt": "The dog shook water off its fur.",
+   "answer": "shook",
+   "model": {
+    "kind": "spell",
+    "sentence": "The dog shook water off its fur."
+   },
+   "group": "oo-ew-ou-ow"
+  },
+  {
+   "id": "s-mouth",
+   "prompt": "Open your mouth and say ah.",
+   "answer": "mouth",
+   "model": {
+    "kind": "spell",
+    "sentence": "Open your mouth and say ah."
+   },
+   "group": "oo-ew-ou-ow"
+  },
+  {
+   "id": "s-point",
+   "prompt": "Point to the red one.",
+   "answer": "point",
+   "model": {
+    "kind": "spell",
+    "sentence": "Point to the red one."
+   },
+   "group": "oo-ew-ou-ow"
+  },
+  {
+   "id": "s-threw",
+   "prompt": "She threw the ball to me.",
+   "answer": "threw",
+   "model": {
+    "kind": "spell",
+    "sentence": "She threw the ball to me."
+   },
+   "group": "oo-ew-ou-ow"
+  },
+  {
+   "id": "s-start",
+   "prompt": "Start the race when I clap.",
+   "answer": "start",
+   "model": {
+    "kind": "spell",
+    "sentence": "Start the race when I clap."
+   },
+   "group": "r-controlled"
+  },
+  {
+   "id": "s-storm",
+   "prompt": "The storm shook the windows.",
+   "answer": "storm",
+   "model": {
+    "kind": "spell",
+    "sentence": "The storm shook the windows."
+   },
+   "group": "r-controlled"
+  },
+  {
+   "id": "s-bird",
+   "prompt": "A bird sang outside my window.",
+   "answer": "bird",
+   "model": {
+    "kind": "spell",
+    "sentence": "A bird sang outside my window."
+   },
+   "group": "r-controlled"
+  },
+  {
+   "id": "s-turn",
+   "prompt": "It is your turn to roll the dice.",
+   "answer": "turn",
+   "model": {
+    "kind": "spell",
+    "sentence": "It is your turn to roll the dice."
+   },
+   "group": "r-controlled"
+  },
+  {
+   "id": "s-her",
+   "prompt": "Give the book to her.",
+   "answer": "her",
+   "model": {
+    "kind": "spell",
+    "sentence": "Give the book to her."
+   },
+   "group": "r-controlled"
+  },
+  {
+   "id": "s-shark",
+   "prompt": "A shark swam past the boat.",
+   "answer": "shark",
+   "model": {
+    "kind": "spell",
+    "sentence": "A shark swam past the boat."
+   },
+   "group": "r-controlled"
+  },
+  {
+   "id": "s-short",
+   "prompt": "The short path goes over the hill.",
+   "answer": "short",
+   "model": {
+    "kind": "spell",
+    "sentence": "The short path goes over the hill."
+   },
+   "group": "r-controlled"
+  },
+  {
+   "id": "s-first",
+   "prompt": "Who will go first?",
+   "answer": "first",
+   "model": {
+    "kind": "spell",
+    "sentence": "Who will go first?"
+   },
+   "group": "r-controlled"
+  },
+  {
+   "id": "s-church",
+   "prompt": "The church bell rang at noon.",
+   "answer": "church",
+   "model": {
+    "kind": "spell",
+    "sentence": "The church bell rang at noon."
+   },
+   "group": "r-controlled"
+  },
+  {
+   "id": "s-farmer",
+   "prompt": "The farmer fed the pigs.",
+   "answer": "farmer",
+   "model": {
+    "kind": "spell",
+    "sentence": "The farmer fed the pigs."
+   },
+   "group": "r-controlled"
+  },
+  {
+   "id": "s-jumped",
+   "prompt": "The frog jumped into the pond.",
+   "answer": "jumped",
+   "model": {
+    "kind": "spell",
+    "sentence": "The frog jumped into the pond."
+   },
+   "group": "endings"
+  },
+  {
+   "id": "s-running",
+   "prompt": "We were running in the park.",
+   "answer": "running",
+   "model": {
+    "kind": "spell",
+    "sentence": "We were running in the park."
+   },
+   "group": "endings"
+  },
+  {
+   "id": "s-hoping",
+   "prompt": "I am hoping it will not rain.",
+   "answer": "hoping",
+   "model": {
+    "kind": "spell",
+    "sentence": "I am hoping it will not rain."
+   },
+   "group": "endings"
+  },
+  {
+   "id": "s-stopped",
+   "prompt": "The car stopped at the light.",
+   "answer": "stopped",
+   "model": {
+    "kind": "spell",
+    "sentence": "The car stopped at the light."
+   },
+   "group": "endings"
+  },
+  {
+   "id": "s-bigger",
+   "prompt": "An elephant is bigger than a mouse.",
+   "answer": "bigger",
+   "model": {
+    "kind": "spell",
+    "sentence": "An elephant is bigger than a mouse."
+   },
+   "group": "endings"
+  },
+  {
+   "id": "s-baked",
+   "prompt": "Grandma baked a cherry pie.",
+   "answer": "baked",
+   "model": {
+    "kind": "spell",
+    "sentence": "Grandma baked a cherry pie."
+   },
+   "group": "endings"
+  },
+  {
+   "id": "s-swimming",
+   "prompt": "We go swimming on Saturdays.",
+   "answer": "swimming",
+   "model": {
+    "kind": "spell",
+    "sentence": "We go swimming on Saturdays."
+   },
+   "group": "endings"
+  },
+  {
+   "id": "s-skated",
+   "prompt": "She skated across the ice.",
+   "answer": "skated",
+   "model": {
+    "kind": "spell",
+    "sentence": "She skated across the ice."
+   },
+   "group": "endings"
+  },
+  {
+   "id": "s-hottest",
+   "prompt": "Today is the hottest day of the year.",
+   "answer": "hottest",
+   "model": {
+    "kind": "spell",
+    "sentence": "Today is the hottest day of the year."
+   },
+   "group": "endings"
+  },
+  {
+   "id": "s-smiling",
+   "prompt": "Everyone in the photo is smiling.",
+   "answer": "smiling",
+   "model": {
+    "kind": "spell",
+    "sentence": "Everyone in the photo is smiling."
+   },
+   "group": "endings"
+  },
+  {
+   "id": "s-because",
+   "prompt": "I wore boots because it was muddy.",
+   "answer": "because",
+   "model": {
+    "kind": "spell",
+    "sentence": "I wore boots because it was muddy."
+   },
+   "group": "tricky-words"
+  },
+  {
+   "id": "s-friend",
+   "prompt": "My friend sat next to me.",
+   "answer": "friend",
+   "model": {
+    "kind": "spell",
+    "sentence": "My friend sat next to me."
+   },
+   "group": "tricky-words"
+  },
+  {
+   "id": "s-people",
+   "prompt": "Lots of people came to the fair.",
+   "answer": "people",
+   "model": {
+    "kind": "spell",
+    "sentence": "Lots of people came to the fair."
+   },
+   "group": "tricky-words"
+  },
+  {
+   "id": "s-could",
+   "prompt": "Could you pass the salt, please?",
+   "answer": "could",
+   "model": {
+    "kind": "spell",
+    "sentence": "Could you pass the salt, please?"
+   },
+   "group": "tricky-words"
+  },
+  {
+   "id": "s-would",
+   "prompt": "Would you like some juice?",
+   "answer": "would",
+   "model": {
+    "kind": "spell",
+    "sentence": "Would you like some juice?"
+   },
+   "group": "tricky-words"
+  },
+  {
+   "id": "s-said",
+   "prompt": "Mom said it was time for bed.",
+   "answer": "said",
+   "model": {
+    "kind": "spell",
+    "sentence": "Mom said it was time for bed."
+   },
+   "group": "tricky-words"
+  },
+  {
+   "id": "s-again",
+   "prompt": "Can we play that game again?",
+   "answer": "again",
+   "model": {
+    "kind": "spell",
+    "sentence": "Can we play that game again?"
+   },
+   "group": "tricky-words"
+  },
+  {
+   "id": "s-school",
+   "prompt": "We walk to school together.",
+   "answer": "school",
+   "model": {
+    "kind": "spell",
+    "sentence": "We walk to school together."
+   },
+   "group": "tricky-words"
+  },
+  {
+   "id": "s-every",
+   "prompt": "I brush my teeth every morning.",
+   "answer": "every",
+   "model": {
+    "kind": "spell",
+    "sentence": "I brush my teeth every morning."
+   },
+   "group": "tricky-words"
+  },
+  {
+   "id": "s-many",
+   "prompt": "How many shells did you find?",
+   "answer": "many",
+   "model": {
+    "kind": "spell",
+    "sentence": "How many shells did you find?"
+   },
+   "group": "tricky-words"
+  },
+  {
+   "id": "s-there",
+   "prompt": "Put the box over there.",
+   "answer": "there",
+   "model": {
+    "kind": "spell",
+    "sentence": "Put the box over there."
+   },
+   "group": "homophones"
+  },
+  {
+   "id": "s-their",
+   "prompt": "The children put on their coats.",
+   "answer": "their",
+   "model": {
+    "kind": "spell",
+    "sentence": "The children put on their coats."
+   },
+   "group": "homophones"
+  },
+  {
+   "id": "s-two",
+   "prompt": "I have two sisters.",
+   "answer": "two",
+   "model": {
+    "kind": "spell",
+    "sentence": "I have two sisters."
+   },
+   "group": "homophones"
+  },
+  {
+   "id": "s-too",
+   "prompt": "Can I come too?",
+   "answer": "too",
+   "model": {
+    "kind": "spell",
+    "sentence": "Can I come too?"
+   },
+   "group": "homophones"
+  },
+  {
+   "id": "s-here",
+   "prompt": "Come here and look at this.",
+   "answer": "here",
+   "model": {
+    "kind": "spell",
+    "sentence": "Come here and look at this."
+   },
+   "group": "homophones"
+  },
+  {
+   "id": "s-hear",
+   "prompt": "Can you hear the birds singing?",
+   "answer": "hear",
+   "model": {
+    "kind": "spell",
+    "sentence": "Can you hear the birds singing?"
+   },
+   "group": "homophones"
+  },
+  {
+   "id": "s-write",
+   "prompt": "Write your name at the top.",
+   "answer": "write",
+   "model": {
+    "kind": "spell",
+    "sentence": "Write your name at the top."
+   },
+   "group": "homophones"
+  },
+  {
+   "id": "s-right",
+   "prompt": "Turn right at the corner.",
+   "answer": "right",
+   "model": {
+    "kind": "spell",
+    "sentence": "Turn right at the corner."
+   },
+   "group": "homophones"
+  },
+  {
+   "id": "s-sea",
+   "prompt": "The sea was calm and blue.",
+   "answer": "sea",
+   "model": {
+    "kind": "spell",
+    "sentence": "The sea was calm and blue."
+   },
+   "group": "homophones"
+  },
+  {
+   "id": "s-see",
+   "prompt": "I can see the moon.",
+   "answer": "see",
+   "model": {
+    "kind": "spell",
+    "sentence": "I can see the moon."
+   },
+   "group": "homophones"
+  },
+  {
+   "id": "s-knee",
+   "prompt": "I bumped my knee on the table.",
+   "answer": "knee",
+   "model": {
+    "kind": "spell",
+    "sentence": "I bumped my knee on the table."
+   },
+   "group": "silent-letters"
+  },
+  {
+   "id": "s-knock",
+   "prompt": "Knock on the door before you come in.",
+   "answer": "knock",
+   "model": {
+    "kind": "spell",
+    "sentence": "Knock on the door before you come in."
+   },
+   "group": "silent-letters"
+  },
+  {
+   "id": "s-wrap",
+   "prompt": "Help me wrap the present.",
+   "answer": "wrap",
+   "model": {
+    "kind": "spell",
+    "sentence": "Help me wrap the present."
+   },
+   "group": "silent-letters"
+  },
+  {
+   "id": "s-wrong",
+   "prompt": "That answer was wrong, so I tried again.",
+   "answer": "wrong",
+   "model": {
+    "kind": "spell",
+    "sentence": "That answer was wrong, so I tried again."
+   },
+   "group": "silent-letters"
+  },
+  {
+   "id": "s-lamb",
+   "prompt": "The lamb stayed close to its mother.",
+   "answer": "lamb",
+   "model": {
+    "kind": "spell",
+    "sentence": "The lamb stayed close to its mother."
+   },
+   "group": "silent-letters"
+  },
+  {
+   "id": "s-thumb",
+   "prompt": "I hurt my thumb on the door.",
+   "answer": "thumb",
+   "model": {
+    "kind": "spell",
+    "sentence": "I hurt my thumb on the door."
+   },
+   "group": "silent-letters"
+  },
+  {
+   "id": "s-night",
+   "prompt": "The owl hunts at night.",
+   "answer": "night",
+   "model": {
+    "kind": "spell",
+    "sentence": "The owl hunts at night."
+   },
+   "group": "silent-letters"
+  },
+  {
+   "id": "s-light",
+   "prompt": "Turn on the light, please.",
+   "answer": "light",
+   "model": {
+    "kind": "spell",
+    "sentence": "Turn on the light, please."
+   },
+   "group": "silent-letters"
+  },
+  {
+   "id": "s-bright",
+   "prompt": "The sun is very bright today.",
+   "answer": "bright",
+   "model": {
+    "kind": "spell",
+    "sentence": "The sun is very bright today."
+   },
+   "group": "silent-letters"
+  },
+  {
+   "id": "s-know",
+   "prompt": "I know the answer.",
+   "answer": "know",
+   "model": {
+    "kind": "spell",
+    "sentence": "I know the answer."
+   },
+   "group": "silent-letters"
+  },
+  {
+   "id": "s-station",
+   "prompt": "Meet me at the train station.",
+   "answer": "station",
+   "model": {
+    "kind": "spell",
+    "sentence": "Meet me at the train station."
+   },
+   "group": "longer-words"
+  },
+  {
+   "id": "s-picture",
+   "prompt": "She drew a picture of her dog.",
+   "answer": "picture",
+   "model": {
+    "kind": "spell",
+    "sentence": "She drew a picture of her dog."
+   },
+   "group": "longer-words"
+  },
+  {
+   "id": "s-famous",
+   "prompt": "The singer was very famous.",
+   "answer": "famous",
+   "model": {
+    "kind": "spell",
+    "sentence": "The singer was very famous."
+   },
+   "group": "longer-words"
+  },
+  {
+   "id": "s-question",
+   "prompt": "Raise your hand to ask a question.",
+   "answer": "question",
+   "model": {
+    "kind": "spell",
+    "sentence": "Raise your hand to ask a question."
+   },
+   "group": "longer-words"
+  },
+  {
+   "id": "s-adventure",
+   "prompt": "Our trip was a big adventure.",
+   "answer": "adventure",
+   "model": {
+    "kind": "spell",
+    "sentence": "Our trip was a big adventure."
+   },
+   "group": "longer-words"
+  },
+  {
+   "id": "s-different",
+   "prompt": "Every snowflake is different.",
+   "answer": "different",
+   "model": {
+    "kind": "spell",
+    "sentence": "Every snowflake is different."
+   },
+   "group": "longer-words"
+  },
+  {
+   "id": "s-important",
+   "prompt": "It is important to drink water.",
+   "answer": "important",
+   "model": {
+    "kind": "spell",
+    "sentence": "It is important to drink water."
+   },
+   "group": "longer-words"
+  },
+  {
+   "id": "s-beautiful",
+   "prompt": "What a beautiful sunset.",
+   "answer": "beautiful",
+   "model": {
+    "kind": "spell",
+    "sentence": "What a beautiful sunset."
+   },
+   "group": "longer-words"
+  },
+  {
+   "id": "s-surprise",
+   "prompt": "We planned a surprise party.",
+   "answer": "surprise",
+   "model": {
+    "kind": "spell",
+    "sentence": "We planned a surprise party."
+   },
+   "group": "longer-words"
+  },
+  {
+   "id": "s-favorite",
+   "prompt": "Blue is my favorite color.",
+   "answer": "favorite",
+   "model": {
+    "kind": "spell",
+    "sentence": "Blue is my favorite color."
+   },
+   "group": "longer-words"
+  }
+ ]
+}

@@ -1,0 +1,988 @@
+{
+ "id": "fractions",
+ "title": "Fractions of amounts",
+ "groups": [
+  "halves",
+  "quarters",
+  "thirds",
+  "fifths-tenths",
+  "more-parts"
+ ],
+ "items": [
+  {
+   "id": "f-1o2-2",
+   "prompt": "½ of 2",
+   "answer": "1",
+   "model": {
+    "kind": "shares",
+    "n": 2,
+    "parts": 2,
+    "take": 1
+   },
+   "hint": "Share 2 into 2 equal groups. One group has 1.",
+   "group": "halves"
+  },
+  {
+   "id": "f-1o2-4",
+   "prompt": "½ of 4",
+   "answer": "2",
+   "model": {
+    "kind": "shares",
+    "n": 4,
+    "parts": 2,
+    "take": 1
+   },
+   "hint": "Share 4 into 2 equal groups. One group has 2.",
+   "group": "halves"
+  },
+  {
+   "id": "f-1o2-6",
+   "prompt": "½ of 6",
+   "answer": "3",
+   "model": {
+    "kind": "shares",
+    "n": 6,
+    "parts": 2,
+    "take": 1
+   },
+   "hint": "Share 6 into 2 equal groups. One group has 3.",
+   "group": "halves"
+  },
+  {
+   "id": "f-1o2-8",
+   "prompt": "½ of 8",
+   "answer": "4",
+   "model": {
+    "kind": "shares",
+    "n": 8,
+    "parts": 2,
+    "take": 1
+   },
+   "hint": "Share 8 into 2 equal groups. One group has 4.",
+   "group": "halves"
+  },
+  {
+   "id": "f-1o2-10",
+   "prompt": "½ of 10",
+   "answer": "5",
+   "model": {
+    "kind": "shares",
+    "n": 10,
+    "parts": 2,
+    "take": 1
+   },
+   "hint": "Share 10 into 2 equal groups. One group has 5.",
+   "group": "halves"
+  },
+  {
+   "id": "f-1o2-12",
+   "prompt": "½ of 12",
+   "answer": "6",
+   "model": {
+    "kind": "shares",
+    "n": 12,
+    "parts": 2,
+    "take": 1
+   },
+   "hint": "Share 12 into 2 equal groups. One group has 6.",
+   "group": "halves"
+  },
+  {
+   "id": "f-1o2-14",
+   "prompt": "½ of 14",
+   "answer": "7",
+   "model": {
+    "kind": "shares",
+    "n": 14,
+    "parts": 2,
+    "take": 1
+   },
+   "hint": "Share 14 into 2 equal groups. One group has 7.",
+   "group": "halves"
+  },
+  {
+   "id": "f-1o2-16",
+   "prompt": "½ of 16",
+   "answer": "8",
+   "model": {
+    "kind": "shares",
+    "n": 16,
+    "parts": 2,
+    "take": 1
+   },
+   "hint": "Share 16 into 2 equal groups. One group has 8.",
+   "group": "halves"
+  },
+  {
+   "id": "f-1o2-18",
+   "prompt": "½ of 18",
+   "answer": "9",
+   "model": {
+    "kind": "shares",
+    "n": 18,
+    "parts": 2,
+    "take": 1
+   },
+   "hint": "Share 18 into 2 equal groups. One group has 9.",
+   "group": "halves"
+  },
+  {
+   "id": "f-1o2-20",
+   "prompt": "½ of 20",
+   "answer": "10",
+   "model": {
+    "kind": "shares",
+    "n": 20,
+    "parts": 2,
+    "take": 1
+   },
+   "hint": "Share 20 into 2 equal groups. One group has 10.",
+   "group": "halves"
+  },
+  {
+   "id": "f-1o4-4",
+   "prompt": "¼ of 4",
+   "answer": "1",
+   "model": {
+    "kind": "shares",
+    "n": 4,
+    "parts": 4,
+    "take": 1
+   },
+   "hint": "Share 4 into 4 equal groups. One group has 1.",
+   "group": "quarters"
+  },
+  {
+   "id": "f-1o4-8",
+   "prompt": "¼ of 8",
+   "answer": "2",
+   "model": {
+    "kind": "shares",
+    "n": 8,
+    "parts": 4,
+    "take": 1
+   },
+   "hint": "Share 8 into 4 equal groups. One group has 2.",
+   "group": "quarters"
+  },
+  {
+   "id": "f-1o4-12",
+   "prompt": "¼ of 12",
+   "answer": "3",
+   "model": {
+    "kind": "shares",
+    "n": 12,
+    "parts": 4,
+    "take": 1
+   },
+   "hint": "Share 12 into 4 equal groups. One group has 3.",
+   "group": "quarters"
+  },
+  {
+   "id": "f-1o4-16",
+   "prompt": "¼ of 16",
+   "answer": "4",
+   "model": {
+    "kind": "shares",
+    "n": 16,
+    "parts": 4,
+    "take": 1
+   },
+   "hint": "Share 16 into 4 equal groups. One group has 4.",
+   "group": "quarters"
+  },
+  {
+   "id": "f-1o4-20",
+   "prompt": "¼ of 20",
+   "answer": "5",
+   "model": {
+    "kind": "shares",
+    "n": 20,
+    "parts": 4,
+    "take": 1
+   },
+   "hint": "Share 20 into 4 equal groups. One group has 5.",
+   "group": "quarters"
+  },
+  {
+   "id": "f-1o4-24",
+   "prompt": "¼ of 24",
+   "answer": "6",
+   "model": {
+    "kind": "shares",
+    "n": 24,
+    "parts": 4,
+    "take": 1
+   },
+   "hint": "Share 24 into 4 equal groups. One group has 6.",
+   "group": "quarters"
+  },
+  {
+   "id": "f-1o4-28",
+   "prompt": "¼ of 28",
+   "answer": "7",
+   "model": {
+    "kind": "shares",
+    "n": 28,
+    "parts": 4,
+    "take": 1
+   },
+   "hint": "Share 28 into 4 equal groups. One group has 7.",
+   "group": "quarters"
+  },
+  {
+   "id": "f-1o4-32",
+   "prompt": "¼ of 32",
+   "answer": "8",
+   "model": {
+    "kind": "shares",
+    "n": 32,
+    "parts": 4,
+    "take": 1
+   },
+   "hint": "Share 32 into 4 equal groups. One group has 8.",
+   "group": "quarters"
+  },
+  {
+   "id": "f-1o4-36",
+   "prompt": "¼ of 36",
+   "answer": "9",
+   "model": {
+    "kind": "shares",
+    "n": 36,
+    "parts": 4,
+    "take": 1
+   },
+   "hint": "Share 36 into 4 equal groups. One group has 9.",
+   "group": "quarters"
+  },
+  {
+   "id": "f-1o4-40",
+   "prompt": "¼ of 40",
+   "answer": "10",
+   "model": {
+    "kind": "shares",
+    "n": 40,
+    "parts": 4,
+    "take": 1
+   },
+   "hint": "Share 40 into 4 equal groups. One group has 10.",
+   "group": "quarters"
+  },
+  {
+   "id": "f-1o3-3",
+   "prompt": "⅓ of 3",
+   "answer": "1",
+   "model": {
+    "kind": "shares",
+    "n": 3,
+    "parts": 3,
+    "take": 1
+   },
+   "hint": "Share 3 into 3 equal groups. One group has 1.",
+   "group": "thirds"
+  },
+  {
+   "id": "f-1o3-6",
+   "prompt": "⅓ of 6",
+   "answer": "2",
+   "model": {
+    "kind": "shares",
+    "n": 6,
+    "parts": 3,
+    "take": 1
+   },
+   "hint": "Share 6 into 3 equal groups. One group has 2.",
+   "group": "thirds"
+  },
+  {
+   "id": "f-1o3-9",
+   "prompt": "⅓ of 9",
+   "answer": "3",
+   "model": {
+    "kind": "shares",
+    "n": 9,
+    "parts": 3,
+    "take": 1
+   },
+   "hint": "Share 9 into 3 equal groups. One group has 3.",
+   "group": "thirds"
+  },
+  {
+   "id": "f-1o3-12",
+   "prompt": "⅓ of 12",
+   "answer": "4",
+   "model": {
+    "kind": "shares",
+    "n": 12,
+    "parts": 3,
+    "take": 1
+   },
+   "hint": "Share 12 into 3 equal groups. One group has 4.",
+   "group": "thirds"
+  },
+  {
+   "id": "f-1o3-15",
+   "prompt": "⅓ of 15",
+   "answer": "5",
+   "model": {
+    "kind": "shares",
+    "n": 15,
+    "parts": 3,
+    "take": 1
+   },
+   "hint": "Share 15 into 3 equal groups. One group has 5.",
+   "group": "thirds"
+  },
+  {
+   "id": "f-1o3-18",
+   "prompt": "⅓ of 18",
+   "answer": "6",
+   "model": {
+    "kind": "shares",
+    "n": 18,
+    "parts": 3,
+    "take": 1
+   },
+   "hint": "Share 18 into 3 equal groups. One group has 6.",
+   "group": "thirds"
+  },
+  {
+   "id": "f-1o3-21",
+   "prompt": "⅓ of 21",
+   "answer": "7",
+   "model": {
+    "kind": "shares",
+    "n": 21,
+    "parts": 3,
+    "take": 1
+   },
+   "hint": "Share 21 into 3 equal groups. One group has 7.",
+   "group": "thirds"
+  },
+  {
+   "id": "f-1o3-24",
+   "prompt": "⅓ of 24",
+   "answer": "8",
+   "model": {
+    "kind": "shares",
+    "n": 24,
+    "parts": 3,
+    "take": 1
+   },
+   "hint": "Share 24 into 3 equal groups. One group has 8.",
+   "group": "thirds"
+  },
+  {
+   "id": "f-1o3-27",
+   "prompt": "⅓ of 27",
+   "answer": "9",
+   "model": {
+    "kind": "shares",
+    "n": 27,
+    "parts": 3,
+    "take": 1
+   },
+   "hint": "Share 27 into 3 equal groups. One group has 9.",
+   "group": "thirds"
+  },
+  {
+   "id": "f-1o3-30",
+   "prompt": "⅓ of 30",
+   "answer": "10",
+   "model": {
+    "kind": "shares",
+    "n": 30,
+    "parts": 3,
+    "take": 1
+   },
+   "hint": "Share 30 into 3 equal groups. One group has 10.",
+   "group": "thirds"
+  },
+  {
+   "id": "f-1o5-5",
+   "prompt": "⅕ of 5",
+   "answer": "1",
+   "model": {
+    "kind": "shares",
+    "n": 5,
+    "parts": 5,
+    "take": 1
+   },
+   "hint": "Share 5 into 5 equal groups. One group has 1.",
+   "group": "fifths-tenths"
+  },
+  {
+   "id": "f-1o5-10",
+   "prompt": "⅕ of 10",
+   "answer": "2",
+   "model": {
+    "kind": "shares",
+    "n": 10,
+    "parts": 5,
+    "take": 1
+   },
+   "hint": "Share 10 into 5 equal groups. One group has 2.",
+   "group": "fifths-tenths"
+  },
+  {
+   "id": "f-1o5-15",
+   "prompt": "⅕ of 15",
+   "answer": "3",
+   "model": {
+    "kind": "shares",
+    "n": 15,
+    "parts": 5,
+    "take": 1
+   },
+   "hint": "Share 15 into 5 equal groups. One group has 3.",
+   "group": "fifths-tenths"
+  },
+  {
+   "id": "f-1o5-20",
+   "prompt": "⅕ of 20",
+   "answer": "4",
+   "model": {
+    "kind": "shares",
+    "n": 20,
+    "parts": 5,
+    "take": 1
+   },
+   "hint": "Share 20 into 5 equal groups. One group has 4.",
+   "group": "fifths-tenths"
+  },
+  {
+   "id": "f-1o5-25",
+   "prompt": "⅕ of 25",
+   "answer": "5",
+   "model": {
+    "kind": "shares",
+    "n": 25,
+    "parts": 5,
+    "take": 1
+   },
+   "hint": "Share 25 into 5 equal groups. One group has 5.",
+   "group": "fifths-tenths"
+  },
+  {
+   "id": "f-1o5-30",
+   "prompt": "⅕ of 30",
+   "answer": "6",
+   "model": {
+    "kind": "shares",
+    "n": 30,
+    "parts": 5,
+    "take": 1
+   },
+   "hint": "Share 30 into 5 equal groups. One group has 6.",
+   "group": "fifths-tenths"
+  },
+  {
+   "id": "f-1o5-35",
+   "prompt": "⅕ of 35",
+   "answer": "7",
+   "model": {
+    "kind": "shares",
+    "n": 35,
+    "parts": 5,
+    "take": 1
+   },
+   "hint": "Share 35 into 5 equal groups. One group has 7.",
+   "group": "fifths-tenths"
+  },
+  {
+   "id": "f-1o5-40",
+   "prompt": "⅕ of 40",
+   "answer": "8",
+   "model": {
+    "kind": "shares",
+    "n": 40,
+    "parts": 5,
+    "take": 1
+   },
+   "hint": "Share 40 into 5 equal groups. One group has 8.",
+   "group": "fifths-tenths"
+  },
+  {
+   "id": "f-1o5-45",
+   "prompt": "⅕ of 45",
+   "answer": "9",
+   "model": {
+    "kind": "shares",
+    "n": 45,
+    "parts": 5,
+    "take": 1
+   },
+   "hint": "Share 45 into 5 equal groups. One group has 9.",
+   "group": "fifths-tenths"
+  },
+  {
+   "id": "f-1o5-50",
+   "prompt": "⅕ of 50",
+   "answer": "10",
+   "model": {
+    "kind": "shares",
+    "n": 50,
+    "parts": 5,
+    "take": 1
+   },
+   "hint": "Share 50 into 5 equal groups. One group has 10.",
+   "group": "fifths-tenths"
+  },
+  {
+   "id": "f-1o10-10",
+   "prompt": "⅒ of 10",
+   "answer": "1",
+   "model": {
+    "kind": "shares",
+    "n": 10,
+    "parts": 10,
+    "take": 1
+   },
+   "hint": "Share 10 into 10 equal groups. One group has 1.",
+   "group": "fifths-tenths"
+  },
+  {
+   "id": "f-1o10-20",
+   "prompt": "⅒ of 20",
+   "answer": "2",
+   "model": {
+    "kind": "shares",
+    "n": 20,
+    "parts": 10,
+    "take": 1
+   },
+   "hint": "Share 20 into 10 equal groups. One group has 2.",
+   "group": "fifths-tenths"
+  },
+  {
+   "id": "f-1o10-30",
+   "prompt": "⅒ of 30",
+   "answer": "3",
+   "model": {
+    "kind": "shares",
+    "n": 30,
+    "parts": 10,
+    "take": 1
+   },
+   "hint": "Share 30 into 10 equal groups. One group has 3.",
+   "group": "fifths-tenths"
+  },
+  {
+   "id": "f-1o10-40",
+   "prompt": "⅒ of 40",
+   "answer": "4",
+   "model": {
+    "kind": "shares",
+    "n": 40,
+    "parts": 10,
+    "take": 1
+   },
+   "hint": "Share 40 into 10 equal groups. One group has 4.",
+   "group": "fifths-tenths"
+  },
+  {
+   "id": "f-1o10-50",
+   "prompt": "⅒ of 50",
+   "answer": "5",
+   "model": {
+    "kind": "shares",
+    "n": 50,
+    "parts": 10,
+    "take": 1
+   },
+   "hint": "Share 50 into 10 equal groups. One group has 5.",
+   "group": "fifths-tenths"
+  },
+  {
+   "id": "f-1o10-60",
+   "prompt": "⅒ of 60",
+   "answer": "6",
+   "model": {
+    "kind": "shares",
+    "n": 60,
+    "parts": 10,
+    "take": 1
+   },
+   "hint": "Share 60 into 10 equal groups. One group has 6.",
+   "group": "fifths-tenths"
+  },
+  {
+   "id": "f-1o10-70",
+   "prompt": "⅒ of 70",
+   "answer": "7",
+   "model": {
+    "kind": "shares",
+    "n": 70,
+    "parts": 10,
+    "take": 1
+   },
+   "hint": "Share 70 into 10 equal groups. One group has 7.",
+   "group": "fifths-tenths"
+  },
+  {
+   "id": "f-1o10-80",
+   "prompt": "⅒ of 80",
+   "answer": "8",
+   "model": {
+    "kind": "shares",
+    "n": 80,
+    "parts": 10,
+    "take": 1
+   },
+   "hint": "Share 80 into 10 equal groups. One group has 8.",
+   "group": "fifths-tenths"
+  },
+  {
+   "id": "f-1o10-90",
+   "prompt": "⅒ of 90",
+   "answer": "9",
+   "model": {
+    "kind": "shares",
+    "n": 90,
+    "parts": 10,
+    "take": 1
+   },
+   "hint": "Share 90 into 10 equal groups. One group has 9.",
+   "group": "fifths-tenths"
+  },
+  {
+   "id": "f-1o10-100",
+   "prompt": "⅒ of 100",
+   "answer": "10",
+   "model": {
+    "kind": "shares",
+    "n": 100,
+    "parts": 10,
+    "take": 1
+   },
+   "hint": "Share 100 into 10 equal groups. One group has 10.",
+   "group": "fifths-tenths"
+  },
+  {
+   "id": "f-3o4-8",
+   "prompt": "¾ of 8",
+   "answer": "6",
+   "model": {
+    "kind": "shares",
+    "n": 8,
+    "parts": 4,
+    "take": 3
+   },
+   "hint": "Share 8 into 4 equal groups of 2. Take 3 groups: 2 + 2 + 2.",
+   "group": "more-parts"
+  },
+  {
+   "id": "f-3o4-12",
+   "prompt": "¾ of 12",
+   "answer": "9",
+   "model": {
+    "kind": "shares",
+    "n": 12,
+    "parts": 4,
+    "take": 3
+   },
+   "hint": "Share 12 into 4 equal groups of 3. Take 3 groups: 3 + 3 + 3.",
+   "group": "more-parts"
+  },
+  {
+   "id": "f-3o4-16",
+   "prompt": "¾ of 16",
+   "answer": "12",
+   "model": {
+    "kind": "shares",
+    "n": 16,
+    "parts": 4,
+    "take": 3
+   },
+   "hint": "Share 16 into 4 equal groups of 4. Take 3 groups: 4 + 4 + 4.",
+   "group": "more-parts"
+  },
+  {
+   "id": "f-3o4-20",
+   "prompt": "¾ of 20",
+   "answer": "15",
+   "model": {
+    "kind": "shares",
+    "n": 20,
+    "parts": 4,
+    "take": 3
+   },
+   "hint": "Share 20 into 4 equal groups of 5. Take 3 groups: 5 + 5 + 5.",
+   "group": "more-parts"
+  },
+  {
+   "id": "f-3o4-24",
+   "prompt": "¾ of 24",
+   "answer": "18",
+   "model": {
+    "kind": "shares",
+    "n": 24,
+    "parts": 4,
+    "take": 3
+   },
+   "hint": "Share 24 into 4 equal groups of 6. Take 3 groups: 6 + 6 + 6.",
+   "group": "more-parts"
+  },
+  {
+   "id": "f-2o3-6",
+   "prompt": "⅔ of 6",
+   "answer": "4",
+   "model": {
+    "kind": "shares",
+    "n": 6,
+    "parts": 3,
+    "take": 2
+   },
+   "hint": "Share 6 into 3 equal groups of 2. Take 2 groups: 2 + 2.",
+   "group": "more-parts"
+  },
+  {
+   "id": "f-2o3-9",
+   "prompt": "⅔ of 9",
+   "answer": "6",
+   "model": {
+    "kind": "shares",
+    "n": 9,
+    "parts": 3,
+    "take": 2
+   },
+   "hint": "Share 9 into 3 equal groups of 3. Take 2 groups: 3 + 3.",
+   "group": "more-parts"
+  },
+  {
+   "id": "f-2o3-12",
+   "prompt": "⅔ of 12",
+   "answer": "8",
+   "model": {
+    "kind": "shares",
+    "n": 12,
+    "parts": 3,
+    "take": 2
+   },
+   "hint": "Share 12 into 3 equal groups of 4. Take 2 groups: 4 + 4.",
+   "group": "more-parts"
+  },
+  {
+   "id": "f-2o3-15",
+   "prompt": "⅔ of 15",
+   "answer": "10",
+   "model": {
+    "kind": "shares",
+    "n": 15,
+    "parts": 3,
+    "take": 2
+   },
+   "hint": "Share 15 into 3 equal groups of 5. Take 2 groups: 5 + 5.",
+   "group": "more-parts"
+  },
+  {
+   "id": "f-2o3-18",
+   "prompt": "⅔ of 18",
+   "answer": "12",
+   "model": {
+    "kind": "shares",
+    "n": 18,
+    "parts": 3,
+    "take": 2
+   },
+   "hint": "Share 18 into 3 equal groups of 6. Take 2 groups: 6 + 6.",
+   "group": "more-parts"
+  },
+  {
+   "id": "f-2o5-10",
+   "prompt": "⅖ of 10",
+   "answer": "4",
+   "model": {
+    "kind": "shares",
+    "n": 10,
+    "parts": 5,
+    "take": 2
+   },
+   "hint": "Share 10 into 5 equal groups of 2. Take 2 groups: 2 + 2.",
+   "group": "more-parts"
+  },
+  {
+   "id": "f-2o5-15",
+   "prompt": "⅖ of 15",
+   "answer": "6",
+   "model": {
+    "kind": "shares",
+    "n": 15,
+    "parts": 5,
+    "take": 2
+   },
+   "hint": "Share 15 into 5 equal groups of 3. Take 2 groups: 3 + 3.",
+   "group": "more-parts"
+  },
+  {
+   "id": "f-2o5-20",
+   "prompt": "⅖ of 20",
+   "answer": "8",
+   "model": {
+    "kind": "shares",
+    "n": 20,
+    "parts": 5,
+    "take": 2
+   },
+   "hint": "Share 20 into 5 equal groups of 4. Take 2 groups: 4 + 4.",
+   "group": "more-parts"
+  },
+  {
+   "id": "f-2o5-25",
+   "prompt": "⅖ of 25",
+   "answer": "10",
+   "model": {
+    "kind": "shares",
+    "n": 25,
+    "parts": 5,
+    "take": 2
+   },
+   "hint": "Share 25 into 5 equal groups of 5. Take 2 groups: 5 + 5.",
+   "group": "more-parts"
+  },
+  {
+   "id": "f-2o5-30",
+   "prompt": "⅖ of 30",
+   "answer": "12",
+   "model": {
+    "kind": "shares",
+    "n": 30,
+    "parts": 5,
+    "take": 2
+   },
+   "hint": "Share 30 into 5 equal groups of 6. Take 2 groups: 6 + 6.",
+   "group": "more-parts"
+  },
+  {
+   "id": "f-3o5-10",
+   "prompt": "⅗ of 10",
+   "answer": "6",
+   "model": {
+    "kind": "shares",
+    "n": 10,
+    "parts": 5,
+    "take": 3
+   },
+   "hint": "Share 10 into 5 equal groups of 2. Take 3 groups: 2 + 2 + 2.",
+   "group": "more-parts"
+  },
+  {
+   "id": "f-3o5-15",
+   "prompt": "⅗ of 15",
+   "answer": "9",
+   "model": {
+    "kind": "shares",
+    "n": 15,
+    "parts": 5,
+    "take": 3
+   },
+   "hint": "Share 15 into 5 equal groups of 3. Take 3 groups: 3 + 3 + 3.",
+   "group": "more-parts"
+  },
+  {
+   "id": "f-3o5-20",
+   "prompt": "⅗ of 20",
+   "answer": "12",
+   "model": {
+    "kind": "shares",
+    "n": 20,
+    "parts": 5,
+    "take": 3
+   },
+   "hint": "Share 20 into 5 equal groups of 4. Take 3 groups: 4 + 4 + 4.",
+   "group": "more-parts"
+  },
+  {
+   "id": "f-3o5-25",
+   "prompt": "⅗ of 25",
+   "answer": "15",
+   "model": {
+    "kind": "shares",
+    "n": 25,
+    "parts": 5,
+    "take": 3
+   },
+   "hint": "Share 25 into 5 equal groups of 5. Take 3 groups: 5 + 5 + 5.",
+   "group": "more-parts"
+  },
+  {
+   "id": "f-3o5-30",
+   "prompt": "⅗ of 30",
+   "answer": "18",
+   "model": {
+    "kind": "shares",
+    "n": 30,
+    "parts": 5,
+    "take": 3
+   },
+   "hint": "Share 30 into 5 equal groups of 6. Take 3 groups: 6 + 6 + 6.",
+   "group": "more-parts"
+  },
+  {
+   "id": "f-4o5-10",
+   "prompt": "⅘ of 10",
+   "answer": "8",
+   "model": {
+    "kind": "shares",
+    "n": 10,
+    "parts": 5,
+    "take": 4
+   },
+   "hint": "Share 10 into 5 equal groups of 2. Take 4 groups: 2 + 2 + 2 + 2.",
+   "group": "more-parts"
+  },
+  {
+   "id": "f-4o5-15",
+   "prompt": "⅘ of 15",
+   "answer": "12",
+   "model": {
+    "kind": "shares",
+    "n": 15,
+    "parts": 5,
+    "take": 4
+   },
+   "hint": "Share 15 into 5 equal groups of 3. Take 4 groups: 3 + 3 + 3 + 3.",
+   "group": "more-parts"
+  },
+  {
+   "id": "f-4o5-20",
+   "prompt": "⅘ of 20",
+   "answer": "16",
+   "model": {
+    "kind": "shares",
+    "n": 20,
+    "parts": 5,
+    "take": 4
+   },
+   "hint": "Share 20 into 5 equal groups of 4. Take 4 groups: 4 + 4 + 4 + 4.",
+   "group": "more-parts"
+  },
+  {
+   "id": "f-4o5-25",
+   "prompt": "⅘ of 25",
+   "answer": "20",
+   "model": {
+    "kind": "shares",
+    "n": 25,
+    "parts": 5,
+    "take": 4
+   },
+   "hint": "Share 25 into 5 equal groups of 5. Take 4 groups: 5 + 5 + 5 + 5.",
+   "group": "more-parts"
+  },
+  {
+   "id": "f-4o5-30",
+   "prompt": "⅘ of 30",
+   "answer": "24",
+   "model": {
+    "kind": "shares",
+    "n": 30,
+    "parts": 5,
+    "take": 4
+   },
+   "hint": "Share 30 into 5 equal groups of 6. Take 4 groups: 6 + 6 + 6 + 6.",
+   "group": "more-parts"
+  }
+ ]
+}

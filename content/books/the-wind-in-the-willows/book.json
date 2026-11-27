@@ -1,0 +1,60 @@
+{
+  "id": "the-wind-in-the-willows",
+  "level": 6,
+  "license": "PD-US",
+  "attribution": "Kenneth Grahame (1908)",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/289",
+  "title": "The Wind in the Willows",
+  "author": "Kenneth Grahame",
+  "format": "chapters",
+  "chapters": [
+    {
+      "title": "I. THE RIVER BANK",
+      "file": "ch-01.json"
+    },
+    {
+      "title": "II. THE OPEN ROAD",
+      "file": "ch-02.json"
+    },
+    {
+      "title": "III. THE WILD WOOD",
+      "file": "ch-03.json"
+    },
+    {
+      "title": "IV. MR. BADGER",
+      "file": "ch-04.json"
+    },
+    {
+      "title": "V. DULCE DOMUM",
+      "file": "ch-05.json"
+    },
+    {
+      "title": "VI. MR. TOAD",
+      "file": "ch-06.json"
+    },
+    {
+      "title": "VII. THE PIPER AT THE GATES OF DAWN",
+      "file": "ch-07.json"
+    },
+    {
+      "title": "VIII. TOAD’S ADVENTURES",
+      "file": "ch-08.json"
+    },
+    {
+      "title": "IX. WAYFARERS ALL",
+      "file": "ch-09.json"
+    },
+    {
+      "title": "X. THE FURTHER ADVENTURES OF TOAD",
+      "file": "ch-10.json"
+    },
+    {
+      "title": "XI. “LIKE SUMMER TEMPESTS CAME HIS TEARS”",
+      "file": "ch-11.json"
+    },
+    {
+      "title": "XII. THE RETURN OF ULYSSES",
+      "file": "ch-12.json"
+    }
+  ]
+}

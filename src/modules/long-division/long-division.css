@@ -1,0 +1,362 @@
+.ld {
+  color: var(--ink-on-bg);
+}
+
+.ld-start {
+  align-items: center;
+  gap: 14px;
+}
+
+.ld-title {
+  margin: 0;
+}
+
+.ld-summary {
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: var(--radius);
+  padding: 8px 20px;
+  font-size: 1.3rem;
+  text-align: center;
+}
+
+.ld-summary p {
+  margin: 6px 0;
+}
+
+.ld-levels {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: min(560px, 100%);
+}
+
+.ld-level {
+  display: grid;
+  grid-template-columns: 2em 6.5em 1fr;
+  align-items: center;
+  gap: 8px;
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: var(--radius);
+  padding: 8px 14px;
+  font-size: 1.1rem;
+}
+
+.ld-level.now {
+  outline: 4px solid var(--accent);
+}
+
+.ld-level.locked {
+  opacity: 0.5;
+}
+
+.ld-sample {
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.ld-go {
+  font-size: 1.6rem;
+  padding: 0 40px;
+}
+
+/* A problem: the written work (and blocks) beside the step and keypad. */
+.ld-run {
+  gap: 12px;
+}
+
+.ld-run > .bar {
+  justify-content: space-between;
+}
+
+.ld-mode {
+  font-weight: 800;
+}
+
+.ld-board {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 16px;
+}
+
+.ld-written {
+  display: grid;
+  grid-auto-rows: 1.25em;
+  font-size: clamp(2rem, 7vw, 3rem);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: var(--radius);
+  padding: 12px 20px;
+  line-height: 1.2;
+}
+
+.ld-cell {
+  text-align: center;
+  border-radius: 6px;
+}
+
+.ld-cell.divisor {
+  text-align: right;
+  padding-right: 4px;
+}
+
+.ld-cell.dividend {
+  border-top: 4px solid currentColor;
+  border-radius: 0;
+}
+
+.ld-cell.dividend.first {
+  border-left: 4px solid currentColor;
+  border-top-left-radius: 14px;
+}
+
+.ld-cell.q {
+  color: var(--accent);
+  filter: brightness(0.75);
+}
+
+.ld-cell.under {
+  border-bottom: 3px solid currentColor;
+  border-radius: 0;
+}
+
+.ld-cell.minus {
+  opacity: 0.6;
+}
+
+.ld-cell.ask {
+  background: #ffd166;
+  color: #222;
+  box-shadow: 0 0 0 3px #ffd166;
+}
+
+.ld-cell.lit {
+  background: rgba(255, 209, 102, 0.45);
+}
+
+.ld-blocks-btn {
+  min-width: 56px;
+  font-size: 1.5rem;
+}
+
+/* Sharing picture: one box per group, base-ten blocks inside. */
+.ld-blocks {
+  margin: 0;
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: var(--radius);
+  padding: 10px;
+  max-width: min(460px, 100%);
+}
+
+.ld-groups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ld-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  align-items: flex-end;
+  gap: 3px;
+  width: 78px;
+  min-height: 46px;
+  padding: 5px;
+  border: 3px dashed rgba(0, 0, 0, 0.25);
+  border-radius: 12px;
+}
+
+.blk {
+  display: inline-block;
+  background: #4f9dde;
+  border: 1px solid rgba(0, 0, 0, 0.35);
+}
+
+.blk.h {
+  width: 22px;
+  height: 22px;
+  background: #e0784f;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.15) 1px, transparent 1px), linear-gradient(90deg, rgba(0, 0, 0, 0.15) 1px, transparent 1px);
+  background-size: 2.2px 2.2px;
+}
+
+.blk.t {
+  width: 5px;
+  height: 22px;
+}
+
+.blk.o {
+  width: 6px;
+  height: 6px;
+  background: #66bb6a;
+}
+
+.ld-pile {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 8px;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.ld-pile.coming {
+  opacity: 0.55;
+  font-weight: 600;
+}
+
+.ld-pile-blocks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 3px;
+}
+
+.ld-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.ld-caption {
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: var(--radius);
+  padding: 8px 16px;
+  max-width: 560px;
+  font-size: 1.2rem;
+}
+
+.ld-caption.fix {
+  outline: 4px solid #ffd166;
+}
+
+.ld-caption p {
+  margin: 4px 0;
+}
+
+.ld-ask {
+  font-weight: 700;
+}
+
+.ld-why {
+  opacity: 0.9;
+}
+
+.ld-say {
+  min-width: 44px;
+  min-height: 44px;
+  background: transparent;
+  font-size: 1.3rem;
+}
+
+.ld-eq {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.ld-box {
+  display: inline-block;
+  vertical-align: middle;
+  min-width: 1.6em;
+  min-height: 1.2em;
+  padding: 0 8px;
+  border-radius: 10px;
+  background: #ffd166;
+  color: #222;
+  text-align: center;
+}
+
+.ld-copy {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.ld-keypad {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(64px, 88px));
+  gap: 10px;
+  touch-action: manipulation;
+}
+
+.ld-keypad button {
+  height: 64px;
+  border-radius: 20px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 1.9rem;
+  font-weight: 800;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.18);
+}
+
+.ld-keypad button:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.18);
+}
+
+.ld-keypad .aux {
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.ld-keypad .go {
+  background: var(--accent);
+}
+
+.ld-keypad button:disabled {
+  opacity: 0.45;
+}
+
+.ld-next {
+  font-size: 1.4rem;
+  padding: 0 32px;
+}
+
+.ld-done {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: var(--radius);
+  padding: 12px 20px;
+  font-size: 1.3rem;
+}
+
+.ld-done p {
+  margin: 0;
+}
+
+.ld-result {
+  font-size: 1.8rem;
+}
+
+/* Landscape tablets: work on the left, step and keypad on the right. */
+@media (orientation: landscape) and (min-width: 800px) {
+  .ld-run {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-rows: auto 1fr;
+    align-items: start;
+    column-gap: 24px;
+  }
+  .ld-run > .bar {
+    grid-column: 1 / -1;
+  }
+  .ld-panel {
+    max-width: 420px;
+  }
+}

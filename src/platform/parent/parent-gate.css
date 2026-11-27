@@ -1,0 +1,139 @@
+.gate-hold {
+  --p: 0;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  font-size: 1.6rem;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(circle, rgba(27, 58, 92, 0.9) 58%, transparent 60%),
+    conic-gradient(var(--accent) calc(var(--p) * 360deg), rgba(255, 255, 255, 0.18) 0);
+  touch-action: none;
+  -webkit-touch-callout: none;
+}
+
+.gate-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: linear-gradient(160deg, var(--bg), var(--bg-2));
+  overflow: auto;
+}
+
+.pin-screen {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.pin-lead {
+  margin: 0;
+  text-align: center;
+  opacity: 0.9;
+}
+
+.pin {
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: var(--radius);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: min(360px, 100%);
+}
+
+.pin h2 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.pin-dots {
+  display: flex;
+  gap: 16px;
+  padding: 8px;
+}
+
+.pin-dots span {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 3px solid var(--bg-2);
+}
+
+.pin-dots span.on {
+  background: var(--bg-2);
+}
+
+.pin-dots.shake {
+  animation: pin-shake 0.35s;
+}
+
+@keyframes pin-shake {
+  25% {
+    transform: translateX(-10px);
+  }
+  75% {
+    transform: translateX(10px);
+  }
+}
+
+.pin-error {
+  margin: 0;
+  min-height: 1.4em;
+  color: #b3261e;
+  font-weight: 600;
+  text-align: center;
+}
+
+.pin-keys {
+  display: grid;
+  grid-template-columns: repeat(3, 72px);
+  gap: 12px;
+}
+
+.pin-keys button {
+  height: 72px;
+  border-radius: 50%;
+  background: #eef3f8;
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.pin-keys button:active {
+  background: #d5e2ee;
+}
+
+.pin-keys .pin-aux {
+  background: transparent;
+}
+
+/* First run: restore a backup instead of starting fresh. */
+.first-run-restore {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  max-width: 34rem;
+  text-align: center;
+}
+
+.first-run-restore .pin-lead {
+  margin: 0;
+}
+
+.first-run-import {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+}
+
+.first-run-import p {
+  margin: 0;
+}

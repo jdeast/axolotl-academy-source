@@ -1,0 +1,12 @@
+{
+  "title": "Reading with her",
+  "lead": "Story time matters more than the tutor. Sound Shore is a few minutes of daily practice beside reading together; it does not teach reading on its own.",
+  "prompts": [
+    { "id": "ask", "title": "Ask what and why", "body": "Pause on a page and ask: What is happening here? Why do you think Pip did that? What might happen next? Open questions, not quiz questions." },
+    { "id": "expand", "title": "Expand her answer", "body": "Take what she says and add a little. She says \"A dog.\" You say \"Yes, a big brown dog, running to the gate.\" Praise the idea, then build on it." },
+    { "id": "tell", "title": "Let her tell it", "body": "On a book she knows, let her tell the story back, page by page. You become the listener. It is fine if her version wanders." }
+  ],
+  "keep": "Keep her familiar picture books and your read-aloud just as they are: no quizzes or sound games on story pages. The \"You can read these\" books in Reading Nook are for her to read to you.",
+  "withGrownUp": "With a grown-up mode in Sound Shore: she reads each word aloud and you tap ✓ or \"not yet\". On \"not yet\" the word is sounded out for her, and it comes back a little later. Those taps count like her own answers.",
+  "school": "Sound Shore teaches the sounds in the common order (s a t p i n first). If her school uses a different order, follow the school when you practise together; the school's order helps most."
+}

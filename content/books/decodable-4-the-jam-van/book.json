@@ -1,0 +1,49 @@
+{
+  "id": "decodable-4-the-jam-van",
+  "title": "The Jam Van",
+  "author": "Axolotl Academy",
+  "level": 1,
+  "license": "CC0-1.0",
+  "attribution": "Written and drawn for Axolotl Academy",
+  "sourceUrl": "https://github.com/jdeast/axolotl-academy-source",
+  "format": "picture",
+  "pages": [
+    {
+      "text": "We had a big red van.",
+      "image": "page-01.svg"
+    },
+    {
+      "text": "Pip got in the van.",
+      "image": "page-02.svg"
+    },
+    {
+      "text": "The van had lots of jam.",
+      "image": "page-03.svg"
+    },
+    {
+      "text": "Jam on a bun! Jam on a leg!",
+      "image": "page-04.svg"
+    },
+    {
+      "text": "The van fell in a bog. It was wet!",
+      "image": "page-05.svg"
+    },
+    {
+      "text": "Pip and Dad lift the van.",
+      "image": "page-06.svg"
+    },
+    {
+      "text": "Well! We can sit and lick the jam lids.",
+      "image": "page-07.svg"
+    }
+  ],
+  "decodable": {
+    "group": "fljvw",
+    "tricky": [
+      "the",
+      "we",
+      "was",
+      "of"
+    ]
+  }
+}

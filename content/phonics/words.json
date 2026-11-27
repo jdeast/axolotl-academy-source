@@ -1,0 +1,1798 @@
+{
+ "id": "words",
+ "title": "Decodable words",
+ "groups": [
+  "satpin",
+  "mdgock",
+  "eurhb",
+  "fljvw",
+  "xyzqu",
+  "ck-sh-ch-th",
+  "ng-ee-oo-ai"
+ ],
+ "items": [
+  {
+   "id": "w-pin",
+   "prompt": "pin",
+   "answer": "pin",
+   "group": "satpin",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "p",
+     "i",
+     "n"
+    ],
+    "picture": "pin"
+   }
+  },
+  {
+   "id": "w-pan",
+   "prompt": "pan",
+   "answer": "pan",
+   "group": "satpin",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "p",
+     "a",
+     "n"
+    ],
+    "picture": "pan"
+   }
+  },
+  {
+   "id": "w-tap",
+   "prompt": "tap",
+   "answer": "tap",
+   "group": "satpin",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "t",
+     "a",
+     "p"
+    ],
+    "picture": "tap"
+   }
+  },
+  {
+   "id": "w-nap",
+   "prompt": "nap",
+   "answer": "nap",
+   "group": "satpin",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "n",
+     "a",
+     "p"
+    ],
+    "picture": "nap"
+   }
+  },
+  {
+   "id": "w-ant",
+   "prompt": "ant",
+   "answer": "ant",
+   "group": "satpin",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "a",
+     "n",
+     "t"
+    ],
+    "picture": "ant"
+   }
+  },
+  {
+   "id": "w-sip",
+   "prompt": "sip",
+   "answer": "sip",
+   "group": "satpin",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "s",
+     "i",
+     "p"
+    ],
+    "picture": "sip"
+   }
+  },
+  {
+   "id": "w-spin",
+   "prompt": "spin",
+   "answer": "spin",
+   "group": "satpin",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "s",
+     "p",
+     "i",
+     "n"
+    ],
+    "picture": "spin"
+   }
+  },
+  {
+   "id": "w-pants",
+   "prompt": "pants",
+   "answer": "pants",
+   "group": "satpin",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "p",
+     "a",
+     "n",
+     "t",
+     "s"
+    ],
+    "picture": "pants"
+   }
+  },
+  {
+   "id": "w-sit",
+   "prompt": "sit",
+   "answer": "sit",
+   "group": "satpin",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "s",
+     "i",
+     "t"
+    ],
+    "picture": "sit"
+   }
+  },
+  {
+   "id": "w-tin",
+   "prompt": "tin",
+   "answer": "tin",
+   "group": "satpin",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "t",
+     "i",
+     "n"
+    ],
+    "picture": "tin"
+   }
+  },
+  {
+   "id": "w-map",
+   "prompt": "map",
+   "answer": "map",
+   "group": "mdgock",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "m",
+     "a",
+     "p"
+    ],
+    "picture": "map"
+   }
+  },
+  {
+   "id": "w-mop",
+   "prompt": "mop",
+   "answer": "mop",
+   "group": "mdgock",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "m",
+     "o",
+     "p"
+    ],
+    "picture": "mop"
+   }
+  },
+  {
+   "id": "w-dog",
+   "prompt": "dog",
+   "answer": "dog",
+   "group": "mdgock",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "d",
+     "o",
+     "g"
+    ],
+    "picture": "dog"
+   }
+  },
+  {
+   "id": "w-cat",
+   "prompt": "cat",
+   "answer": "cat",
+   "group": "mdgock",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "c",
+     "a",
+     "t"
+    ],
+    "picture": "cat"
+   }
+  },
+  {
+   "id": "w-cap",
+   "prompt": "cap",
+   "answer": "cap",
+   "group": "mdgock",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "c",
+     "a",
+     "p"
+    ],
+    "picture": "cap"
+   }
+  },
+  {
+   "id": "w-pig",
+   "prompt": "pig",
+   "answer": "pig",
+   "group": "mdgock",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "p",
+     "i",
+     "g"
+    ],
+    "picture": "pig"
+   }
+  },
+  {
+   "id": "w-dig",
+   "prompt": "dig",
+   "answer": "dig",
+   "group": "mdgock",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "d",
+     "i",
+     "g"
+    ],
+    "picture": "dig"
+   }
+  },
+  {
+   "id": "w-pot",
+   "prompt": "pot",
+   "answer": "pot",
+   "group": "mdgock",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "p",
+     "o",
+     "t"
+    ],
+    "picture": "pot"
+   }
+  },
+  {
+   "id": "w-kid",
+   "prompt": "kid",
+   "answer": "kid",
+   "group": "mdgock",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "k",
+     "i",
+     "d"
+    ],
+    "picture": "kid"
+   }
+  },
+  {
+   "id": "w-mad",
+   "prompt": "mad",
+   "answer": "mad",
+   "group": "mdgock",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "m",
+     "a",
+     "d"
+    ],
+    "picture": "mad"
+   }
+  },
+  {
+   "id": "w-dad",
+   "prompt": "dad",
+   "answer": "dad",
+   "group": "mdgock",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "d",
+     "a",
+     "d"
+    ],
+    "picture": "dad"
+   }
+  },
+  {
+   "id": "w-sad",
+   "prompt": "sad",
+   "answer": "sad",
+   "group": "mdgock",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "s",
+     "a",
+     "d"
+    ],
+    "picture": "sad"
+   }
+  },
+  {
+   "id": "w-gas",
+   "prompt": "gas",
+   "answer": "gas",
+   "group": "mdgock",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "g",
+     "a",
+     "s"
+    ],
+    "picture": "gas"
+   }
+  },
+  {
+   "id": "w-pond",
+   "prompt": "pond",
+   "answer": "pond",
+   "group": "mdgock",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "p",
+     "o",
+     "n",
+     "d"
+    ],
+    "picture": "pond"
+   }
+  },
+  {
+   "id": "w-camp",
+   "prompt": "camp",
+   "answer": "camp",
+   "group": "mdgock",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "c",
+     "a",
+     "m",
+     "p"
+    ],
+    "picture": "camp"
+   }
+  },
+  {
+   "id": "w-bed",
+   "prompt": "bed",
+   "answer": "bed",
+   "group": "eurhb",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "b",
+     "e",
+     "d"
+    ],
+    "picture": "bed"
+   }
+  },
+  {
+   "id": "w-hen",
+   "prompt": "hen",
+   "answer": "hen",
+   "group": "eurhb",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "h",
+     "e",
+     "n"
+    ],
+    "picture": "hen"
+   }
+  },
+  {
+   "id": "w-sun",
+   "prompt": "sun",
+   "answer": "sun",
+   "group": "eurhb",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "s",
+     "u",
+     "n"
+    ],
+    "picture": "sun"
+   }
+  },
+  {
+   "id": "w-bus",
+   "prompt": "bus",
+   "answer": "bus",
+   "group": "eurhb",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "b",
+     "u",
+     "s"
+    ],
+    "picture": "bus"
+   }
+  },
+  {
+   "id": "w-cup",
+   "prompt": "cup",
+   "answer": "cup",
+   "group": "eurhb",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "c",
+     "u",
+     "p"
+    ],
+    "picture": "cup"
+   }
+  },
+  {
+   "id": "w-hut",
+   "prompt": "hut",
+   "answer": "hut",
+   "group": "eurhb",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "h",
+     "u",
+     "t"
+    ],
+    "picture": "hut"
+   }
+  },
+  {
+   "id": "w-red",
+   "prompt": "red",
+   "answer": "red",
+   "group": "eurhb",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "r",
+     "e",
+     "d"
+    ],
+    "picture": "red"
+   }
+  },
+  {
+   "id": "w-run",
+   "prompt": "run",
+   "answer": "run",
+   "group": "eurhb",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "r",
+     "u",
+     "n"
+    ],
+    "picture": "run"
+   }
+  },
+  {
+   "id": "w-hug",
+   "prompt": "hug",
+   "answer": "hug",
+   "group": "eurhb",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "h",
+     "u",
+     "g"
+    ],
+    "picture": "hug"
+   }
+  },
+  {
+   "id": "w-bat",
+   "prompt": "bat",
+   "answer": "bat",
+   "group": "eurhb",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "b",
+     "a",
+     "t"
+    ],
+    "picture": "bat"
+   }
+  },
+  {
+   "id": "w-hat",
+   "prompt": "hat",
+   "answer": "hat",
+   "group": "eurhb",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "h",
+     "a",
+     "t"
+    ],
+    "picture": "hat"
+   }
+  },
+  {
+   "id": "w-bug",
+   "prompt": "bug",
+   "answer": "bug",
+   "group": "eurhb",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "b",
+     "u",
+     "g"
+    ],
+    "picture": "bug"
+   }
+  },
+  {
+   "id": "w-nut",
+   "prompt": "nut",
+   "answer": "nut",
+   "group": "eurhb",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "n",
+     "u",
+     "t"
+    ],
+    "picture": "nut"
+   }
+  },
+  {
+   "id": "w-net",
+   "prompt": "net",
+   "answer": "net",
+   "group": "eurhb",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "n",
+     "e",
+     "t"
+    ],
+    "picture": "net"
+   }
+  },
+  {
+   "id": "w-pen",
+   "prompt": "pen",
+   "answer": "pen",
+   "group": "eurhb",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "p",
+     "e",
+     "n"
+    ],
+    "picture": "pen"
+   }
+  },
+  {
+   "id": "w-ten",
+   "prompt": "ten",
+   "answer": "ten",
+   "group": "eurhb",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "t",
+     "e",
+     "n"
+    ],
+    "picture": "ten"
+   }
+  },
+  {
+   "id": "w-rat",
+   "prompt": "rat",
+   "answer": "rat",
+   "group": "eurhb",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "r",
+     "a",
+     "t"
+    ],
+    "picture": "rat"
+   }
+  },
+  {
+   "id": "w-drum",
+   "prompt": "drum",
+   "answer": "drum",
+   "group": "eurhb",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "d",
+     "r",
+     "u",
+     "m"
+    ],
+    "picture": "drum"
+   }
+  },
+  {
+   "id": "w-crab",
+   "prompt": "crab",
+   "answer": "crab",
+   "group": "eurhb",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "c",
+     "r",
+     "a",
+     "b"
+    ],
+    "picture": "crab"
+   }
+  },
+  {
+   "id": "w-hand",
+   "prompt": "hand",
+   "answer": "hand",
+   "group": "eurhb",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "h",
+     "a",
+     "n",
+     "d"
+    ],
+    "picture": "hand"
+   }
+  },
+  {
+   "id": "w-nest",
+   "prompt": "nest",
+   "answer": "nest",
+   "group": "eurhb",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "n",
+     "e",
+     "s",
+     "t"
+    ],
+    "picture": "nest"
+   }
+  },
+  {
+   "id": "w-fan",
+   "prompt": "fan",
+   "answer": "fan",
+   "group": "fljvw",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "f",
+     "a",
+     "n"
+    ],
+    "picture": "fan"
+   }
+  },
+  {
+   "id": "w-leg",
+   "prompt": "leg",
+   "answer": "leg",
+   "group": "fljvw",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "l",
+     "e",
+     "g"
+    ],
+    "picture": "leg"
+   }
+  },
+  {
+   "id": "w-log",
+   "prompt": "log",
+   "answer": "log",
+   "group": "fljvw",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "l",
+     "o",
+     "g"
+    ],
+    "picture": "log"
+   }
+  },
+  {
+   "id": "w-lip",
+   "prompt": "lip",
+   "answer": "lip",
+   "group": "fljvw",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "l",
+     "i",
+     "p"
+    ],
+    "picture": "lip"
+   }
+  },
+  {
+   "id": "w-jam",
+   "prompt": "jam",
+   "answer": "jam",
+   "group": "fljvw",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "j",
+     "a",
+     "m"
+    ],
+    "picture": "jam"
+   }
+  },
+  {
+   "id": "w-jet",
+   "prompt": "jet",
+   "answer": "jet",
+   "group": "fljvw",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "j",
+     "e",
+     "t"
+    ],
+    "picture": "jet"
+   }
+  },
+  {
+   "id": "w-jug",
+   "prompt": "jug",
+   "answer": "jug",
+   "group": "fljvw",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "j",
+     "u",
+     "g"
+    ],
+    "picture": "jug"
+   }
+  },
+  {
+   "id": "w-van",
+   "prompt": "van",
+   "answer": "van",
+   "group": "fljvw",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "v",
+     "a",
+     "n"
+    ],
+    "picture": "van"
+   }
+  },
+  {
+   "id": "w-web",
+   "prompt": "web",
+   "answer": "web",
+   "group": "fljvw",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "w",
+     "e",
+     "b"
+    ],
+    "picture": "web"
+   }
+  },
+  {
+   "id": "w-flag",
+   "prompt": "flag",
+   "answer": "flag",
+   "group": "fljvw",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "f",
+     "l",
+     "a",
+     "g"
+    ],
+    "picture": "flag"
+   }
+  },
+  {
+   "id": "w-frog",
+   "prompt": "frog",
+   "answer": "frog",
+   "group": "fljvw",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "f",
+     "r",
+     "o",
+     "g"
+    ],
+    "picture": "frog"
+   }
+  },
+  {
+   "id": "w-lamp",
+   "prompt": "lamp",
+   "answer": "lamp",
+   "group": "fljvw",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "l",
+     "a",
+     "m",
+     "p"
+    ],
+    "picture": "lamp"
+   }
+  },
+  {
+   "id": "w-jump",
+   "prompt": "jump",
+   "answer": "jump",
+   "group": "fljvw",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "j",
+     "u",
+     "m",
+     "p"
+    ],
+    "picture": "jump"
+   }
+  },
+  {
+   "id": "w-milk",
+   "prompt": "milk",
+   "answer": "milk",
+   "group": "fljvw",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "m",
+     "i",
+     "l",
+     "k"
+    ],
+    "picture": "milk"
+   }
+  },
+  {
+   "id": "w-doll",
+   "prompt": "doll",
+   "answer": "doll",
+   "group": "fljvw",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "d",
+     "o",
+     "ll"
+    ],
+    "picture": "doll"
+   }
+  },
+  {
+   "id": "w-bell",
+   "prompt": "bell",
+   "answer": "bell",
+   "group": "fljvw",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "b",
+     "e",
+     "ll"
+    ],
+    "picture": "bell"
+   }
+  },
+  {
+   "id": "w-kiss",
+   "prompt": "kiss",
+   "answer": "kiss",
+   "group": "fljvw",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "k",
+     "i",
+     "ss"
+    ],
+    "picture": "kiss"
+   }
+  },
+  {
+   "id": "w-gift",
+   "prompt": "gift",
+   "answer": "gift",
+   "group": "fljvw",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "g",
+     "i",
+     "f",
+     "t"
+    ],
+    "picture": "gift"
+   }
+  },
+  {
+   "id": "w-golf",
+   "prompt": "golf",
+   "answer": "golf",
+   "group": "fljvw",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "g",
+     "o",
+     "l",
+     "f"
+    ],
+    "picture": "golf"
+   }
+  },
+  {
+   "id": "w-swim",
+   "prompt": "swim",
+   "answer": "swim",
+   "group": "fljvw",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "s",
+     "w",
+     "i",
+     "m"
+    ],
+    "picture": "swim"
+   }
+  },
+  {
+   "id": "w-lemon",
+   "prompt": "lemon",
+   "answer": "lemon",
+   "group": "fljvw",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "l",
+     "e",
+     "m",
+     "o",
+     "n"
+    ],
+    "picture": "lemon"
+   }
+  },
+  {
+   "id": "w-salad",
+   "prompt": "salad",
+   "answer": "salad",
+   "group": "fljvw",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "s",
+     "a",
+     "l",
+     "a",
+     "d"
+    ],
+    "picture": "salad"
+   }
+  },
+  {
+   "id": "w-fox",
+   "prompt": "fox",
+   "answer": "fox",
+   "group": "xyzqu",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "f",
+     "o",
+     "x"
+    ],
+    "picture": "fox"
+   }
+  },
+  {
+   "id": "w-box",
+   "prompt": "box",
+   "answer": "box",
+   "group": "xyzqu",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "b",
+     "o",
+     "x"
+    ],
+    "picture": "box"
+   }
+  },
+  {
+   "id": "w-six",
+   "prompt": "six",
+   "answer": "six",
+   "group": "xyzqu",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "s",
+     "i",
+     "x"
+    ],
+    "picture": "six"
+   }
+  },
+  {
+   "id": "w-ox",
+   "prompt": "ox",
+   "answer": "ox",
+   "group": "xyzqu",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "o",
+     "x"
+    ],
+    "picture": "ox"
+   }
+  },
+  {
+   "id": "w-zip",
+   "prompt": "zip",
+   "answer": "zip",
+   "group": "xyzqu",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "z",
+     "i",
+     "p"
+    ],
+    "picture": "zip"
+   }
+  },
+  {
+   "id": "w-quiz",
+   "prompt": "quiz",
+   "answer": "quiz",
+   "group": "xyzqu",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "qu",
+     "i",
+     "z"
+    ],
+    "picture": "quiz"
+   }
+  },
+  {
+   "id": "w-yum",
+   "prompt": "yum",
+   "answer": "yum",
+   "group": "xyzqu",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "y",
+     "u",
+     "m"
+    ],
+    "picture": "yum"
+   }
+  },
+  {
+   "id": "w-fizz",
+   "prompt": "fizz",
+   "answer": "fizz",
+   "group": "xyzqu",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "f",
+     "i",
+     "zz"
+    ],
+    "picture": "fizz"
+   }
+  },
+  {
+   "id": "w-yes",
+   "prompt": "yes",
+   "answer": "yes",
+   "group": "xyzqu",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "y",
+     "e",
+     "s"
+    ],
+    "picture": "yes"
+   }
+  },
+  {
+   "id": "w-mix",
+   "prompt": "mix",
+   "answer": "mix",
+   "group": "xyzqu",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "m",
+     "i",
+     "x"
+    ],
+    "picture": "mix"
+   }
+  },
+  {
+   "id": "w-jazz",
+   "prompt": "jazz",
+   "answer": "jazz",
+   "group": "xyzqu",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "j",
+     "a",
+     "zz"
+    ],
+    "picture": "jazz"
+   }
+  },
+  {
+   "id": "w-ship",
+   "prompt": "ship",
+   "answer": "ship",
+   "group": "ck-sh-ch-th",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "sh",
+     "i",
+     "p"
+    ],
+    "picture": "ship"
+   }
+  },
+  {
+   "id": "w-fish",
+   "prompt": "fish",
+   "answer": "fish",
+   "group": "ck-sh-ch-th",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "f",
+     "i",
+     "sh"
+    ],
+    "picture": "fish"
+   }
+  },
+  {
+   "id": "w-shop",
+   "prompt": "shop",
+   "answer": "shop",
+   "group": "ck-sh-ch-th",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "sh",
+     "o",
+     "p"
+    ],
+    "picture": "shop"
+   }
+  },
+  {
+   "id": "w-chip",
+   "prompt": "chip",
+   "answer": "chip",
+   "group": "ck-sh-ch-th",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "ch",
+     "i",
+     "p"
+    ],
+    "picture": "chip"
+   }
+  },
+  {
+   "id": "w-chick",
+   "prompt": "chick",
+   "answer": "chick",
+   "group": "ck-sh-ch-th",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "ch",
+     "i",
+     "ck"
+    ],
+    "picture": "chick"
+   }
+  },
+  {
+   "id": "w-duck",
+   "prompt": "duck",
+   "answer": "duck",
+   "group": "ck-sh-ch-th",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "d",
+     "u",
+     "ck"
+    ],
+    "picture": "duck"
+   }
+  },
+  {
+   "id": "w-sock",
+   "prompt": "sock",
+   "answer": "sock",
+   "group": "ck-sh-ch-th",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "s",
+     "o",
+     "ck"
+    ],
+    "picture": "sock"
+   }
+  },
+  {
+   "id": "w-rock",
+   "prompt": "rock",
+   "answer": "rock",
+   "group": "ck-sh-ch-th",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "r",
+     "o",
+     "ck"
+    ],
+    "picture": "rock"
+   }
+  },
+  {
+   "id": "w-clock",
+   "prompt": "clock",
+   "answer": "clock",
+   "group": "ck-sh-ch-th",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "c",
+     "l",
+     "o",
+     "ck"
+    ],
+    "picture": "clock"
+   }
+  },
+  {
+   "id": "w-lunch",
+   "prompt": "lunch",
+   "answer": "lunch",
+   "group": "ck-sh-ch-th",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "l",
+     "u",
+     "n",
+     "ch"
+    ],
+    "picture": "lunch"
+   }
+  },
+  {
+   "id": "w-brush",
+   "prompt": "brush",
+   "answer": "brush",
+   "group": "ck-sh-ch-th",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "b",
+     "r",
+     "u",
+     "sh"
+    ],
+    "picture": "brush"
+   }
+  },
+  {
+   "id": "w-shell",
+   "prompt": "shell",
+   "answer": "shell",
+   "group": "ck-sh-ch-th",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "sh",
+     "e",
+     "ll"
+    ],
+    "picture": "shell"
+   }
+  },
+  {
+   "id": "w-truck",
+   "prompt": "truck",
+   "answer": "truck",
+   "group": "ck-sh-ch-th",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "t",
+     "r",
+     "u",
+     "ck"
+    ],
+    "picture": "truck"
+   }
+  },
+  {
+   "id": "w-cash",
+   "prompt": "cash",
+   "answer": "cash",
+   "group": "ck-sh-ch-th",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "c",
+     "a",
+     "sh"
+    ],
+    "picture": "cash"
+   }
+  },
+  {
+   "id": "w-trash",
+   "prompt": "trash",
+   "answer": "trash",
+   "group": "ck-sh-ch-th",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "t",
+     "r",
+     "a",
+     "sh"
+    ],
+    "picture": "trash"
+   }
+  },
+  {
+   "id": "w-dish",
+   "prompt": "dish",
+   "answer": "dish",
+   "group": "ck-sh-ch-th",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "d",
+     "i",
+     "sh"
+    ],
+    "picture": "dish"
+   }
+  },
+  {
+   "id": "w-bath",
+   "prompt": "bath",
+   "answer": "bath",
+   "group": "ck-sh-ch-th",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "b",
+     "a",
+     "th"
+    ],
+    "picture": "bath"
+   }
+  },
+  {
+   "id": "w-tree",
+   "prompt": "tree",
+   "answer": "tree",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "t",
+     "r",
+     "ee"
+    ],
+    "picture": "tree"
+   }
+  },
+  {
+   "id": "w-bee",
+   "prompt": "bee",
+   "answer": "bee",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "b",
+     "ee"
+    ],
+    "picture": "bee"
+   }
+  },
+  {
+   "id": "w-feet",
+   "prompt": "feet",
+   "answer": "feet",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "f",
+     "ee",
+     "t"
+    ],
+    "picture": "feet"
+   }
+  },
+  {
+   "id": "w-moon",
+   "prompt": "moon",
+   "answer": "moon",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "m",
+     "oo",
+     "n"
+    ],
+    "picture": "moon"
+   }
+  },
+  {
+   "id": "w-boot",
+   "prompt": "boot",
+   "answer": "boot",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "b",
+     "oo",
+     "t"
+    ],
+    "picture": "boot"
+   }
+  },
+  {
+   "id": "w-book",
+   "prompt": "book",
+   "answer": "book",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "b",
+     "oo",
+     "k"
+    ],
+    "picture": "book"
+   }
+  },
+  {
+   "id": "w-ring",
+   "prompt": "ring",
+   "answer": "ring",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "r",
+     "i",
+     "ng"
+    ],
+    "picture": "ring"
+   }
+  },
+  {
+   "id": "w-king",
+   "prompt": "king",
+   "answer": "king",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "k",
+     "i",
+     "ng"
+    ],
+    "picture": "king"
+   }
+  },
+  {
+   "id": "w-sing",
+   "prompt": "sing",
+   "answer": "sing",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "s",
+     "i",
+     "ng"
+    ],
+    "picture": "sing"
+   }
+  },
+  {
+   "id": "w-rain",
+   "prompt": "rain",
+   "answer": "rain",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "r",
+     "ai",
+     "n"
+    ],
+    "picture": "rain"
+   }
+  },
+  {
+   "id": "w-snail",
+   "prompt": "snail",
+   "answer": "snail",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "s",
+     "n",
+     "ai",
+     "l"
+    ],
+    "picture": "snail"
+   }
+  },
+  {
+   "id": "w-sheep",
+   "prompt": "sheep",
+   "answer": "sheep",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "sh",
+     "ee",
+     "p"
+    ],
+    "picture": "sheep"
+   }
+  },
+  {
+   "id": "w-queen",
+   "prompt": "queen",
+   "answer": "queen",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "qu",
+     "ee",
+     "n"
+    ],
+    "picture": "queen"
+   }
+  },
+  {
+   "id": "w-spoon",
+   "prompt": "spoon",
+   "answer": "spoon",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "s",
+     "p",
+     "oo",
+     "n"
+    ],
+    "picture": "spoon"
+   }
+  },
+  {
+   "id": "w-three",
+   "prompt": "three",
+   "answer": "three",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "th",
+     "r",
+     "ee"
+    ],
+    "picture": "three"
+   }
+  },
+  {
+   "id": "w-teeth",
+   "prompt": "teeth",
+   "answer": "teeth",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "t",
+     "ee",
+     "th"
+    ],
+    "picture": "teeth"
+   }
+  },
+  {
+   "id": "w-chain",
+   "prompt": "chain",
+   "answer": "chain",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "ch",
+     "ai",
+     "n"
+    ],
+    "picture": "chain"
+   }
+  },
+  {
+   "id": "w-paint",
+   "prompt": "paint",
+   "answer": "paint",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "p",
+     "ai",
+     "n",
+     "t"
+    ],
+    "picture": "paint"
+   }
+  },
+  {
+   "id": "w-train",
+   "prompt": "train",
+   "answer": "train",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "t",
+     "r",
+     "ai",
+     "n"
+    ],
+    "picture": "train"
+   }
+  },
+  {
+   "id": "w-seed",
+   "prompt": "seed",
+   "answer": "seed",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "s",
+     "ee",
+     "d"
+    ],
+    "picture": "seed"
+   }
+  },
+  {
+   "id": "w-nail",
+   "prompt": "nail",
+   "answer": "nail",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "word",
+    "parts": [
+     "n",
+     "ai",
+     "l"
+    ],
+    "picture": "nail"
+   }
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path class="r" id="plate" d="M15 165a85 18 0 1 0 170 0a85 18 0 1 0 -170 0Z"/>
+  <path class="r" id="body" d="M30 150C25 100 60 60 100 60C140 60 175 100 170 150Z"/>
+  <path class="r" id="knot" d="M84 60a16 9 0 1 0 32 0a16 9 0 1 0 -32 0Z"/>
+  <path class="r" id="cheek1" d="M60 125a10 6 0 1 0 20 0a10 6 0 1 0 -20 0Z"/>
+  <path class="r" id="cheek2" d="M120 125a10 6 0 1 0 20 0a10 6 0 1 0 -20 0Z"/>
+  <path class="r" id="eye1" d="M75 110a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"/>
+  <path class="r" id="eye2" d="M115 110a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"/>
+  <path class="line" d="M100 60L80 95M100 60L95 98M100 60L105 98M100 60L120 95"/>
+  <path class="line" d="M90 125q10 8 20 0"/>
+  <path class="line" d="M60 40q-8-12 0-24M100 30q-8-12 0-24M140 40q-8-12 0-24"/>
+</svg>

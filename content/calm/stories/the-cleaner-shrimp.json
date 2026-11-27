@@ -1,0 +1,15 @@
+{
+  "id": "the-cleaner-shrimp",
+  "title": "Pip and the Cleaner Shrimp",
+  "icon": "🦐",
+  "fearBefore": 3,
+  "fearAfter": 1,
+  "pages": [
+    { "beat": "setup", "scene": "reef", "props": ["🦐", "🪸"], "text": "Every fish on the reef visits Doctor Shrimp, who cleans their teeth. Today it was Pip's turn." },
+    { "beat": "scared", "scene": "reef", "props": ["🦐", "🪸"], "pipScared": true, "text": "Pip's heart went thump, thump, thump. Pip's knees went wobble. \"What if it hurts?\" Pip whispered to Mama." },
+    { "beat": "scared", "scene": "reef", "props": ["🦐"], "pipScared": true, "text": "Mama said, \"It's okay to feel scared. You can feel scared and still be brave. What could you try first?\"" },
+    { "beat": "step", "scene": "reef", "props": ["🦐"], "pipScared": true, "text": "\"Just one tooth,\" said Pip. Pip opened a tiny bit and held on tight to a piece of seaweed." },
+    { "beat": "happened", "scene": "reef", "props": ["🦐", "🫧"], "text": "Doctor Shrimp's little legs went tickle, tickle, tickle. It didn't hurt. It was so tickly that Pip giggled bubbles." },
+    { "beat": "after", "scene": "open", "props": ["🦐", "⭐"], "text": "Pip let Doctor Shrimp clean three more teeth. Pip was still a little nervous next time, but Pip remembered: tickly, not ouchy." }
+  ]
+}

@@ -1,0 +1,132 @@
+.setup {
+  align-items: center;
+  max-width: 640px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.setup h1 {
+  margin: 8px 0 0;
+}
+
+.setup-lead {
+  margin: 0;
+  opacity: 0.85;
+  text-align: center;
+}
+
+.setup-added {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.setup-chip {
+  min-height: 56px;
+  padding: 0 18px;
+  border-radius: 999px;
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 1.2rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.setup-card {
+  width: 100%;
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: var(--radius);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.setup-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-weight: 700;
+}
+
+.setup-field input {
+  min-height: 56px;
+  font: inherit;
+  font-size: 1.3rem;
+  padding: 0 16px;
+  border-radius: 16px;
+  border: 3px solid var(--bg-2);
+  user-select: text;
+}
+
+.setup-stepper {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.setup-stepper button {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--bg-2);
+  color: var(--ink-on-bg);
+  font-size: 1.8rem;
+}
+
+.setup-stepper button:disabled {
+  opacity: 0.3;
+}
+
+.setup-stepper strong {
+  font-size: 1.4rem;
+  min-width: 9ch;
+  text-align: center;
+}
+
+.setup-stepper small {
+  font-weight: 400;
+  font-size: 1rem;
+}
+
+.setup-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.setup-avatar,
+.setup-swatch {
+  width: 60px;
+  height: 60px;
+  border-radius: 18px;
+  font-size: 2rem;
+  background: #eef3f8;
+  border: 4px solid transparent;
+}
+
+.setup-avatar[aria-checked='true'],
+.setup-swatch[aria-checked='true'] {
+  border-color: var(--ink);
+}
+
+.setup-errors {
+  margin: 0;
+  padding-left: 20px;
+  color: #b3261e;
+  font-weight: 600;
+}
+
+.setup .pill:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.setup-card .pill {
+  align-self: flex-start;
+  background: var(--bg-2);
+  color: var(--ink-on-bg);
+}

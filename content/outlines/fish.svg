@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path class="r" id="tail" d="M25 60L65 100L25 140Z"/>
+  <path class="r" id="body" d="M55 100a55 38 0 1 0 110 0a55 38 0 1 0 -110 0Z"/>
+  <path class="r" id="fin" d="M100 62L125 35L135 65Z"/>
+  <path class="r" id="stripe1" d="M90 64Q100 100 90 136L80 133Q88 100 80 67Z"/>
+  <path class="r" id="stripe2" d="M120 63Q130 100 120 137L110 137Q118 100 110 63Z"/>
+  <path class="r" id="eye" d="M137 90a8 8 0 1 0 16 0a8 8 0 1 0 -16 0Z"/>
+  <path class="r" id="bubble1" d="M167 50a8 8 0 1 0 16 0a8 8 0 1 0 -16 0Z"/>
+  <path class="r" id="bubble2" d="M180 25a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"/>
+  <path class="line" d="M150 110q8 4 12-2"/>
+</svg>

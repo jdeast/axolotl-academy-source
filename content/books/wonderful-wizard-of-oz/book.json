@@ -1,0 +1,108 @@
+{
+  "id": "wonderful-wizard-of-oz",
+  "level": 6,
+  "license": "PD-US",
+  "attribution": "L. Frank Baum (1900)",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/55",
+  "title": "The Wonderful Wizard of Oz",
+  "author": "L. Frank Baum",
+  "format": "chapters",
+  "chapters": [
+    {
+      "title": "Chapter I The Cyclone",
+      "file": "ch-01.json"
+    },
+    {
+      "title": "Chapter II The Council with the Munchkins",
+      "file": "ch-02.json"
+    },
+    {
+      "title": "Chapter III How Dorothy Saved the Scarecrow",
+      "file": "ch-03.json"
+    },
+    {
+      "title": "Chapter IV The Road Through the Forest",
+      "file": "ch-04.json"
+    },
+    {
+      "title": "Chapter V The Rescue of the Tin Woodman",
+      "file": "ch-05.json"
+    },
+    {
+      "title": "Chapter VI The Cowardly Lion",
+      "file": "ch-06.json"
+    },
+    {
+      "title": "Chapter VII The Journey to the Great Oz",
+      "file": "ch-07.json"
+    },
+    {
+      "title": "Chapter VIII The Deadly Poppy Field",
+      "file": "ch-08.json"
+    },
+    {
+      "title": "Chapter IX The Queen of the Field Mice",
+      "file": "ch-09.json"
+    },
+    {
+      "title": "Chapter X The Guardian of the Gate",
+      "file": "ch-10.json"
+    },
+    {
+      "title": "Chapter XI The Wonderful City of Oz",
+      "file": "ch-11.json"
+    },
+    {
+      "title": "Chapter XII The Search for the Wicked Witch",
+      "file": "ch-12.json"
+    },
+    {
+      "title": "Chapter XIII The Rescue",
+      "file": "ch-13.json"
+    },
+    {
+      "title": "Chapter XIV The Winged Monkeys",
+      "file": "ch-14.json"
+    },
+    {
+      "title": "Chapter XV The Discovery of Oz, the Terrible",
+      "file": "ch-15.json"
+    },
+    {
+      "title": "Chapter XVI The Magic Art of the Great Humbug",
+      "file": "ch-16.json"
+    },
+    {
+      "title": "Chapter XVII How the Balloon Was Launched",
+      "file": "ch-17.json"
+    },
+    {
+      "title": "Chapter XVIII Away to the South",
+      "file": "ch-18.json"
+    },
+    {
+      "title": "Chapter XIX Attacked by the Fighting Trees",
+      "file": "ch-19.json"
+    },
+    {
+      "title": "Chapter XX The Dainty China Country",
+      "file": "ch-20.json"
+    },
+    {
+      "title": "Chapter XXI The Lion Becomes the King of Beasts",
+      "file": "ch-21.json"
+    },
+    {
+      "title": "Chapter XXII The Country of the Quadlings",
+      "file": "ch-22.json"
+    },
+    {
+      "title": "Chapter XXIII Glinda The Good Witch Grants Dorothy’s Wish",
+      "file": "ch-23.json"
+    },
+    {
+      "title": "Chapter XXIV Home Again",
+      "file": "ch-24.json"
+    }
+  ]
+}

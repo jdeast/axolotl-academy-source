@@ -1,0 +1,7 @@
+{
+  "scenes": [
+    { "id": "bubble", "icon": "🫧", "name": "Bubble", "say": "Grow a bubble, then let it float up." },
+    { "id": "jellyfish", "icon": "🪼", "name": "Jellyfish", "say": "Open the jellyfish as you breathe in, close it as you breathe out." },
+    { "id": "anemone", "icon": "🌺", "name": "Anemone", "say": "Let the anemone reach out as you breathe in, and curl up as you breathe out." }
+  ]
+}

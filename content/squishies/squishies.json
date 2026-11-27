@@ -1,0 +1,126 @@
+{
+  "starter": [
+    "pearl-bun",
+    "peachy-bao",
+    "matcha-mochi",
+    "sunny-gyoza",
+    "berry-tangyuan",
+    "sleepy-xlb"
+  ],
+  "squishies": [
+    {
+      "id": "pearl-bun",
+      "name": "Pearl Bun",
+      "shape": "bun",
+      "body": "#fff4e6",
+      "shade": "#f1dcc0",
+      "cheek": "#ffb3c7",
+      "face": "smile"
+    },
+    {
+      "id": "peachy-bao",
+      "name": "Peachy Bao",
+      "shape": "bao",
+      "body": "#ffd3c2",
+      "shade": "#f7b39b",
+      "cheek": "#ff8fa3",
+      "face": "happy"
+    },
+    {
+      "id": "matcha-mochi",
+      "name": "Matcha Mochi",
+      "shape": "mochi",
+      "body": "#c9e8b5",
+      "shade": "#a8d48f",
+      "cheek": "#ffadc1",
+      "face": "wow"
+    },
+    {
+      "id": "sunny-gyoza",
+      "name": "Sunny Gyoza",
+      "shape": "gyoza",
+      "body": "#ffe7a3",
+      "shade": "#f5cd6b",
+      "cheek": "#ffab91",
+      "face": "smile"
+    },
+    {
+      "id": "berry-tangyuan",
+      "name": "Berry Tangyuan",
+      "shape": "ball",
+      "body": "#e7c6ff",
+      "shade": "#cfa3f2",
+      "cheek": "#ff9ec7",
+      "face": "happy"
+    },
+    {
+      "id": "sleepy-xlb",
+      "name": "Sleepy Soup Dumpling",
+      "shape": "xlb",
+      "body": "#f6f1ea",
+      "shade": "#e2d6c6",
+      "cheek": "#ffb8b8",
+      "face": "sleepy"
+    },
+    {
+      "id": "strawberry-bun",
+      "name": "Strawberry Bun",
+      "shape": "bun",
+      "body": "#ffc9d3",
+      "shade": "#f59aac",
+      "cheek": "#ff7b93",
+      "face": "happy",
+      "price": 8
+    },
+    {
+      "id": "choco-bao",
+      "name": "Choco Bao",
+      "shape": "bao",
+      "body": "#c99a7a",
+      "shade": "#a87756",
+      "cheek": "#ff9f9f",
+      "face": "smile",
+      "price": 8
+    },
+    {
+      "id": "mango-mochi",
+      "name": "Mango Mochi",
+      "shape": "mochi",
+      "body": "#ffd27a",
+      "shade": "#f5b445",
+      "cheek": "#ff9a8a",
+      "face": "happy",
+      "price": 10
+    },
+    {
+      "id": "sky-gyoza",
+      "name": "Sky Gyoza",
+      "shape": "gyoza",
+      "body": "#bfe3ff",
+      "shade": "#8ec8f5",
+      "cheek": "#ffb0c8",
+      "face": "wow",
+      "price": 10
+    },
+    {
+      "id": "mint-tangyuan",
+      "name": "Mint Tangyuan",
+      "shape": "ball",
+      "body": "#bff0dc",
+      "shade": "#8fdcbd",
+      "cheek": "#ffa6c0",
+      "face": "sleepy",
+      "price": 12
+    },
+    {
+      "id": "rainbow-xlb",
+      "name": "Sunset Soup Dumpling",
+      "shape": "xlb",
+      "body": "#ffe0c2",
+      "shade": "#f7b58a",
+      "cheek": "#ff8fa3",
+      "face": "wow",
+      "price": 15
+    }
+  ]
+}

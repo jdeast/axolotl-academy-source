@@ -1,0 +1,164 @@
+{
+  "id": "anne-of-green-gables",
+  "level": 6,
+  "license": "PD-US",
+  "attribution": "L. M. Montgomery (1908)",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/45",
+  "title": "Anne of Green Gables",
+  "author": "L. M. Montgomery",
+  "format": "chapters",
+  "chapters": [
+    {
+      "title": "CHAPTER I. Mrs. Rachel Lynde Is Surprised",
+      "file": "ch-01.json"
+    },
+    {
+      "title": "CHAPTER II. Matthew Cuthbert Is Surprised",
+      "file": "ch-02.json"
+    },
+    {
+      "title": "CHAPTER III. Marilla Cuthbert Is Surprised",
+      "file": "ch-03.json"
+    },
+    {
+      "title": "CHAPTER IV. Morning at Green Gables",
+      "file": "ch-04.json"
+    },
+    {
+      "title": "CHAPTER V. Anne’s History",
+      "file": "ch-05.json"
+    },
+    {
+      "title": "CHAPTER VI. Marilla Makes Up Her Mind",
+      "file": "ch-06.json"
+    },
+    {
+      "title": "CHAPTER VII. Anne Says Her Prayers",
+      "file": "ch-07.json"
+    },
+    {
+      "title": "CHAPTER VIII. Anne’s Bringing-up Is Begun",
+      "file": "ch-08.json"
+    },
+    {
+      "title": "CHAPTER IX. Mrs. Rachel Lynde Is Properly Horrified",
+      "file": "ch-09.json"
+    },
+    {
+      "title": "CHAPTER X. Anne’s Apology",
+      "file": "ch-10.json"
+    },
+    {
+      "title": "CHAPTER XI. Anne’s Impressions of Sunday-school",
+      "file": "ch-11.json"
+    },
+    {
+      "title": "CHAPTER XII. A Solemn Vow and Promise",
+      "file": "ch-12.json"
+    },
+    {
+      "title": "CHAPTER XIII. The Delights of Anticipation",
+      "file": "ch-13.json"
+    },
+    {
+      "title": "CHAPTER XIV. Anne’s Confession",
+      "file": "ch-14.json"
+    },
+    {
+      "title": "CHAPTER XV. A Tempest in the School Teapot",
+      "file": "ch-15.json"
+    },
+    {
+      "title": "CHAPTER XVI. Diana Is Invited to Tea with Tragic Results",
+      "file": "ch-16.json"
+    },
+    {
+      "title": "CHAPTER XVII. A New Interest in Life",
+      "file": "ch-17.json"
+    },
+    {
+      "title": "CHAPTER XVIII. Anne to the Rescue",
+      "file": "ch-18.json"
+    },
+    {
+      "title": "CHAPTER XIX. A Concert, a Catastrophe, and a Confession",
+      "file": "ch-19.json"
+    },
+    {
+      "title": "CHAPTER XX. A Good Imagination Gone Wrong",
+      "file": "ch-20.json"
+    },
+    {
+      "title": "CHAPTER XXI. A New Departure in Flavorings",
+      "file": "ch-21.json"
+    },
+    {
+      "title": "CHAPTER XXII. Anne Is Invited Out to Tea",
+      "file": "ch-22.json"
+    },
+    {
+      "title": "CHAPTER XXIII. Anne Comes to Grief in an Affair of Honor",
+      "file": "ch-23.json"
+    },
+    {
+      "title": "CHAPTER XXIV. Miss Stacy and Her Pupils Get Up a Concert",
+      "file": "ch-24.json"
+    },
+    {
+      "title": "CHAPTER XXV. Matthew Insists on Puffed Sleeves",
+      "file": "ch-25.json"
+    },
+    {
+      "title": "CHAPTER XXVI. The Story Club Is Formed",
+      "file": "ch-26.json"
+    },
+    {
+      "title": "CHAPTER XXVII. Vanity and Vexation of Spirit",
+      "file": "ch-27.json"
+    },
+    {
+      "title": "CHAPTER XXVIII. An Unfortunate Lily Maid",
+      "file": "ch-28.json"
+    },
+    {
+      "title": "CHAPTER XXIX. An Epoch in Anne’s Life",
+      "file": "ch-29.json"
+    },
+    {
+      "title": "CHAPTER XXX. The Queen’s Class Is Organized",
+      "file": "ch-30.json"
+    },
+    {
+      "title": "CHAPTER XXXI. Where the Brook and River Meet",
+      "file": "ch-31.json"
+    },
+    {
+      "title": "CHAPTER XXXII. The Pass List Is Out",
+      "file": "ch-32.json"
+    },
+    {
+      "title": "CHAPTER XXXIII. The Hotel Concert",
+      "file": "ch-33.json"
+    },
+    {
+      "title": "CHAPTER XXXIV. A Queen’s Girl",
+      "file": "ch-34.json"
+    },
+    {
+      "title": "CHAPTER XXXV. The Winter at Queen’s",
+      "file": "ch-35.json"
+    },
+    {
+      "title": "CHAPTER XXXVI. The Glory and the Dream",
+      "file": "ch-36.json"
+    },
+    {
+      "title": "CHAPTER XXXVII. The Reaper Whose Name Is Death",
+      "file": "ch-37.json"
+    },
+    {
+      "title": "CHAPTER XXXVIII. The Bend in the Road",
+      "file": "ch-38.json"
+    }
+  ]
+}

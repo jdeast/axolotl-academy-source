@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" data-title="Rocket" data-level="hard">
+  <g id="step-1">
+    <path d="M70 160L70 85Q100 15 130 85L130 160Z"/>
+  </g>
+  <g id="step-2">
+    <path d="M80 65Q100 30 120 65"/>
+  </g>
+  <g id="step-3">
+    <path d="M85 105a15 15 0 1 0 30 0a15 15 0 1 0 -30 0"/>
+    <path d="M91 105a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"/>
+  </g>
+  <g id="step-4">
+    <path d="M70 120L45 165L70 160"/>
+    <path d="M130 120L155 165L130 160"/>
+  </g>
+  <g id="step-5">
+    <path d="M85 160L100 195L115 160"/>
+  </g>
+  <g id="step-6">
+    <path d="M92 160L100 178L108 160"/>
+  </g>
+  <g id="step-7">
+    <path d="M30 40l4 10l10 2l-8 6l2 10l-8-5l-8 5l2-10l-8-6l10-2Z"/>
+    <path d="M168 60l3 8l8 1l-6 5l2 8l-7-4l-7 4l2-8l-6-5l8-1Z"/>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path class="r" id="flame" d="M85 160L100 195L115 160Z"/>
+  <path class="r" id="fin1" d="M70 120L45 165L75 160Z"/>
+  <path class="r" id="fin2" d="M130 120L155 165L125 160Z"/>
+  <path class="r" id="body" d="M70 160L70 80Q100 20 130 80L130 160Z"/>
+  <path class="r" id="nose" d="M78 65Q100 15 122 65Z"/>
+  <path class="r" id="window" d="M84 100a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z"/>
+  <path class="r" id="star1" d="M25 30L30 40L40 42L31 48L34 58L25 52L16 58L19 48L10 42L20 40Z"/>
+  <path class="r" id="star2" d="M170 60L174 68L182 69L176 74L178 82L170 78L162 82L164 74L158 69L166 68Z"/>
+</svg>

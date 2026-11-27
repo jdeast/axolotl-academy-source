@@ -1,0 +1,26 @@
+{
+  "feelings": [
+    { "id": "happy", "face": "😊", "name": "happy", "weather": "sun", "adjective": "sunny" },
+    { "id": "calm", "face": "😌", "name": "calm", "weather": "clear", "adjective": "still" },
+    { "id": "excited", "face": "🤩", "name": "excited", "weather": "sparkle", "adjective": "sparkly" },
+    { "id": "sad", "face": "😢", "name": "sad", "weather": "rain", "adjective": "rainy" },
+    { "id": "mad", "face": "😠", "name": "mad", "weather": "wind", "adjective": "windy" },
+    { "id": "scared", "face": "😨", "name": "scared", "weather": "storm", "adjective": "stormy" },
+    { "id": "worried", "face": "😟", "name": "worried", "weather": "fog", "adjective": "foggy" },
+    { "id": "tired", "face": "😴", "name": "tired", "weather": "night", "adjective": "sleepy" }
+  ],
+  "sizes": [
+    { "id": "little", "icon": "〰️", "name": "little" },
+    { "id": "medium", "icon": "🌊", "name": "medium" },
+    { "id": "big", "icon": "🌊🌊", "name": "big" }
+  ],
+  "spots": [
+    { "id": "head", "name": "head", "x": 0.72, "y": 0.42 },
+    { "id": "chest", "name": "chest", "x": 0.52, "y": 0.6 },
+    { "id": "tummy", "name": "tummy", "x": 0.45, "y": 0.72 },
+    { "id": "hands", "name": "hands", "x": 0.6, "y": 0.86 },
+    { "id": "tail", "name": "tail", "x": 0.15, "y": 0.58 }
+  ],
+  "after": "Weather changes, and feelings do too.",
+  "shared": "I saved it for your grown-up to see."
+}

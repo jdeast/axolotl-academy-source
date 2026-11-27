@@ -1,0 +1,61 @@
+{
+  "stepsPerLandmark": 5,
+  "landmarks": [
+    {
+      "id": "home-pond",
+      "icon": "🪷",
+      "title": "Pip Sets Off",
+      "scene": "pond",
+      "text": ["Pip lives in a little pond.", "One day Pip sees the stream.", "\"Where does it go?\" asks Pip.", "Pip swims off to see."]
+    },
+    {
+      "id": "lily-pads",
+      "icon": "🍃",
+      "title": "The Lily Pads",
+      "scene": "lily",
+      "text": ["Big green pads float on top.", "A frog sits on one pad.", "\"Hop on!\" says the frog.", "Pip is not a frog. Pip swims under. That is fine too."]
+    },
+    {
+      "id": "rocks",
+      "icon": "🪨",
+      "title": "The Rocky Bit",
+      "scene": "rocks",
+      "text": ["The stream gets fast here.", "Pip bumps a rock. Oops!", "Pip rests a bit.", "Then Pip tries a new way, slow and steady."]
+    },
+    {
+      "id": "bridge",
+      "icon": "🌉",
+      "title": "Under the Bridge",
+      "scene": "bridge",
+      "text": ["A bridge goes over the stream.", "It is dark under the bridge.", "Pip feels a bit scared.", "Pip takes a big breath and swims through. Pip did it!"]
+    },
+    {
+      "id": "snail",
+      "icon": "🐌",
+      "title": "A Slow Friend",
+      "scene": "plants",
+      "text": ["A snail is on a leaf.", "\"I am slow,\" says the snail.", "\"Slow is good,\" says Pip.", "\"You see so much on the way.\""]
+    },
+    {
+      "id": "waterfall",
+      "icon": "💦",
+      "title": "The Little Waterfall",
+      "scene": "falls",
+      "text": ["Splash! The water falls down.", "Pip goes over with a whoosh.", "Pip spins and spins.", "Pip lands in a soft pool and laughs."]
+    },
+    {
+      "id": "regrow",
+      "icon": "✨",
+      "title": "Pip's Secret",
+      "scene": "plants",
+      "text": ["Did you know? Axolotls can regrow a leg or a gill.", "When Pip gets a scrape, Pip says,", "\"Oops. I'll regrow from that.\"", "Mistakes help Pip grow too."]
+    },
+    {
+      "id": "lake",
+      "icon": "🌅",
+      "title": "The Big Lake",
+      "scene": "lake",
+      "text": ["The stream ends in a big lake.", "The water shines in the sun.", "Pip thinks of all the steps it took.", "\"Every step counted,\" says Pip. \"Let's keep going.\""]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "decodable-7-pip-and-a-cap",
+  "title": "Pip and a Cap",
+  "author": "Axolotl Academy",
+  "level": 1,
+  "license": "CC0-1.0",
+  "attribution": "Written and drawn for Axolotl Academy",
+  "sourceUrl": "https://github.com/jdeast/axolotl-academy-source",
+  "format": "picture",
+  "pages": [
+    {
+      "text": "Pip sits on a mat. Pip got a cap.",
+      "image": "page-01.svg"
+    },
+    {
+      "text": "A cat is sad. A cat got no cap.",
+      "image": "page-02.svg"
+    },
+    {
+      "text": "Pip and a cat go to a pot.",
+      "image": "page-03.svg"
+    },
+    {
+      "text": "Is a cap in a pot? No! A dog is in a pot.",
+      "image": "page-04.svg"
+    },
+    {
+      "text": "Pip and a cat go to a tin.",
+      "image": "page-05.svg"
+    },
+    {
+      "text": "Is a cap in a tin? No! A cod is in a tin.",
+      "image": "page-06.svg"
+    },
+    {
+      "text": "Pip and a cat go to a sack.",
+      "image": "page-07.svg"
+    },
+    {
+      "text": "A cap is in a sack! A cat got a cap.",
+      "image": "page-08.svg"
+    }
+  ],
+  "decodable": {
+    "group": "mdgock",
+    "tricky": [
+      "no",
+      "go",
+      "to"
+    ]
+  }
+}

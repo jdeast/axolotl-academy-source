@@ -1,0 +1,395 @@
+{
+ "id": "letters",
+ "title": "Letter sounds",
+ "groups": [
+  "satpin",
+  "mdgock",
+  "eurhb",
+  "fljvw",
+  "xyzqu",
+  "ck-sh-ch-th",
+  "ng-ee-oo-ai"
+ ],
+ "items": [
+  {
+   "id": "l-s",
+   "prompt": "s",
+   "answer": "s",
+   "group": "satpin",
+   "model": {
+    "kind": "grapheme",
+    "sound": "s"
+   }
+  },
+  {
+   "id": "l-a",
+   "prompt": "a",
+   "answer": "a",
+   "group": "satpin",
+   "model": {
+    "kind": "grapheme",
+    "sound": "a"
+   }
+  },
+  {
+   "id": "l-t",
+   "prompt": "t",
+   "answer": "t",
+   "group": "satpin",
+   "model": {
+    "kind": "grapheme",
+    "sound": "t"
+   }
+  },
+  {
+   "id": "l-p",
+   "prompt": "p",
+   "answer": "p",
+   "group": "satpin",
+   "model": {
+    "kind": "grapheme",
+    "sound": "p"
+   }
+  },
+  {
+   "id": "l-i",
+   "prompt": "i",
+   "answer": "i",
+   "group": "satpin",
+   "model": {
+    "kind": "grapheme",
+    "sound": "i"
+   }
+  },
+  {
+   "id": "l-n",
+   "prompt": "n",
+   "answer": "n",
+   "group": "satpin",
+   "model": {
+    "kind": "grapheme",
+    "sound": "n"
+   }
+  },
+  {
+   "id": "l-m",
+   "prompt": "m",
+   "answer": "m",
+   "group": "mdgock",
+   "model": {
+    "kind": "grapheme",
+    "sound": "m"
+   }
+  },
+  {
+   "id": "l-d",
+   "prompt": "d",
+   "answer": "d",
+   "group": "mdgock",
+   "model": {
+    "kind": "grapheme",
+    "sound": "d"
+   }
+  },
+  {
+   "id": "l-g",
+   "prompt": "g",
+   "answer": "g",
+   "group": "mdgock",
+   "model": {
+    "kind": "grapheme",
+    "sound": "g"
+   }
+  },
+  {
+   "id": "l-o",
+   "prompt": "o",
+   "answer": "o",
+   "group": "mdgock",
+   "model": {
+    "kind": "grapheme",
+    "sound": "o"
+   }
+  },
+  {
+   "id": "l-c",
+   "prompt": "c",
+   "answer": "c",
+   "group": "mdgock",
+   "model": {
+    "kind": "grapheme",
+    "sound": "k"
+   }
+  },
+  {
+   "id": "l-k",
+   "prompt": "k",
+   "answer": "k",
+   "group": "mdgock",
+   "model": {
+    "kind": "grapheme",
+    "sound": "k"
+   }
+  },
+  {
+   "id": "l-e",
+   "prompt": "e",
+   "answer": "e",
+   "group": "eurhb",
+   "model": {
+    "kind": "grapheme",
+    "sound": "e"
+   }
+  },
+  {
+   "id": "l-u",
+   "prompt": "u",
+   "answer": "u",
+   "group": "eurhb",
+   "model": {
+    "kind": "grapheme",
+    "sound": "u"
+   }
+  },
+  {
+   "id": "l-r",
+   "prompt": "r",
+   "answer": "r",
+   "group": "eurhb",
+   "model": {
+    "kind": "grapheme",
+    "sound": "r"
+   }
+  },
+  {
+   "id": "l-h",
+   "prompt": "h",
+   "answer": "h",
+   "group": "eurhb",
+   "model": {
+    "kind": "grapheme",
+    "sound": "h"
+   }
+  },
+  {
+   "id": "l-b",
+   "prompt": "b",
+   "answer": "b",
+   "group": "eurhb",
+   "model": {
+    "kind": "grapheme",
+    "sound": "b"
+   }
+  },
+  {
+   "id": "l-f",
+   "prompt": "f",
+   "answer": "f",
+   "group": "fljvw",
+   "model": {
+    "kind": "grapheme",
+    "sound": "f"
+   }
+  },
+  {
+   "id": "l-l",
+   "prompt": "l",
+   "answer": "l",
+   "group": "fljvw",
+   "model": {
+    "kind": "grapheme",
+    "sound": "l"
+   }
+  },
+  {
+   "id": "l-j",
+   "prompt": "j",
+   "answer": "j",
+   "group": "fljvw",
+   "model": {
+    "kind": "grapheme",
+    "sound": "j"
+   }
+  },
+  {
+   "id": "l-v",
+   "prompt": "v",
+   "answer": "v",
+   "group": "fljvw",
+   "model": {
+    "kind": "grapheme",
+    "sound": "v"
+   }
+  },
+  {
+   "id": "l-w",
+   "prompt": "w",
+   "answer": "w",
+   "group": "fljvw",
+   "model": {
+    "kind": "grapheme",
+    "sound": "w"
+   }
+  },
+  {
+   "id": "l-ff",
+   "prompt": "ff",
+   "answer": "ff",
+   "group": "fljvw",
+   "model": {
+    "kind": "grapheme",
+    "sound": "f"
+   }
+  },
+  {
+   "id": "l-ll",
+   "prompt": "ll",
+   "answer": "ll",
+   "group": "fljvw",
+   "model": {
+    "kind": "grapheme",
+    "sound": "l"
+   }
+  },
+  {
+   "id": "l-ss",
+   "prompt": "ss",
+   "answer": "ss",
+   "group": "fljvw",
+   "model": {
+    "kind": "grapheme",
+    "sound": "s"
+   }
+  },
+  {
+   "id": "l-x",
+   "prompt": "x",
+   "answer": "x",
+   "group": "xyzqu",
+   "model": {
+    "kind": "grapheme",
+    "sound": "x"
+   }
+  },
+  {
+   "id": "l-y",
+   "prompt": "y",
+   "answer": "y",
+   "group": "xyzqu",
+   "model": {
+    "kind": "grapheme",
+    "sound": "y"
+   }
+  },
+  {
+   "id": "l-z",
+   "prompt": "z",
+   "answer": "z",
+   "group": "xyzqu",
+   "model": {
+    "kind": "grapheme",
+    "sound": "z"
+   }
+  },
+  {
+   "id": "l-qu",
+   "prompt": "qu",
+   "answer": "qu",
+   "group": "xyzqu",
+   "model": {
+    "kind": "grapheme",
+    "sound": "qu"
+   }
+  },
+  {
+   "id": "l-zz",
+   "prompt": "zz",
+   "answer": "zz",
+   "group": "xyzqu",
+   "model": {
+    "kind": "grapheme",
+    "sound": "z"
+   }
+  },
+  {
+   "id": "l-ck",
+   "prompt": "ck",
+   "answer": "ck",
+   "group": "ck-sh-ch-th",
+   "model": {
+    "kind": "grapheme",
+    "sound": "k"
+   }
+  },
+  {
+   "id": "l-sh",
+   "prompt": "sh",
+   "answer": "sh",
+   "group": "ck-sh-ch-th",
+   "model": {
+    "kind": "grapheme",
+    "sound": "sh"
+   }
+  },
+  {
+   "id": "l-ch",
+   "prompt": "ch",
+   "answer": "ch",
+   "group": "ck-sh-ch-th",
+   "model": {
+    "kind": "grapheme",
+    "sound": "ch"
+   }
+  },
+  {
+   "id": "l-th",
+   "prompt": "th",
+   "answer": "th",
+   "group": "ck-sh-ch-th",
+   "model": {
+    "kind": "grapheme",
+    "sound": "th"
+   }
+  },
+  {
+   "id": "l-ng",
+   "prompt": "ng",
+   "answer": "ng",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "grapheme",
+    "sound": "ng"
+   }
+  },
+  {
+   "id": "l-ee",
+   "prompt": "ee",
+   "answer": "ee",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "grapheme",
+    "sound": "ee"
+   }
+  },
+  {
+   "id": "l-oo",
+   "prompt": "oo",
+   "answer": "oo",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "grapheme",
+    "sound": "oo"
+   }
+  },
+  {
+   "id": "l-ai",
+   "prompt": "ai",
+   "answer": "ai",
+   "group": "ng-ee-oo-ai",
+   "model": {
+    "kind": "grapheme",
+    "sound": "ai"
+   }
+  }
+ ]
+}

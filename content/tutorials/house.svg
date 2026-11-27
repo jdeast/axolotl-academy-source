@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" data-title="House" data-level="easy">
+  <g id="step-1">
+    <path d="M45 95h110v85h-110Z"/>
+  </g>
+  <g id="step-2">
+    <path d="M35 97L100 40L165 97"/>
+  </g>
+  <g id="step-3">
+    <path d="M88 130h24v50h-24Z"/>
+    <path d="M106 155h0.1"/>
+  </g>
+  <g id="step-4">
+    <path d="M56 108h24v22h-24Z"/>
+    <path d="M120 108h24v22h-24Z"/>
+    <path d="M68 108v22M56 119h24M132 108v22M120 119h24"/>
+  </g>
+</svg>

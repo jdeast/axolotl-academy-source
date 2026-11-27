@@ -1,0 +1,360 @@
+{
+ "sounds": [
+  {
+   "id": "s",
+   "tip": "A long snake hiss: \"sssss\". Not \"suh\".",
+   "example": "sun"
+  },
+  {
+   "id": "a",
+   "tip": "Short a as in \"ant\": \"a\".",
+   "example": "ant"
+  },
+  {
+   "id": "t",
+   "tip": "A quick tongue tap, no voice: \"t\". Not \"tuh\".",
+   "example": "tap"
+  },
+  {
+   "id": "p",
+   "tip": "A little puff of air: \"p\". Not \"puh\".",
+   "example": "pin"
+  },
+  {
+   "id": "i",
+   "tip": "Short i as in \"insect\": \"i\".",
+   "example": "ink"
+  },
+  {
+   "id": "n",
+   "tip": "Hum through your nose: \"nnnn\".",
+   "example": "net"
+  },
+  {
+   "id": "m",
+   "tip": "Lips closed, hum: \"mmmm\". Not \"muh\".",
+   "example": "map"
+  },
+  {
+   "id": "d",
+   "tip": "A soft tap: \"d\", keep it short.",
+   "example": "dog"
+  },
+  {
+   "id": "g",
+   "tip": "From the back of the throat: \"g\", short.",
+   "example": "gas"
+  },
+  {
+   "id": "o",
+   "tip": "Short o as in \"octopus\": \"o\".",
+   "example": "on"
+  },
+  {
+   "id": "k",
+   "tip": "A click with no voice: \"k\". Used for c, k and ck.",
+   "example": "cat"
+  },
+  {
+   "id": "e",
+   "tip": "Short e as in \"egg\": \"e\".",
+   "example": "egg"
+  },
+  {
+   "id": "u",
+   "tip": "Short u as in \"up\": \"u\".",
+   "example": "up"
+  },
+  {
+   "id": "r",
+   "tip": "A growl: \"rrrr\". Not \"ruh\".",
+   "example": "red"
+  },
+  {
+   "id": "h",
+   "tip": "Just a breath out: \"h\".",
+   "example": "hat"
+  },
+  {
+   "id": "b",
+   "tip": "Lips pop: \"b\", short.",
+   "example": "bat"
+  },
+  {
+   "id": "f",
+   "tip": "Teeth on lip, blow: \"ffff\". Used for f and ff.",
+   "example": "fan"
+  },
+  {
+   "id": "l",
+   "tip": "Tongue up, sing: \"llll\". Used for l and ll.",
+   "example": "leg"
+  },
+  {
+   "id": "j",
+   "tip": "A short \"j\", like the start of \"jam\".",
+   "example": "jam"
+  },
+  {
+   "id": "v",
+   "tip": "Teeth on lip, buzz: \"vvvv\".",
+   "example": "van"
+  },
+  {
+   "id": "w",
+   "tip": "Round lips: \"w\", short.",
+   "example": "web"
+  },
+  {
+   "id": "x",
+   "tip": "Two sounds together: \"ks\".",
+   "example": "box"
+  },
+  {
+   "id": "y",
+   "tip": "A short \"y\", like the start of \"yes\".",
+   "example": "yes"
+  },
+  {
+   "id": "z",
+   "tip": "A bee buzz: \"zzzz\". Used for z and zz.",
+   "example": "zip"
+  },
+  {
+   "id": "qu",
+   "tip": "Two sounds together: \"kw\".",
+   "example": "quiz"
+  },
+  {
+   "id": "sh",
+   "tip": "Finger on lips: \"shhhh\".",
+   "example": "ship"
+  },
+  {
+   "id": "ch",
+   "tip": "A sneeze: \"ch\".",
+   "example": "chip"
+  },
+  {
+   "id": "th",
+   "tip": "Tongue between teeth: \"thhh\".",
+   "example": "three"
+  },
+  {
+   "id": "ng",
+   "tip": "The end of \"sing\": \"ng\" through the nose.",
+   "example": "ring"
+  },
+  {
+   "id": "ee",
+   "tip": "A long \"ee\" as in \"bee\".",
+   "example": "bee"
+  },
+  {
+   "id": "oo",
+   "tip": "A long \"oo\" as in \"moon\" (book has a shorter one; one clip is fine).",
+   "example": "moon"
+  },
+  {
+   "id": "ai",
+   "tip": "A long \"ai\" as in \"rain\".",
+   "example": "rain"
+  }
+ ],
+ "groups": [
+  {
+   "id": "satpin",
+   "title": "s a t p i n",
+   "graphemes": [
+    {
+     "g": "s",
+     "sound": "s"
+    },
+    {
+     "g": "a",
+     "sound": "a"
+    },
+    {
+     "g": "t",
+     "sound": "t"
+    },
+    {
+     "g": "p",
+     "sound": "p"
+    },
+    {
+     "g": "i",
+     "sound": "i"
+    },
+    {
+     "g": "n",
+     "sound": "n"
+    }
+   ]
+  },
+  {
+   "id": "mdgock",
+   "title": "m d g o c k",
+   "graphemes": [
+    {
+     "g": "m",
+     "sound": "m"
+    },
+    {
+     "g": "d",
+     "sound": "d"
+    },
+    {
+     "g": "g",
+     "sound": "g"
+    },
+    {
+     "g": "o",
+     "sound": "o"
+    },
+    {
+     "g": "c",
+     "sound": "k"
+    },
+    {
+     "g": "k",
+     "sound": "k"
+    }
+   ]
+  },
+  {
+   "id": "eurhb",
+   "title": "e u r h b",
+   "graphemes": [
+    {
+     "g": "e",
+     "sound": "e"
+    },
+    {
+     "g": "u",
+     "sound": "u"
+    },
+    {
+     "g": "r",
+     "sound": "r"
+    },
+    {
+     "g": "h",
+     "sound": "h"
+    },
+    {
+     "g": "b",
+     "sound": "b"
+    }
+   ]
+  },
+  {
+   "id": "fljvw",
+   "title": "f l j v w",
+   "graphemes": [
+    {
+     "g": "f",
+     "sound": "f"
+    },
+    {
+     "g": "l",
+     "sound": "l"
+    },
+    {
+     "g": "j",
+     "sound": "j"
+    },
+    {
+     "g": "v",
+     "sound": "v"
+    },
+    {
+     "g": "w",
+     "sound": "w"
+    },
+    {
+     "g": "ff",
+     "sound": "f"
+    },
+    {
+     "g": "ll",
+     "sound": "l"
+    },
+    {
+     "g": "ss",
+     "sound": "s"
+    }
+   ]
+  },
+  {
+   "id": "xyzqu",
+   "title": "x y z qu",
+   "graphemes": [
+    {
+     "g": "x",
+     "sound": "x"
+    },
+    {
+     "g": "y",
+     "sound": "y"
+    },
+    {
+     "g": "z",
+     "sound": "z"
+    },
+    {
+     "g": "qu",
+     "sound": "qu"
+    },
+    {
+     "g": "zz",
+     "sound": "z"
+    }
+   ]
+  },
+  {
+   "id": "ck-sh-ch-th",
+   "title": "ck sh ch th",
+   "graphemes": [
+    {
+     "g": "ck",
+     "sound": "k"
+    },
+    {
+     "g": "sh",
+     "sound": "sh"
+    },
+    {
+     "g": "ch",
+     "sound": "ch"
+    },
+    {
+     "g": "th",
+     "sound": "th"
+    }
+   ]
+  },
+  {
+   "id": "ng-ee-oo-ai",
+   "title": "ng ee oo ai",
+   "graphemes": [
+    {
+     "g": "ng",
+     "sound": "ng"
+    },
+    {
+     "g": "ee",
+     "sound": "ee"
+    },
+    {
+     "g": "oo",
+     "sound": "oo"
+    },
+    {
+     "g": "ai",
+     "sound": "ai"
+    }
+   ]
+  }
+ ]
+}

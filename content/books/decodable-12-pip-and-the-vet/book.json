@@ -1,0 +1,53 @@
+{
+  "id": "decodable-12-pip-and-the-vet",
+  "title": "Pip and the Vet",
+  "author": "Axolotl Academy",
+  "level": 1,
+  "license": "CC0-1.0",
+  "attribution": "Written and drawn for Axolotl Academy",
+  "sourceUrl": "https://github.com/jdeast/axolotl-academy-source",
+  "format": "picture",
+  "pages": [
+    {
+      "text": "Pip had a doll. The doll was Meg.",
+      "image": "page-01.svg"
+    },
+    {
+      "text": "Meg fell off the bed. Meg was not well.",
+      "image": "page-02.svg"
+    },
+    {
+      "text": "Pip was sad. Pip had to go to the vet.",
+      "image": "page-03.svg"
+    },
+    {
+      "text": "The vet was Vic. Vic got Meg.",
+      "image": "page-04.svg"
+    },
+    {
+      "text": "Vic felt the leg. The leg had a rip.",
+      "image": "page-05.svg"
+    },
+    {
+      "text": "Vic can mend the leg. Vic set a pad on it.",
+      "image": "page-06.svg"
+    },
+    {
+      "text": "Meg was well! Meg sat up.",
+      "image": "page-07.svg"
+    },
+    {
+      "text": "Pip hugs Meg. Vic is glad.",
+      "image": "page-08.svg"
+    }
+  ],
+  "decodable": {
+    "group": "fljvw",
+    "tricky": [
+      "the",
+      "to",
+      "go",
+      "was"
+    ]
+  }
+}

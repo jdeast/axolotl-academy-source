@@ -1,0 +1,1466 @@
+{
+ "id": "sub-20",
+ "title": "Taking away within 20",
+ "groups": [
+  "minus-0",
+  "minus-1",
+  "same",
+  "minus-10",
+  "within-10",
+  "bridge-10"
+ ],
+ "items": [
+  {
+   "id": "s20-0m0",
+   "prompt": "0 − 0",
+   "answer": "0",
+   "model": {
+    "kind": "number-line",
+    "from": 0,
+    "back": 0
+   },
+   "hint": "Taking away 0 leaves the same number.",
+   "group": "minus-0"
+  },
+  {
+   "id": "s20-1m0",
+   "prompt": "1 − 0",
+   "answer": "1",
+   "model": {
+    "kind": "number-line",
+    "from": 1,
+    "back": 0
+   },
+   "hint": "Taking away 0 leaves the same number.",
+   "group": "minus-0"
+  },
+  {
+   "id": "s20-2m0",
+   "prompt": "2 − 0",
+   "answer": "2",
+   "model": {
+    "kind": "number-line",
+    "from": 2,
+    "back": 0
+   },
+   "hint": "Taking away 0 leaves the same number.",
+   "group": "minus-0"
+  },
+  {
+   "id": "s20-3m0",
+   "prompt": "3 − 0",
+   "answer": "3",
+   "model": {
+    "kind": "number-line",
+    "from": 3,
+    "back": 0
+   },
+   "hint": "Taking away 0 leaves the same number.",
+   "group": "minus-0"
+  },
+  {
+   "id": "s20-4m0",
+   "prompt": "4 − 0",
+   "answer": "4",
+   "model": {
+    "kind": "number-line",
+    "from": 4,
+    "back": 0
+   },
+   "hint": "Taking away 0 leaves the same number.",
+   "group": "minus-0"
+  },
+  {
+   "id": "s20-5m0",
+   "prompt": "5 − 0",
+   "answer": "5",
+   "model": {
+    "kind": "number-line",
+    "from": 5,
+    "back": 0
+   },
+   "hint": "Taking away 0 leaves the same number.",
+   "group": "minus-0"
+  },
+  {
+   "id": "s20-6m0",
+   "prompt": "6 − 0",
+   "answer": "6",
+   "model": {
+    "kind": "number-line",
+    "from": 6,
+    "back": 0
+   },
+   "hint": "Taking away 0 leaves the same number.",
+   "group": "minus-0"
+  },
+  {
+   "id": "s20-7m0",
+   "prompt": "7 − 0",
+   "answer": "7",
+   "model": {
+    "kind": "number-line",
+    "from": 7,
+    "back": 0
+   },
+   "hint": "Taking away 0 leaves the same number.",
+   "group": "minus-0"
+  },
+  {
+   "id": "s20-8m0",
+   "prompt": "8 − 0",
+   "answer": "8",
+   "model": {
+    "kind": "number-line",
+    "from": 8,
+    "back": 0
+   },
+   "hint": "Taking away 0 leaves the same number.",
+   "group": "minus-0"
+  },
+  {
+   "id": "s20-9m0",
+   "prompt": "9 − 0",
+   "answer": "9",
+   "model": {
+    "kind": "number-line",
+    "from": 9,
+    "back": 0
+   },
+   "hint": "Taking away 0 leaves the same number.",
+   "group": "minus-0"
+  },
+  {
+   "id": "s20-10m0",
+   "prompt": "10 − 0",
+   "answer": "10",
+   "model": {
+    "kind": "number-line",
+    "from": 10,
+    "back": 0
+   },
+   "hint": "Taking away 0 leaves the same number.",
+   "group": "minus-0"
+  },
+  {
+   "id": "s20-1m1",
+   "prompt": "1 − 1",
+   "answer": "0",
+   "model": {
+    "kind": "number-line",
+    "from": 1,
+    "back": 1
+   },
+   "hint": "One less than 1.",
+   "group": "minus-1"
+  },
+  {
+   "id": "s20-2m1",
+   "prompt": "2 − 1",
+   "answer": "1",
+   "model": {
+    "kind": "number-line",
+    "from": 2,
+    "back": 1
+   },
+   "hint": "One less than 2.",
+   "group": "minus-1"
+  },
+  {
+   "id": "s20-3m1",
+   "prompt": "3 − 1",
+   "answer": "2",
+   "model": {
+    "kind": "number-line",
+    "from": 3,
+    "back": 1
+   },
+   "hint": "One less than 3.",
+   "group": "minus-1"
+  },
+  {
+   "id": "s20-4m1",
+   "prompt": "4 − 1",
+   "answer": "3",
+   "model": {
+    "kind": "number-line",
+    "from": 4,
+    "back": 1
+   },
+   "hint": "One less than 4.",
+   "group": "minus-1"
+  },
+  {
+   "id": "s20-5m1",
+   "prompt": "5 − 1",
+   "answer": "4",
+   "model": {
+    "kind": "number-line",
+    "from": 5,
+    "back": 1
+   },
+   "hint": "One less than 5.",
+   "group": "minus-1"
+  },
+  {
+   "id": "s20-6m1",
+   "prompt": "6 − 1",
+   "answer": "5",
+   "model": {
+    "kind": "number-line",
+    "from": 6,
+    "back": 1
+   },
+   "hint": "One less than 6.",
+   "group": "minus-1"
+  },
+  {
+   "id": "s20-7m1",
+   "prompt": "7 − 1",
+   "answer": "6",
+   "model": {
+    "kind": "number-line",
+    "from": 7,
+    "back": 1
+   },
+   "hint": "One less than 7.",
+   "group": "minus-1"
+  },
+  {
+   "id": "s20-8m1",
+   "prompt": "8 − 1",
+   "answer": "7",
+   "model": {
+    "kind": "number-line",
+    "from": 8,
+    "back": 1
+   },
+   "hint": "One less than 8.",
+   "group": "minus-1"
+  },
+  {
+   "id": "s20-9m1",
+   "prompt": "9 − 1",
+   "answer": "8",
+   "model": {
+    "kind": "number-line",
+    "from": 9,
+    "back": 1
+   },
+   "hint": "One less than 9.",
+   "group": "minus-1"
+  },
+  {
+   "id": "s20-10m1",
+   "prompt": "10 − 1",
+   "answer": "9",
+   "model": {
+    "kind": "number-line",
+    "from": 10,
+    "back": 1
+   },
+   "hint": "One less than 10.",
+   "group": "minus-1"
+  },
+  {
+   "id": "s20-11m1",
+   "prompt": "11 − 1",
+   "answer": "10",
+   "model": {
+    "kind": "number-line",
+    "from": 11,
+    "back": 1
+   },
+   "hint": "One less than 11.",
+   "group": "minus-1"
+  },
+  {
+   "id": "s20-2m2",
+   "prompt": "2 − 2",
+   "answer": "0",
+   "model": {
+    "kind": "number-line",
+    "from": 2,
+    "back": 2
+   },
+   "hint": "Take away everything: nothing is left.",
+   "group": "same"
+  },
+  {
+   "id": "s20-3m3",
+   "prompt": "3 − 3",
+   "answer": "0",
+   "model": {
+    "kind": "number-line",
+    "from": 3,
+    "back": 3
+   },
+   "hint": "Take away everything: nothing is left.",
+   "group": "same"
+  },
+  {
+   "id": "s20-4m4",
+   "prompt": "4 − 4",
+   "answer": "0",
+   "model": {
+    "kind": "number-line",
+    "from": 4,
+    "back": 4
+   },
+   "hint": "Take away everything: nothing is left.",
+   "group": "same"
+  },
+  {
+   "id": "s20-5m5",
+   "prompt": "5 − 5",
+   "answer": "0",
+   "model": {
+    "kind": "number-line",
+    "from": 5,
+    "back": 5
+   },
+   "hint": "Take away everything: nothing is left.",
+   "group": "same"
+  },
+  {
+   "id": "s20-6m6",
+   "prompt": "6 − 6",
+   "answer": "0",
+   "model": {
+    "kind": "number-line",
+    "from": 6,
+    "back": 6
+   },
+   "hint": "Take away everything: nothing is left.",
+   "group": "same"
+  },
+  {
+   "id": "s20-7m7",
+   "prompt": "7 − 7",
+   "answer": "0",
+   "model": {
+    "kind": "number-line",
+    "from": 7,
+    "back": 7
+   },
+   "hint": "Take away everything: nothing is left.",
+   "group": "same"
+  },
+  {
+   "id": "s20-8m8",
+   "prompt": "8 − 8",
+   "answer": "0",
+   "model": {
+    "kind": "number-line",
+    "from": 8,
+    "back": 8
+   },
+   "hint": "Take away everything: nothing is left.",
+   "group": "same"
+  },
+  {
+   "id": "s20-9m9",
+   "prompt": "9 − 9",
+   "answer": "0",
+   "model": {
+    "kind": "number-line",
+    "from": 9,
+    "back": 9
+   },
+   "hint": "Take away everything: nothing is left.",
+   "group": "same"
+  },
+  {
+   "id": "s20-10m10",
+   "prompt": "10 − 10",
+   "answer": "0",
+   "model": {
+    "kind": "number-line",
+    "from": 10,
+    "back": 10
+   },
+   "hint": "Take away everything: nothing is left.",
+   "group": "same"
+  },
+  {
+   "id": "s20-11m10",
+   "prompt": "11 − 10",
+   "answer": "1",
+   "model": {
+    "kind": "number-line",
+    "from": 11,
+    "back": 10
+   },
+   "hint": "Take the ten away from 11.",
+   "group": "minus-10"
+  },
+  {
+   "id": "s20-12m10",
+   "prompt": "12 − 10",
+   "answer": "2",
+   "model": {
+    "kind": "number-line",
+    "from": 12,
+    "back": 10
+   },
+   "hint": "Take the ten away from 12.",
+   "group": "minus-10"
+  },
+  {
+   "id": "s20-13m10",
+   "prompt": "13 − 10",
+   "answer": "3",
+   "model": {
+    "kind": "number-line",
+    "from": 13,
+    "back": 10
+   },
+   "hint": "Take the ten away from 13.",
+   "group": "minus-10"
+  },
+  {
+   "id": "s20-14m10",
+   "prompt": "14 − 10",
+   "answer": "4",
+   "model": {
+    "kind": "number-line",
+    "from": 14,
+    "back": 10
+   },
+   "hint": "Take the ten away from 14.",
+   "group": "minus-10"
+  },
+  {
+   "id": "s20-15m10",
+   "prompt": "15 − 10",
+   "answer": "5",
+   "model": {
+    "kind": "number-line",
+    "from": 15,
+    "back": 10
+   },
+   "hint": "Take the ten away from 15.",
+   "group": "minus-10"
+  },
+  {
+   "id": "s20-16m10",
+   "prompt": "16 − 10",
+   "answer": "6",
+   "model": {
+    "kind": "number-line",
+    "from": 16,
+    "back": 10
+   },
+   "hint": "Take the ten away from 16.",
+   "group": "minus-10"
+  },
+  {
+   "id": "s20-17m10",
+   "prompt": "17 − 10",
+   "answer": "7",
+   "model": {
+    "kind": "number-line",
+    "from": 17,
+    "back": 10
+   },
+   "hint": "Take the ten away from 17.",
+   "group": "minus-10"
+  },
+  {
+   "id": "s20-18m10",
+   "prompt": "18 − 10",
+   "answer": "8",
+   "model": {
+    "kind": "number-line",
+    "from": 18,
+    "back": 10
+   },
+   "hint": "Take the ten away from 18.",
+   "group": "minus-10"
+  },
+  {
+   "id": "s20-19m10",
+   "prompt": "19 − 10",
+   "answer": "9",
+   "model": {
+    "kind": "number-line",
+    "from": 19,
+    "back": 10
+   },
+   "hint": "Take the ten away from 19.",
+   "group": "minus-10"
+  },
+  {
+   "id": "s20-20m10",
+   "prompt": "20 − 10",
+   "answer": "10",
+   "model": {
+    "kind": "number-line",
+    "from": 20,
+    "back": 10
+   },
+   "hint": "Take the ten away from 20.",
+   "group": "minus-10"
+  },
+  {
+   "id": "s20-3m2",
+   "prompt": "3 − 2",
+   "answer": "1",
+   "model": {
+    "kind": "number-line",
+    "from": 3,
+    "back": 2
+   },
+   "hint": "Think: 2 + ? = 3.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-4m2",
+   "prompt": "4 − 2",
+   "answer": "2",
+   "model": {
+    "kind": "number-line",
+    "from": 4,
+    "back": 2
+   },
+   "hint": "Think: 2 + ? = 4.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-4m3",
+   "prompt": "4 − 3",
+   "answer": "1",
+   "model": {
+    "kind": "number-line",
+    "from": 4,
+    "back": 3
+   },
+   "hint": "Think: 3 + ? = 4.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-5m2",
+   "prompt": "5 − 2",
+   "answer": "3",
+   "model": {
+    "kind": "number-line",
+    "from": 5,
+    "back": 2
+   },
+   "hint": "Think: 2 + ? = 5.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-5m3",
+   "prompt": "5 − 3",
+   "answer": "2",
+   "model": {
+    "kind": "number-line",
+    "from": 5,
+    "back": 3
+   },
+   "hint": "Think: 3 + ? = 5.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-5m4",
+   "prompt": "5 − 4",
+   "answer": "1",
+   "model": {
+    "kind": "number-line",
+    "from": 5,
+    "back": 4
+   },
+   "hint": "Think: 4 + ? = 5.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-6m2",
+   "prompt": "6 − 2",
+   "answer": "4",
+   "model": {
+    "kind": "number-line",
+    "from": 6,
+    "back": 2
+   },
+   "hint": "Think: 2 + ? = 6.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-6m3",
+   "prompt": "6 − 3",
+   "answer": "3",
+   "model": {
+    "kind": "number-line",
+    "from": 6,
+    "back": 3
+   },
+   "hint": "Think: 3 + ? = 6.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-6m4",
+   "prompt": "6 − 4",
+   "answer": "2",
+   "model": {
+    "kind": "number-line",
+    "from": 6,
+    "back": 4
+   },
+   "hint": "Think: 4 + ? = 6.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-6m5",
+   "prompt": "6 − 5",
+   "answer": "1",
+   "model": {
+    "kind": "number-line",
+    "from": 6,
+    "back": 5
+   },
+   "hint": "Think: 5 + ? = 6.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-7m2",
+   "prompt": "7 − 2",
+   "answer": "5",
+   "model": {
+    "kind": "number-line",
+    "from": 7,
+    "back": 2
+   },
+   "hint": "Think: 2 + ? = 7.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-7m3",
+   "prompt": "7 − 3",
+   "answer": "4",
+   "model": {
+    "kind": "number-line",
+    "from": 7,
+    "back": 3
+   },
+   "hint": "Think: 3 + ? = 7.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-7m4",
+   "prompt": "7 − 4",
+   "answer": "3",
+   "model": {
+    "kind": "number-line",
+    "from": 7,
+    "back": 4
+   },
+   "hint": "Think: 4 + ? = 7.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-7m5",
+   "prompt": "7 − 5",
+   "answer": "2",
+   "model": {
+    "kind": "number-line",
+    "from": 7,
+    "back": 5
+   },
+   "hint": "Think: 5 + ? = 7.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-7m6",
+   "prompt": "7 − 6",
+   "answer": "1",
+   "model": {
+    "kind": "number-line",
+    "from": 7,
+    "back": 6
+   },
+   "hint": "Think: 6 + ? = 7.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-8m2",
+   "prompt": "8 − 2",
+   "answer": "6",
+   "model": {
+    "kind": "number-line",
+    "from": 8,
+    "back": 2
+   },
+   "hint": "Think: 2 + ? = 8.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-8m3",
+   "prompt": "8 − 3",
+   "answer": "5",
+   "model": {
+    "kind": "number-line",
+    "from": 8,
+    "back": 3
+   },
+   "hint": "Think: 3 + ? = 8.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-8m4",
+   "prompt": "8 − 4",
+   "answer": "4",
+   "model": {
+    "kind": "number-line",
+    "from": 8,
+    "back": 4
+   },
+   "hint": "Think: 4 + ? = 8.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-8m5",
+   "prompt": "8 − 5",
+   "answer": "3",
+   "model": {
+    "kind": "number-line",
+    "from": 8,
+    "back": 5
+   },
+   "hint": "Think: 5 + ? = 8.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-8m6",
+   "prompt": "8 − 6",
+   "answer": "2",
+   "model": {
+    "kind": "number-line",
+    "from": 8,
+    "back": 6
+   },
+   "hint": "Think: 6 + ? = 8.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-8m7",
+   "prompt": "8 − 7",
+   "answer": "1",
+   "model": {
+    "kind": "number-line",
+    "from": 8,
+    "back": 7
+   },
+   "hint": "Think: 7 + ? = 8.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-9m2",
+   "prompt": "9 − 2",
+   "answer": "7",
+   "model": {
+    "kind": "number-line",
+    "from": 9,
+    "back": 2
+   },
+   "hint": "Think: 2 + ? = 9.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-9m3",
+   "prompt": "9 − 3",
+   "answer": "6",
+   "model": {
+    "kind": "number-line",
+    "from": 9,
+    "back": 3
+   },
+   "hint": "Think: 3 + ? = 9.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-9m4",
+   "prompt": "9 − 4",
+   "answer": "5",
+   "model": {
+    "kind": "number-line",
+    "from": 9,
+    "back": 4
+   },
+   "hint": "Think: 4 + ? = 9.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-9m5",
+   "prompt": "9 − 5",
+   "answer": "4",
+   "model": {
+    "kind": "number-line",
+    "from": 9,
+    "back": 5
+   },
+   "hint": "Think: 5 + ? = 9.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-9m6",
+   "prompt": "9 − 6",
+   "answer": "3",
+   "model": {
+    "kind": "number-line",
+    "from": 9,
+    "back": 6
+   },
+   "hint": "Think: 6 + ? = 9.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-9m7",
+   "prompt": "9 − 7",
+   "answer": "2",
+   "model": {
+    "kind": "number-line",
+    "from": 9,
+    "back": 7
+   },
+   "hint": "Think: 7 + ? = 9.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-9m8",
+   "prompt": "9 − 8",
+   "answer": "1",
+   "model": {
+    "kind": "number-line",
+    "from": 9,
+    "back": 8
+   },
+   "hint": "Think: 8 + ? = 9.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-10m2",
+   "prompt": "10 − 2",
+   "answer": "8",
+   "model": {
+    "kind": "number-line",
+    "from": 10,
+    "back": 2
+   },
+   "hint": "Think: 2 + ? = 10.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-10m3",
+   "prompt": "10 − 3",
+   "answer": "7",
+   "model": {
+    "kind": "number-line",
+    "from": 10,
+    "back": 3
+   },
+   "hint": "Think: 3 + ? = 10.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-10m4",
+   "prompt": "10 − 4",
+   "answer": "6",
+   "model": {
+    "kind": "number-line",
+    "from": 10,
+    "back": 4
+   },
+   "hint": "Think: 4 + ? = 10.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-10m5",
+   "prompt": "10 − 5",
+   "answer": "5",
+   "model": {
+    "kind": "number-line",
+    "from": 10,
+    "back": 5
+   },
+   "hint": "Think: 5 + ? = 10.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-10m6",
+   "prompt": "10 − 6",
+   "answer": "4",
+   "model": {
+    "kind": "number-line",
+    "from": 10,
+    "back": 6
+   },
+   "hint": "Think: 6 + ? = 10.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-10m7",
+   "prompt": "10 − 7",
+   "answer": "3",
+   "model": {
+    "kind": "number-line",
+    "from": 10,
+    "back": 7
+   },
+   "hint": "Think: 7 + ? = 10.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-10m8",
+   "prompt": "10 − 8",
+   "answer": "2",
+   "model": {
+    "kind": "number-line",
+    "from": 10,
+    "back": 8
+   },
+   "hint": "Think: 8 + ? = 10.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-10m9",
+   "prompt": "10 − 9",
+   "answer": "1",
+   "model": {
+    "kind": "number-line",
+    "from": 10,
+    "back": 9
+   },
+   "hint": "Think: 9 + ? = 10.",
+   "group": "within-10"
+  },
+  {
+   "id": "s20-11m2",
+   "prompt": "11 − 2",
+   "answer": "9",
+   "model": {
+    "kind": "number-line",
+    "from": 11,
+    "back": 2
+   },
+   "hint": "Take 1 to get to 10, then 1 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-11m3",
+   "prompt": "11 − 3",
+   "answer": "8",
+   "model": {
+    "kind": "number-line",
+    "from": 11,
+    "back": 3
+   },
+   "hint": "Take 1 to get to 10, then 2 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-11m4",
+   "prompt": "11 − 4",
+   "answer": "7",
+   "model": {
+    "kind": "number-line",
+    "from": 11,
+    "back": 4
+   },
+   "hint": "Take 1 to get to 10, then 3 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-11m5",
+   "prompt": "11 − 5",
+   "answer": "6",
+   "model": {
+    "kind": "number-line",
+    "from": 11,
+    "back": 5
+   },
+   "hint": "Take 1 to get to 10, then 4 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-11m6",
+   "prompt": "11 − 6",
+   "answer": "5",
+   "model": {
+    "kind": "number-line",
+    "from": 11,
+    "back": 6
+   },
+   "hint": "Take 1 to get to 10, then 5 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-11m7",
+   "prompt": "11 − 7",
+   "answer": "4",
+   "model": {
+    "kind": "number-line",
+    "from": 11,
+    "back": 7
+   },
+   "hint": "Take 1 to get to 10, then 6 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-11m8",
+   "prompt": "11 − 8",
+   "answer": "3",
+   "model": {
+    "kind": "number-line",
+    "from": 11,
+    "back": 8
+   },
+   "hint": "Take 1 to get to 10, then 7 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-11m9",
+   "prompt": "11 − 9",
+   "answer": "2",
+   "model": {
+    "kind": "number-line",
+    "from": 11,
+    "back": 9
+   },
+   "hint": "Take 1 to get to 10, then 8 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-12m2",
+   "prompt": "12 − 2",
+   "answer": "10",
+   "model": {
+    "kind": "number-line",
+    "from": 12,
+    "back": 2
+   },
+   "hint": "Take away the 2 ones and 10 is left.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-12m3",
+   "prompt": "12 − 3",
+   "answer": "9",
+   "model": {
+    "kind": "number-line",
+    "from": 12,
+    "back": 3
+   },
+   "hint": "Take 2 to get to 10, then 1 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-12m4",
+   "prompt": "12 − 4",
+   "answer": "8",
+   "model": {
+    "kind": "number-line",
+    "from": 12,
+    "back": 4
+   },
+   "hint": "Take 2 to get to 10, then 2 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-12m5",
+   "prompt": "12 − 5",
+   "answer": "7",
+   "model": {
+    "kind": "number-line",
+    "from": 12,
+    "back": 5
+   },
+   "hint": "Take 2 to get to 10, then 3 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-12m6",
+   "prompt": "12 − 6",
+   "answer": "6",
+   "model": {
+    "kind": "number-line",
+    "from": 12,
+    "back": 6
+   },
+   "hint": "Take 2 to get to 10, then 4 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-12m7",
+   "prompt": "12 − 7",
+   "answer": "5",
+   "model": {
+    "kind": "number-line",
+    "from": 12,
+    "back": 7
+   },
+   "hint": "Take 2 to get to 10, then 5 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-12m8",
+   "prompt": "12 − 8",
+   "answer": "4",
+   "model": {
+    "kind": "number-line",
+    "from": 12,
+    "back": 8
+   },
+   "hint": "Take 2 to get to 10, then 6 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-12m9",
+   "prompt": "12 − 9",
+   "answer": "3",
+   "model": {
+    "kind": "number-line",
+    "from": 12,
+    "back": 9
+   },
+   "hint": "Take 2 to get to 10, then 7 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-13m3",
+   "prompt": "13 − 3",
+   "answer": "10",
+   "model": {
+    "kind": "number-line",
+    "from": 13,
+    "back": 3
+   },
+   "hint": "Take away the 3 ones and 10 is left.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-13m4",
+   "prompt": "13 − 4",
+   "answer": "9",
+   "model": {
+    "kind": "number-line",
+    "from": 13,
+    "back": 4
+   },
+   "hint": "Take 3 to get to 10, then 1 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-13m5",
+   "prompt": "13 − 5",
+   "answer": "8",
+   "model": {
+    "kind": "number-line",
+    "from": 13,
+    "back": 5
+   },
+   "hint": "Take 3 to get to 10, then 2 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-13m6",
+   "prompt": "13 − 6",
+   "answer": "7",
+   "model": {
+    "kind": "number-line",
+    "from": 13,
+    "back": 6
+   },
+   "hint": "Take 3 to get to 10, then 3 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-13m7",
+   "prompt": "13 − 7",
+   "answer": "6",
+   "model": {
+    "kind": "number-line",
+    "from": 13,
+    "back": 7
+   },
+   "hint": "Take 3 to get to 10, then 4 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-13m8",
+   "prompt": "13 − 8",
+   "answer": "5",
+   "model": {
+    "kind": "number-line",
+    "from": 13,
+    "back": 8
+   },
+   "hint": "Take 3 to get to 10, then 5 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-13m9",
+   "prompt": "13 − 9",
+   "answer": "4",
+   "model": {
+    "kind": "number-line",
+    "from": 13,
+    "back": 9
+   },
+   "hint": "Take 3 to get to 10, then 6 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-14m4",
+   "prompt": "14 − 4",
+   "answer": "10",
+   "model": {
+    "kind": "number-line",
+    "from": 14,
+    "back": 4
+   },
+   "hint": "Take away the 4 ones and 10 is left.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-14m5",
+   "prompt": "14 − 5",
+   "answer": "9",
+   "model": {
+    "kind": "number-line",
+    "from": 14,
+    "back": 5
+   },
+   "hint": "Take 4 to get to 10, then 1 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-14m6",
+   "prompt": "14 − 6",
+   "answer": "8",
+   "model": {
+    "kind": "number-line",
+    "from": 14,
+    "back": 6
+   },
+   "hint": "Take 4 to get to 10, then 2 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-14m7",
+   "prompt": "14 − 7",
+   "answer": "7",
+   "model": {
+    "kind": "number-line",
+    "from": 14,
+    "back": 7
+   },
+   "hint": "Take 4 to get to 10, then 3 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-14m8",
+   "prompt": "14 − 8",
+   "answer": "6",
+   "model": {
+    "kind": "number-line",
+    "from": 14,
+    "back": 8
+   },
+   "hint": "Take 4 to get to 10, then 4 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-14m9",
+   "prompt": "14 − 9",
+   "answer": "5",
+   "model": {
+    "kind": "number-line",
+    "from": 14,
+    "back": 9
+   },
+   "hint": "Take 4 to get to 10, then 5 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-15m5",
+   "prompt": "15 − 5",
+   "answer": "10",
+   "model": {
+    "kind": "number-line",
+    "from": 15,
+    "back": 5
+   },
+   "hint": "Take away the 5 ones and 10 is left.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-15m6",
+   "prompt": "15 − 6",
+   "answer": "9",
+   "model": {
+    "kind": "number-line",
+    "from": 15,
+    "back": 6
+   },
+   "hint": "Take 5 to get to 10, then 1 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-15m7",
+   "prompt": "15 − 7",
+   "answer": "8",
+   "model": {
+    "kind": "number-line",
+    "from": 15,
+    "back": 7
+   },
+   "hint": "Take 5 to get to 10, then 2 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-15m8",
+   "prompt": "15 − 8",
+   "answer": "7",
+   "model": {
+    "kind": "number-line",
+    "from": 15,
+    "back": 8
+   },
+   "hint": "Take 5 to get to 10, then 3 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-15m9",
+   "prompt": "15 − 9",
+   "answer": "6",
+   "model": {
+    "kind": "number-line",
+    "from": 15,
+    "back": 9
+   },
+   "hint": "Take 5 to get to 10, then 4 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-16m6",
+   "prompt": "16 − 6",
+   "answer": "10",
+   "model": {
+    "kind": "number-line",
+    "from": 16,
+    "back": 6
+   },
+   "hint": "Take away the 6 ones and 10 is left.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-16m7",
+   "prompt": "16 − 7",
+   "answer": "9",
+   "model": {
+    "kind": "number-line",
+    "from": 16,
+    "back": 7
+   },
+   "hint": "Take 6 to get to 10, then 1 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-16m8",
+   "prompt": "16 − 8",
+   "answer": "8",
+   "model": {
+    "kind": "number-line",
+    "from": 16,
+    "back": 8
+   },
+   "hint": "Take 6 to get to 10, then 2 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-16m9",
+   "prompt": "16 − 9",
+   "answer": "7",
+   "model": {
+    "kind": "number-line",
+    "from": 16,
+    "back": 9
+   },
+   "hint": "Take 6 to get to 10, then 3 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-17m7",
+   "prompt": "17 − 7",
+   "answer": "10",
+   "model": {
+    "kind": "number-line",
+    "from": 17,
+    "back": 7
+   },
+   "hint": "Take away the 7 ones and 10 is left.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-17m8",
+   "prompt": "17 − 8",
+   "answer": "9",
+   "model": {
+    "kind": "number-line",
+    "from": 17,
+    "back": 8
+   },
+   "hint": "Take 7 to get to 10, then 1 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-17m9",
+   "prompt": "17 − 9",
+   "answer": "8",
+   "model": {
+    "kind": "number-line",
+    "from": 17,
+    "back": 9
+   },
+   "hint": "Take 7 to get to 10, then 2 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-18m8",
+   "prompt": "18 − 8",
+   "answer": "10",
+   "model": {
+    "kind": "number-line",
+    "from": 18,
+    "back": 8
+   },
+   "hint": "Take away the 8 ones and 10 is left.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-18m9",
+   "prompt": "18 − 9",
+   "answer": "9",
+   "model": {
+    "kind": "number-line",
+    "from": 18,
+    "back": 9
+   },
+   "hint": "Take 8 to get to 10, then 1 more.",
+   "group": "bridge-10"
+  },
+  {
+   "id": "s20-19m9",
+   "prompt": "19 − 9",
+   "answer": "10",
+   "model": {
+    "kind": "number-line",
+    "from": 19,
+    "back": 9
+   },
+   "hint": "Take away the 9 ones and 10 is left.",
+   "group": "bridge-10"
+  }
+ ]
+}

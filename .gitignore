@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.local
+.DS_Store
+# throwaway visual-check pages
+zz-*
+# API keys for build-time AI tools
+credentials/
+tools/drafts/

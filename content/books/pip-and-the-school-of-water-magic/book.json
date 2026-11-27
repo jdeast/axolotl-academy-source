@@ -1,0 +1,36 @@
+{
+  "id": "pip-and-the-school-of-water-magic",
+  "title": "Pip and the School of Water Magic",
+  "author": "Axolotl Academy",
+  "level": 5,
+  "license": "CC0-1.0",
+  "attribution": "Written for Axolotl Academy",
+  "sourceUrl": "https://github.com/jdeast/axolotl-academy-source",
+  "format": "chapters",
+  "chapters": [
+    {
+      "title": "Chapter 1. The Bubble Letter",
+      "file": "ch-01.json"
+    },
+    {
+      "title": "Chapter 2. The Whirlpool Stairs",
+      "file": "ch-02.json"
+    },
+    {
+      "title": "Chapter 3. The First Spell",
+      "file": "ch-03.json"
+    },
+    {
+      "title": "Chapter 4. The Shadow on the Tower",
+      "file": "ch-04.json"
+    },
+    {
+      "title": "Chapter 5. The Keeper of the Pearl",
+      "file": "ch-05.json"
+    },
+    {
+      "title": "Chapter 6. The Lantern Pearl",
+      "file": "ch-06.json"
+    }
+  ]
+}

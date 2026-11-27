@@ -1,0 +1,827 @@
+{
+ "id": "money",
+ "title": "Money",
+ "groups": [
+  "coins",
+  "change-1",
+  "dollars",
+  "change-5"
+ ],
+ "items": [
+  {
+   "id": "mo-c-2204",
+   "prompt": "2 quarters, 2 dimes, 4 pennies = ?¢",
+   "answer": "74",
+   "model": {
+    "kind": "coins",
+    "counts": [
+     2,
+     2,
+     0,
+     4
+    ]
+   },
+   "hint": "Biggest coins first: 50¢, then 70¢, then 74¢.",
+   "group": "coins"
+  },
+  {
+   "id": "mo-c-2010",
+   "prompt": "2 quarters, 1 nickel = ?¢",
+   "answer": "55",
+   "model": {
+    "kind": "coins",
+    "counts": [
+     2,
+     0,
+     1,
+     0
+    ]
+   },
+   "hint": "Biggest coins first: 50¢, then 55¢.",
+   "group": "coins"
+  },
+  {
+   "id": "mo-c-0121",
+   "prompt": "1 dime, 2 nickels, 1 penny = ?¢",
+   "answer": "21",
+   "model": {
+    "kind": "coins",
+    "counts": [
+     0,
+     1,
+     2,
+     1
+    ]
+   },
+   "hint": "Biggest coins first: 10¢, then 20¢, then 21¢.",
+   "group": "coins"
+  },
+  {
+   "id": "mo-c-0312",
+   "prompt": "3 dimes, 1 nickel, 2 pennies = ?¢",
+   "answer": "37",
+   "model": {
+    "kind": "coins",
+    "counts": [
+     0,
+     3,
+     1,
+     2
+    ]
+   },
+   "hint": "Biggest coins first: 30¢, then 35¢, then 37¢.",
+   "group": "coins"
+  },
+  {
+   "id": "mo-c-2410",
+   "prompt": "2 quarters, 4 dimes, 1 nickel = ?¢",
+   "answer": "95",
+   "model": {
+    "kind": "coins",
+    "counts": [
+     2,
+     4,
+     1,
+     0
+    ]
+   },
+   "hint": "Biggest coins first: 50¢, then 90¢, then 95¢.",
+   "group": "coins"
+  },
+  {
+   "id": "mo-c-2103",
+   "prompt": "2 quarters, 1 dime, 3 pennies = ?¢",
+   "answer": "63",
+   "model": {
+    "kind": "coins",
+    "counts": [
+     2,
+     1,
+     0,
+     3
+    ]
+   },
+   "hint": "Biggest coins first: 50¢, then 60¢, then 63¢.",
+   "group": "coins"
+  },
+  {
+   "id": "mo-c-0132",
+   "prompt": "1 dime, 3 nickels, 2 pennies = ?¢",
+   "answer": "27",
+   "model": {
+    "kind": "coins",
+    "counts": [
+     0,
+     1,
+     3,
+     2
+    ]
+   },
+   "hint": "Biggest coins first: 10¢, then 25¢, then 27¢.",
+   "group": "coins"
+  },
+  {
+   "id": "mo-c-3030",
+   "prompt": "3 quarters, 3 nickels = ?¢",
+   "answer": "90",
+   "model": {
+    "kind": "coins",
+    "counts": [
+     3,
+     0,
+     3,
+     0
+    ]
+   },
+   "hint": "Biggest coins first: 75¢, then 90¢.",
+   "group": "coins"
+  },
+  {
+   "id": "mo-c-2201",
+   "prompt": "2 quarters, 2 dimes, 1 penny = ?¢",
+   "answer": "71",
+   "model": {
+    "kind": "coins",
+    "counts": [
+     2,
+     2,
+     0,
+     1
+    ]
+   },
+   "hint": "Biggest coins first: 50¢, then 70¢, then 71¢.",
+   "group": "coins"
+  },
+  {
+   "id": "mo-c-0432",
+   "prompt": "4 dimes, 3 nickels, 2 pennies = ?¢",
+   "answer": "57",
+   "model": {
+    "kind": "coins",
+    "counts": [
+     0,
+     4,
+     3,
+     2
+    ]
+   },
+   "hint": "Biggest coins first: 40¢, then 55¢, then 57¢.",
+   "group": "coins"
+  },
+  {
+   "id": "mo-c-1401",
+   "prompt": "1 quarter, 4 dimes, 1 penny = ?¢",
+   "answer": "66",
+   "model": {
+    "kind": "coins",
+    "counts": [
+     1,
+     4,
+     0,
+     1
+    ]
+   },
+   "hint": "Biggest coins first: 25¢, then 65¢, then 66¢.",
+   "group": "coins"
+  },
+  {
+   "id": "mo-c-0433",
+   "prompt": "4 dimes, 3 nickels, 3 pennies = ?¢",
+   "answer": "58",
+   "model": {
+    "kind": "coins",
+    "counts": [
+     0,
+     4,
+     3,
+     3
+    ]
+   },
+   "hint": "Biggest coins first: 40¢, then 55¢, then 58¢.",
+   "group": "coins"
+  },
+  {
+   "id": "mo-c-3102",
+   "prompt": "3 quarters, 1 dime, 2 pennies = ?¢",
+   "answer": "87",
+   "model": {
+    "kind": "coins",
+    "counts": [
+     3,
+     1,
+     0,
+     2
+    ]
+   },
+   "hint": "Biggest coins first: 75¢, then 85¢, then 87¢.",
+   "group": "coins"
+  },
+  {
+   "id": "mo-c-0313",
+   "prompt": "3 dimes, 1 nickel, 3 pennies = ?¢",
+   "answer": "38",
+   "model": {
+    "kind": "coins",
+    "counts": [
+     0,
+     3,
+     1,
+     3
+    ]
+   },
+   "hint": "Biggest coins first: 30¢, then 35¢, then 38¢.",
+   "group": "coins"
+  },
+  {
+   "id": "mo-c-2012",
+   "prompt": "2 quarters, 1 nickel, 2 pennies = ?¢",
+   "answer": "57",
+   "model": {
+    "kind": "coins",
+    "counts": [
+     2,
+     0,
+     1,
+     2
+    ]
+   },
+   "hint": "Biggest coins first: 50¢, then 55¢, then 57¢.",
+   "group": "coins"
+  },
+  {
+   "id": "mo-c-0322",
+   "prompt": "3 dimes, 2 nickels, 2 pennies = ?¢",
+   "answer": "42",
+   "model": {
+    "kind": "coins",
+    "counts": [
+     0,
+     3,
+     2,
+     2
+    ]
+   },
+   "hint": "Biggest coins first: 30¢, then 40¢, then 42¢.",
+   "group": "coins"
+  },
+  {
+   "id": "mo-ch1-85",
+   "prompt": "Change from $1 for 85¢ = ?¢",
+   "answer": "15",
+   "model": {
+    "kind": "steps",
+    "from": "85¢",
+    "stops": [
+     "90¢",
+     "$1.00"
+    ]
+   },
+   "hint": "Count up from 85¢: 90¢, $1.00. That is 15¢.",
+   "group": "change-1"
+  },
+  {
+   "id": "mo-ch1-30",
+   "prompt": "Change from $1 for 30¢ = ?¢",
+   "answer": "70",
+   "model": {
+    "kind": "steps",
+    "from": "30¢",
+    "stops": [
+     "$1.00"
+    ]
+   },
+   "hint": "Count up from 30¢: $1.00. That is 70¢.",
+   "group": "change-1"
+  },
+  {
+   "id": "mo-ch1-10",
+   "prompt": "Change from $1 for 10¢ = ?¢",
+   "answer": "90",
+   "model": {
+    "kind": "steps",
+    "from": "10¢",
+    "stops": [
+     "$1.00"
+    ]
+   },
+   "hint": "Count up from 10¢: $1.00. That is 90¢.",
+   "group": "change-1"
+  },
+  {
+   "id": "mo-ch1-60",
+   "prompt": "Change from $1 for 60¢ = ?¢",
+   "answer": "40",
+   "model": {
+    "kind": "steps",
+    "from": "60¢",
+    "stops": [
+     "$1.00"
+    ]
+   },
+   "hint": "Count up from 60¢: $1.00. That is 40¢.",
+   "group": "change-1"
+  },
+  {
+   "id": "mo-ch1-75",
+   "prompt": "Change from $1 for 75¢ = ?¢",
+   "answer": "25",
+   "model": {
+    "kind": "steps",
+    "from": "75¢",
+    "stops": [
+     "80¢",
+     "$1.00"
+    ]
+   },
+   "hint": "Count up from 75¢: 80¢, $1.00. That is 25¢.",
+   "group": "change-1"
+  },
+  {
+   "id": "mo-ch1-45",
+   "prompt": "Change from $1 for 45¢ = ?¢",
+   "answer": "55",
+   "model": {
+    "kind": "steps",
+    "from": "45¢",
+    "stops": [
+     "50¢",
+     "$1.00"
+    ]
+   },
+   "hint": "Count up from 45¢: 50¢, $1.00. That is 55¢.",
+   "group": "change-1"
+  },
+  {
+   "id": "mo-ch1-20",
+   "prompt": "Change from $1 for 20¢ = ?¢",
+   "answer": "80",
+   "model": {
+    "kind": "steps",
+    "from": "20¢",
+    "stops": [
+     "$1.00"
+    ]
+   },
+   "hint": "Count up from 20¢: $1.00. That is 80¢.",
+   "group": "change-1"
+  },
+  {
+   "id": "mo-ch1-80",
+   "prompt": "Change from $1 for 80¢ = ?¢",
+   "answer": "20",
+   "model": {
+    "kind": "steps",
+    "from": "80¢",
+    "stops": [
+     "$1.00"
+    ]
+   },
+   "hint": "Count up from 80¢: $1.00. That is 20¢.",
+   "group": "change-1"
+  },
+  {
+   "id": "mo-ch1-15",
+   "prompt": "Change from $1 for 15¢ = ?¢",
+   "answer": "85",
+   "model": {
+    "kind": "steps",
+    "from": "15¢",
+    "stops": [
+     "20¢",
+     "$1.00"
+    ]
+   },
+   "hint": "Count up from 15¢: 20¢, $1.00. That is 85¢.",
+   "group": "change-1"
+  },
+  {
+   "id": "mo-ch1-95",
+   "prompt": "Change from $1 for 95¢ = ?¢",
+   "answer": "5",
+   "model": {
+    "kind": "steps",
+    "from": "95¢",
+    "stops": [
+     "$1.00"
+    ]
+   },
+   "hint": "Count up from 95¢: $1.00. That is 5¢.",
+   "group": "change-1"
+  },
+  {
+   "id": "mo-ch1-65",
+   "prompt": "Change from $1 for 65¢ = ?¢",
+   "answer": "35",
+   "model": {
+    "kind": "steps",
+    "from": "65¢",
+    "stops": [
+     "70¢",
+     "$1.00"
+    ]
+   },
+   "hint": "Count up from 65¢: 70¢, $1.00. That is 35¢.",
+   "group": "change-1"
+  },
+  {
+   "id": "mo-ch1-40",
+   "prompt": "Change from $1 for 40¢ = ?¢",
+   "answer": "60",
+   "model": {
+    "kind": "steps",
+    "from": "40¢",
+    "stops": [
+     "$1.00"
+    ]
+   },
+   "hint": "Count up from 40¢: $1.00. That is 60¢.",
+   "group": "change-1"
+  },
+  {
+   "id": "mo-ch1-70",
+   "prompt": "Change from $1 for 70¢ = ?¢",
+   "answer": "30",
+   "model": {
+    "kind": "steps",
+    "from": "70¢",
+    "stops": [
+     "$1.00"
+    ]
+   },
+   "hint": "Count up from 70¢: $1.00. That is 30¢.",
+   "group": "change-1"
+  },
+  {
+   "id": "mo-ch1-90",
+   "prompt": "Change from $1 for 90¢ = ?¢",
+   "answer": "10",
+   "model": {
+    "kind": "steps",
+    "from": "90¢",
+    "stops": [
+     "$1.00"
+    ]
+   },
+   "hint": "Count up from 90¢: $1.00. That is 10¢.",
+   "group": "change-1"
+  },
+  {
+   "id": "mo-add-275-175",
+   "prompt": "$2.75 + $1.75 = $?",
+   "answer": "4.50",
+   "model": {
+    "kind": "steps",
+    "from": "$2.75",
+    "stops": [
+     "$3.75",
+     "$4.50"
+    ]
+   },
+   "hint": "Add the dollars first: $3.75. Then 75¢ more.",
+   "group": "dollars"
+  },
+  {
+   "id": "mo-add-375-275",
+   "prompt": "$3.75 + $2.75 = $?",
+   "answer": "6.50",
+   "model": {
+    "kind": "steps",
+    "from": "$3.75",
+    "stops": [
+     "$5.75",
+     "$6.50"
+    ]
+   },
+   "hint": "Add the dollars first: $5.75. Then 75¢ more.",
+   "group": "dollars"
+  },
+  {
+   "id": "mo-add-325-300",
+   "prompt": "$3.25 + $3.00 = $?",
+   "answer": "6.25",
+   "model": {
+    "kind": "steps",
+    "from": "$3.25",
+    "stops": [
+     "$6.25",
+     "$6.25"
+    ]
+   },
+   "hint": "Add the dollars first: $6.25. Then 0¢ more.",
+   "group": "dollars"
+  },
+  {
+   "id": "mo-add-475-250",
+   "prompt": "$4.75 + $2.50 = $?",
+   "answer": "7.25",
+   "model": {
+    "kind": "steps",
+    "from": "$4.75",
+    "stops": [
+     "$6.75",
+     "$7.25"
+    ]
+   },
+   "hint": "Add the dollars first: $6.75. Then 50¢ more.",
+   "group": "dollars"
+  },
+  {
+   "id": "mo-add-275-275",
+   "prompt": "$2.75 + $2.75 = $?",
+   "answer": "5.50",
+   "model": {
+    "kind": "steps",
+    "from": "$2.75",
+    "stops": [
+     "$4.75",
+     "$5.50"
+    ]
+   },
+   "hint": "Add the dollars first: $4.75. Then 75¢ more.",
+   "group": "dollars"
+  },
+  {
+   "id": "mo-add-475-150",
+   "prompt": "$4.75 + $1.50 = $?",
+   "answer": "6.25",
+   "model": {
+    "kind": "steps",
+    "from": "$4.75",
+    "stops": [
+     "$5.75",
+     "$6.25"
+    ]
+   },
+   "hint": "Add the dollars first: $5.75. Then 50¢ more.",
+   "group": "dollars"
+  },
+  {
+   "id": "mo-add-325-225",
+   "prompt": "$3.25 + $2.25 = $?",
+   "answer": "5.50",
+   "model": {
+    "kind": "steps",
+    "from": "$3.25",
+    "stops": [
+     "$5.25",
+     "$5.50"
+    ]
+   },
+   "hint": "Add the dollars first: $5.25. Then 25¢ more.",
+   "group": "dollars"
+  },
+  {
+   "id": "mo-add-275-250",
+   "prompt": "$2.75 + $2.50 = $?",
+   "answer": "5.25",
+   "model": {
+    "kind": "steps",
+    "from": "$2.75",
+    "stops": [
+     "$4.75",
+     "$5.25"
+    ]
+   },
+   "hint": "Add the dollars first: $4.75. Then 50¢ more.",
+   "group": "dollars"
+  },
+  {
+   "id": "mo-add-375-100",
+   "prompt": "$3.75 + $1.00 = $?",
+   "answer": "4.75",
+   "model": {
+    "kind": "steps",
+    "from": "$3.75",
+    "stops": [
+     "$4.75",
+     "$4.75"
+    ]
+   },
+   "hint": "Add the dollars first: $4.75. Then 0¢ more.",
+   "group": "dollars"
+  },
+  {
+   "id": "mo-add-375-200",
+   "prompt": "$3.75 + $2.00 = $?",
+   "answer": "5.75",
+   "model": {
+    "kind": "steps",
+    "from": "$3.75",
+    "stops": [
+     "$5.75",
+     "$5.75"
+    ]
+   },
+   "hint": "Add the dollars first: $5.75. Then 0¢ more.",
+   "group": "dollars"
+  },
+  {
+   "id": "mo-add-250-125",
+   "prompt": "$2.50 + $1.25 = $?",
+   "answer": "3.75",
+   "model": {
+    "kind": "steps",
+    "from": "$2.50",
+    "stops": [
+     "$3.50",
+     "$3.75"
+    ]
+   },
+   "hint": "Add the dollars first: $3.50. Then 25¢ more.",
+   "group": "dollars"
+  },
+  {
+   "id": "mo-add-150-200",
+   "prompt": "$1.50 + $2.00 = $?",
+   "answer": "3.50",
+   "model": {
+    "kind": "steps",
+    "from": "$1.50",
+    "stops": [
+     "$3.50",
+     "$3.50"
+    ]
+   },
+   "hint": "Add the dollars first: $3.50. Then 0¢ more.",
+   "group": "dollars"
+  },
+  {
+   "id": "mo-ch5-330",
+   "prompt": "Change from $5 for $3.30 = $?",
+   "answer": "1.70",
+   "model": {
+    "kind": "steps",
+    "from": "$3.30",
+    "stops": [
+     "$4.00",
+     "$5.00"
+    ]
+   },
+   "hint": "Count up from $3.30: $4.00, $5.00. That is $1.70.",
+   "group": "change-5"
+  },
+  {
+   "id": "mo-ch5-340",
+   "prompt": "Change from $5 for $3.40 = $?",
+   "answer": "1.60",
+   "model": {
+    "kind": "steps",
+    "from": "$3.40",
+    "stops": [
+     "$4.00",
+     "$5.00"
+    ]
+   },
+   "hint": "Count up from $3.40: $4.00, $5.00. That is $1.60.",
+   "group": "change-5"
+  },
+  {
+   "id": "mo-ch5-150",
+   "prompt": "Change from $5 for $1.50 = $?",
+   "answer": "3.50",
+   "model": {
+    "kind": "steps",
+    "from": "$1.50",
+    "stops": [
+     "$2.00",
+     "$5.00"
+    ]
+   },
+   "hint": "Count up from $1.50: $2.00, $5.00. That is $3.50.",
+   "group": "change-5"
+  },
+  {
+   "id": "mo-ch5-240",
+   "prompt": "Change from $5 for $2.40 = $?",
+   "answer": "2.60",
+   "model": {
+    "kind": "steps",
+    "from": "$2.40",
+    "stops": [
+     "$3.00",
+     "$5.00"
+    ]
+   },
+   "hint": "Count up from $2.40: $3.00, $5.00. That is $2.60.",
+   "group": "change-5"
+  },
+  {
+   "id": "mo-ch5-160",
+   "prompt": "Change from $5 for $1.60 = $?",
+   "answer": "3.40",
+   "model": {
+    "kind": "steps",
+    "from": "$1.60",
+    "stops": [
+     "$2.00",
+     "$5.00"
+    ]
+   },
+   "hint": "Count up from $1.60: $2.00, $5.00. That is $3.40.",
+   "group": "change-5"
+  },
+  {
+   "id": "mo-ch5-410",
+   "prompt": "Change from $5 for $4.10 = $?",
+   "answer": "0.90",
+   "model": {
+    "kind": "steps",
+    "from": "$4.10",
+    "stops": [
+     "$5.00"
+    ]
+   },
+   "hint": "Count up from $4.10: $5.00. That is $0.90.",
+   "group": "change-5"
+  },
+  {
+   "id": "mo-ch5-450",
+   "prompt": "Change from $5 for $4.50 = $?",
+   "answer": "0.50",
+   "model": {
+    "kind": "steps",
+    "from": "$4.50",
+    "stops": [
+     "$5.00"
+    ]
+   },
+   "hint": "Count up from $4.50: $5.00. That is $0.50.",
+   "group": "change-5"
+  },
+  {
+   "id": "mo-ch5-460",
+   "prompt": "Change from $5 for $4.60 = $?",
+   "answer": "0.40",
+   "model": {
+    "kind": "steps",
+    "from": "$4.60",
+    "stops": [
+     "$5.00"
+    ]
+   },
+   "hint": "Count up from $4.60: $5.00. That is $0.40.",
+   "group": "change-5"
+  },
+  {
+   "id": "mo-ch5-170",
+   "prompt": "Change from $5 for $1.70 = $?",
+   "answer": "3.30",
+   "model": {
+    "kind": "steps",
+    "from": "$1.70",
+    "stops": [
+     "$2.00",
+     "$5.00"
+    ]
+   },
+   "hint": "Count up from $1.70: $2.00, $5.00. That is $3.30.",
+   "group": "change-5"
+  },
+  {
+   "id": "mo-ch5-130",
+   "prompt": "Change from $5 for $1.30 = $?",
+   "answer": "3.70",
+   "model": {
+    "kind": "steps",
+    "from": "$1.30",
+    "stops": [
+     "$2.00",
+     "$5.00"
+    ]
+   },
+   "hint": "Count up from $1.30: $2.00, $5.00. That is $3.70.",
+   "group": "change-5"
+  },
+  {
+   "id": "mo-ch5-140",
+   "prompt": "Change from $5 for $1.40 = $?",
+   "answer": "3.60",
+   "model": {
+    "kind": "steps",
+    "from": "$1.40",
+    "stops": [
+     "$2.00",
+     "$5.00"
+    ]
+   },
+   "hint": "Count up from $1.40: $2.00, $5.00. That is $3.60.",
+   "group": "change-5"
+  },
+  {
+   "id": "mo-ch5-250",
+   "prompt": "Change from $5 for $2.50 = $?",
+   "answer": "2.50",
+   "model": {
+    "kind": "steps",
+    "from": "$2.50",
+    "stops": [
+     "$3.00",
+     "$5.00"
+    ]
+   },
+   "hint": "Count up from $2.50: $3.00, $5.00. That is $2.50.",
+   "group": "change-5"
+  }
+ ],
+ "recallMs": 10000
+}

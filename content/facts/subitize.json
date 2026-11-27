@@ -1,0 +1,188 @@
+{
+ "id": "subitize",
+ "title": "How many dots?",
+ "groups": [
+  "to-3",
+  "to-5",
+  "dice-6",
+  "frame-10"
+ ],
+ "items": [
+  {
+   "id": "sub-dice-1",
+   "prompt": "How many?",
+   "answer": "1",
+   "model": {
+    "kind": "dots",
+    "layout": "dice",
+    "n": 1
+   },
+   "group": "to-3"
+  },
+  {
+   "id": "sub-line-1",
+   "prompt": "How many?",
+   "answer": "1",
+   "model": {
+    "kind": "dots",
+    "layout": "line",
+    "n": 1
+   },
+   "group": "to-3"
+  },
+  {
+   "id": "sub-dice-2",
+   "prompt": "How many?",
+   "answer": "2",
+   "model": {
+    "kind": "dots",
+    "layout": "dice",
+    "n": 2
+   },
+   "group": "to-3"
+  },
+  {
+   "id": "sub-line-2",
+   "prompt": "How many?",
+   "answer": "2",
+   "model": {
+    "kind": "dots",
+    "layout": "line",
+    "n": 2
+   },
+   "group": "to-3"
+  },
+  {
+   "id": "sub-dice-3",
+   "prompt": "How many?",
+   "answer": "3",
+   "model": {
+    "kind": "dots",
+    "layout": "dice",
+    "n": 3
+   },
+   "group": "to-3"
+  },
+  {
+   "id": "sub-line-3",
+   "prompt": "How many?",
+   "answer": "3",
+   "model": {
+    "kind": "dots",
+    "layout": "line",
+    "n": 3
+   },
+   "group": "to-3"
+  },
+  {
+   "id": "sub-dice-4",
+   "prompt": "How many?",
+   "answer": "4",
+   "model": {
+    "kind": "dots",
+    "layout": "dice",
+    "n": 4
+   },
+   "group": "to-5"
+  },
+  {
+   "id": "sub-frame-4",
+   "prompt": "How many?",
+   "answer": "4",
+   "model": {
+    "kind": "dots",
+    "layout": "frame",
+    "n": 4
+   },
+   "group": "to-5"
+  },
+  {
+   "id": "sub-dice-5",
+   "prompt": "How many?",
+   "answer": "5",
+   "model": {
+    "kind": "dots",
+    "layout": "dice",
+    "n": 5
+   },
+   "group": "to-5"
+  },
+  {
+   "id": "sub-frame-5",
+   "prompt": "How many?",
+   "answer": "5",
+   "model": {
+    "kind": "dots",
+    "layout": "frame",
+    "n": 5
+   },
+   "group": "to-5"
+  },
+  {
+   "id": "sub-dice-6",
+   "prompt": "How many?",
+   "answer": "6",
+   "model": {
+    "kind": "dots",
+    "layout": "dice",
+    "n": 6
+   },
+   "group": "dice-6"
+  },
+  {
+   "id": "sub-frame-6",
+   "prompt": "How many?",
+   "answer": "6",
+   "model": {
+    "kind": "dots",
+    "layout": "frame",
+    "n": 6
+   },
+   "group": "dice-6"
+  },
+  {
+   "id": "sub-frame-7",
+   "prompt": "How many?",
+   "answer": "7",
+   "model": {
+    "kind": "dots",
+    "layout": "frame",
+    "n": 7
+   },
+   "group": "frame-10"
+  },
+  {
+   "id": "sub-frame-8",
+   "prompt": "How many?",
+   "answer": "8",
+   "model": {
+    "kind": "dots",
+    "layout": "frame",
+    "n": 8
+   },
+   "group": "frame-10"
+  },
+  {
+   "id": "sub-frame-9",
+   "prompt": "How many?",
+   "answer": "9",
+   "model": {
+    "kind": "dots",
+    "layout": "frame",
+    "n": 9
+   },
+   "group": "frame-10"
+  },
+  {
+   "id": "sub-frame-10",
+   "prompt": "How many?",
+   "answer": "10",
+   "model": {
+    "kind": "dots",
+    "layout": "frame",
+    "n": 10
+   },
+   "group": "frame-10"
+  }
+ ]
+}

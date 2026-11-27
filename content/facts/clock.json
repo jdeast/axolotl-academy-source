@@ -1,0 +1,1741 @@
+{
+ "id": "clock",
+ "title": "Telling time",
+ "groups": [
+  "oclock",
+  "half-past",
+  "quarter-past",
+  "quarter-to",
+  "five-minutes"
+ ],
+ "items": [
+  {
+   "id": "c-1-00",
+   "prompt": "What time?",
+   "answer": "1:00",
+   "model": {
+    "kind": "clock",
+    "h": 1,
+    "m": 0
+   },
+   "hint": "The long hand points straight up at 12. The short hand points at 1.",
+   "group": "oclock"
+  },
+  {
+   "id": "c-2-00",
+   "prompt": "What time?",
+   "answer": "2:00",
+   "model": {
+    "kind": "clock",
+    "h": 2,
+    "m": 0
+   },
+   "hint": "The long hand points straight up at 12. The short hand points at 2.",
+   "group": "oclock"
+  },
+  {
+   "id": "c-3-00",
+   "prompt": "What time?",
+   "answer": "3:00",
+   "model": {
+    "kind": "clock",
+    "h": 3,
+    "m": 0
+   },
+   "hint": "The long hand points straight up at 12. The short hand points at 3.",
+   "group": "oclock"
+  },
+  {
+   "id": "c-4-00",
+   "prompt": "What time?",
+   "answer": "4:00",
+   "model": {
+    "kind": "clock",
+    "h": 4,
+    "m": 0
+   },
+   "hint": "The long hand points straight up at 12. The short hand points at 4.",
+   "group": "oclock"
+  },
+  {
+   "id": "c-5-00",
+   "prompt": "What time?",
+   "answer": "5:00",
+   "model": {
+    "kind": "clock",
+    "h": 5,
+    "m": 0
+   },
+   "hint": "The long hand points straight up at 12. The short hand points at 5.",
+   "group": "oclock"
+  },
+  {
+   "id": "c-6-00",
+   "prompt": "What time?",
+   "answer": "6:00",
+   "model": {
+    "kind": "clock",
+    "h": 6,
+    "m": 0
+   },
+   "hint": "The long hand points straight up at 12. The short hand points at 6.",
+   "group": "oclock"
+  },
+  {
+   "id": "c-7-00",
+   "prompt": "What time?",
+   "answer": "7:00",
+   "model": {
+    "kind": "clock",
+    "h": 7,
+    "m": 0
+   },
+   "hint": "The long hand points straight up at 12. The short hand points at 7.",
+   "group": "oclock"
+  },
+  {
+   "id": "c-8-00",
+   "prompt": "What time?",
+   "answer": "8:00",
+   "model": {
+    "kind": "clock",
+    "h": 8,
+    "m": 0
+   },
+   "hint": "The long hand points straight up at 12. The short hand points at 8.",
+   "group": "oclock"
+  },
+  {
+   "id": "c-9-00",
+   "prompt": "What time?",
+   "answer": "9:00",
+   "model": {
+    "kind": "clock",
+    "h": 9,
+    "m": 0
+   },
+   "hint": "The long hand points straight up at 12. The short hand points at 9.",
+   "group": "oclock"
+  },
+  {
+   "id": "c-10-00",
+   "prompt": "What time?",
+   "answer": "10:00",
+   "model": {
+    "kind": "clock",
+    "h": 10,
+    "m": 0
+   },
+   "hint": "The long hand points straight up at 12. The short hand points at 10.",
+   "group": "oclock"
+  },
+  {
+   "id": "c-11-00",
+   "prompt": "What time?",
+   "answer": "11:00",
+   "model": {
+    "kind": "clock",
+    "h": 11,
+    "m": 0
+   },
+   "hint": "The long hand points straight up at 12. The short hand points at 11.",
+   "group": "oclock"
+  },
+  {
+   "id": "c-12-00",
+   "prompt": "What time?",
+   "answer": "12:00",
+   "model": {
+    "kind": "clock",
+    "h": 12,
+    "m": 0
+   },
+   "hint": "The long hand points straight up at 12. The short hand points at 12.",
+   "group": "oclock"
+  },
+  {
+   "id": "c-1-30",
+   "prompt": "What time?",
+   "answer": "1:30",
+   "model": {
+    "kind": "clock",
+    "h": 1,
+    "m": 30
+   },
+   "hint": "The long hand points down at 6: half past. The short hand is halfway past 1.",
+   "group": "half-past"
+  },
+  {
+   "id": "c-2-30",
+   "prompt": "What time?",
+   "answer": "2:30",
+   "model": {
+    "kind": "clock",
+    "h": 2,
+    "m": 30
+   },
+   "hint": "The long hand points down at 6: half past. The short hand is halfway past 2.",
+   "group": "half-past"
+  },
+  {
+   "id": "c-3-30",
+   "prompt": "What time?",
+   "answer": "3:30",
+   "model": {
+    "kind": "clock",
+    "h": 3,
+    "m": 30
+   },
+   "hint": "The long hand points down at 6: half past. The short hand is halfway past 3.",
+   "group": "half-past"
+  },
+  {
+   "id": "c-4-30",
+   "prompt": "What time?",
+   "answer": "4:30",
+   "model": {
+    "kind": "clock",
+    "h": 4,
+    "m": 30
+   },
+   "hint": "The long hand points down at 6: half past. The short hand is halfway past 4.",
+   "group": "half-past"
+  },
+  {
+   "id": "c-5-30",
+   "prompt": "What time?",
+   "answer": "5:30",
+   "model": {
+    "kind": "clock",
+    "h": 5,
+    "m": 30
+   },
+   "hint": "The long hand points down at 6: half past. The short hand is halfway past 5.",
+   "group": "half-past"
+  },
+  {
+   "id": "c-6-30",
+   "prompt": "What time?",
+   "answer": "6:30",
+   "model": {
+    "kind": "clock",
+    "h": 6,
+    "m": 30
+   },
+   "hint": "The long hand points down at 6: half past. The short hand is halfway past 6.",
+   "group": "half-past"
+  },
+  {
+   "id": "c-7-30",
+   "prompt": "What time?",
+   "answer": "7:30",
+   "model": {
+    "kind": "clock",
+    "h": 7,
+    "m": 30
+   },
+   "hint": "The long hand points down at 6: half past. The short hand is halfway past 7.",
+   "group": "half-past"
+  },
+  {
+   "id": "c-8-30",
+   "prompt": "What time?",
+   "answer": "8:30",
+   "model": {
+    "kind": "clock",
+    "h": 8,
+    "m": 30
+   },
+   "hint": "The long hand points down at 6: half past. The short hand is halfway past 8.",
+   "group": "half-past"
+  },
+  {
+   "id": "c-9-30",
+   "prompt": "What time?",
+   "answer": "9:30",
+   "model": {
+    "kind": "clock",
+    "h": 9,
+    "m": 30
+   },
+   "hint": "The long hand points down at 6: half past. The short hand is halfway past 9.",
+   "group": "half-past"
+  },
+  {
+   "id": "c-10-30",
+   "prompt": "What time?",
+   "answer": "10:30",
+   "model": {
+    "kind": "clock",
+    "h": 10,
+    "m": 30
+   },
+   "hint": "The long hand points down at 6: half past. The short hand is halfway past 10.",
+   "group": "half-past"
+  },
+  {
+   "id": "c-11-30",
+   "prompt": "What time?",
+   "answer": "11:30",
+   "model": {
+    "kind": "clock",
+    "h": 11,
+    "m": 30
+   },
+   "hint": "The long hand points down at 6: half past. The short hand is halfway past 11.",
+   "group": "half-past"
+  },
+  {
+   "id": "c-12-30",
+   "prompt": "What time?",
+   "answer": "12:30",
+   "model": {
+    "kind": "clock",
+    "h": 12,
+    "m": 30
+   },
+   "hint": "The long hand points down at 6: half past. The short hand is halfway past 12.",
+   "group": "half-past"
+  },
+  {
+   "id": "c-1-15",
+   "prompt": "What time?",
+   "answer": "1:15",
+   "model": {
+    "kind": "clock",
+    "h": 1,
+    "m": 15
+   },
+   "hint": "The long hand points at 3: a quarter of the way round, 15 minutes past 1.",
+   "group": "quarter-past"
+  },
+  {
+   "id": "c-2-15",
+   "prompt": "What time?",
+   "answer": "2:15",
+   "model": {
+    "kind": "clock",
+    "h": 2,
+    "m": 15
+   },
+   "hint": "The long hand points at 3: a quarter of the way round, 15 minutes past 2.",
+   "group": "quarter-past"
+  },
+  {
+   "id": "c-3-15",
+   "prompt": "What time?",
+   "answer": "3:15",
+   "model": {
+    "kind": "clock",
+    "h": 3,
+    "m": 15
+   },
+   "hint": "The long hand points at 3: a quarter of the way round, 15 minutes past 3.",
+   "group": "quarter-past"
+  },
+  {
+   "id": "c-4-15",
+   "prompt": "What time?",
+   "answer": "4:15",
+   "model": {
+    "kind": "clock",
+    "h": 4,
+    "m": 15
+   },
+   "hint": "The long hand points at 3: a quarter of the way round, 15 minutes past 4.",
+   "group": "quarter-past"
+  },
+  {
+   "id": "c-5-15",
+   "prompt": "What time?",
+   "answer": "5:15",
+   "model": {
+    "kind": "clock",
+    "h": 5,
+    "m": 15
+   },
+   "hint": "The long hand points at 3: a quarter of the way round, 15 minutes past 5.",
+   "group": "quarter-past"
+  },
+  {
+   "id": "c-6-15",
+   "prompt": "What time?",
+   "answer": "6:15",
+   "model": {
+    "kind": "clock",
+    "h": 6,
+    "m": 15
+   },
+   "hint": "The long hand points at 3: a quarter of the way round, 15 minutes past 6.",
+   "group": "quarter-past"
+  },
+  {
+   "id": "c-7-15",
+   "prompt": "What time?",
+   "answer": "7:15",
+   "model": {
+    "kind": "clock",
+    "h": 7,
+    "m": 15
+   },
+   "hint": "The long hand points at 3: a quarter of the way round, 15 minutes past 7.",
+   "group": "quarter-past"
+  },
+  {
+   "id": "c-8-15",
+   "prompt": "What time?",
+   "answer": "8:15",
+   "model": {
+    "kind": "clock",
+    "h": 8,
+    "m": 15
+   },
+   "hint": "The long hand points at 3: a quarter of the way round, 15 minutes past 8.",
+   "group": "quarter-past"
+  },
+  {
+   "id": "c-9-15",
+   "prompt": "What time?",
+   "answer": "9:15",
+   "model": {
+    "kind": "clock",
+    "h": 9,
+    "m": 15
+   },
+   "hint": "The long hand points at 3: a quarter of the way round, 15 minutes past 9.",
+   "group": "quarter-past"
+  },
+  {
+   "id": "c-10-15",
+   "prompt": "What time?",
+   "answer": "10:15",
+   "model": {
+    "kind": "clock",
+    "h": 10,
+    "m": 15
+   },
+   "hint": "The long hand points at 3: a quarter of the way round, 15 minutes past 10.",
+   "group": "quarter-past"
+  },
+  {
+   "id": "c-11-15",
+   "prompt": "What time?",
+   "answer": "11:15",
+   "model": {
+    "kind": "clock",
+    "h": 11,
+    "m": 15
+   },
+   "hint": "The long hand points at 3: a quarter of the way round, 15 minutes past 11.",
+   "group": "quarter-past"
+  },
+  {
+   "id": "c-12-15",
+   "prompt": "What time?",
+   "answer": "12:15",
+   "model": {
+    "kind": "clock",
+    "h": 12,
+    "m": 15
+   },
+   "hint": "The long hand points at 3: a quarter of the way round, 15 minutes past 12.",
+   "group": "quarter-past"
+  },
+  {
+   "id": "c-1-45",
+   "prompt": "What time?",
+   "answer": "1:45",
+   "model": {
+    "kind": "clock",
+    "h": 1,
+    "m": 45
+   },
+   "hint": "The long hand points at 9: 45 minutes past 1, a quarter to 2.",
+   "group": "quarter-to"
+  },
+  {
+   "id": "c-2-45",
+   "prompt": "What time?",
+   "answer": "2:45",
+   "model": {
+    "kind": "clock",
+    "h": 2,
+    "m": 45
+   },
+   "hint": "The long hand points at 9: 45 minutes past 2, a quarter to 3.",
+   "group": "quarter-to"
+  },
+  {
+   "id": "c-3-45",
+   "prompt": "What time?",
+   "answer": "3:45",
+   "model": {
+    "kind": "clock",
+    "h": 3,
+    "m": 45
+   },
+   "hint": "The long hand points at 9: 45 minutes past 3, a quarter to 4.",
+   "group": "quarter-to"
+  },
+  {
+   "id": "c-4-45",
+   "prompt": "What time?",
+   "answer": "4:45",
+   "model": {
+    "kind": "clock",
+    "h": 4,
+    "m": 45
+   },
+   "hint": "The long hand points at 9: 45 minutes past 4, a quarter to 5.",
+   "group": "quarter-to"
+  },
+  {
+   "id": "c-5-45",
+   "prompt": "What time?",
+   "answer": "5:45",
+   "model": {
+    "kind": "clock",
+    "h": 5,
+    "m": 45
+   },
+   "hint": "The long hand points at 9: 45 minutes past 5, a quarter to 6.",
+   "group": "quarter-to"
+  },
+  {
+   "id": "c-6-45",
+   "prompt": "What time?",
+   "answer": "6:45",
+   "model": {
+    "kind": "clock",
+    "h": 6,
+    "m": 45
+   },
+   "hint": "The long hand points at 9: 45 minutes past 6, a quarter to 7.",
+   "group": "quarter-to"
+  },
+  {
+   "id": "c-7-45",
+   "prompt": "What time?",
+   "answer": "7:45",
+   "model": {
+    "kind": "clock",
+    "h": 7,
+    "m": 45
+   },
+   "hint": "The long hand points at 9: 45 minutes past 7, a quarter to 8.",
+   "group": "quarter-to"
+  },
+  {
+   "id": "c-8-45",
+   "prompt": "What time?",
+   "answer": "8:45",
+   "model": {
+    "kind": "clock",
+    "h": 8,
+    "m": 45
+   },
+   "hint": "The long hand points at 9: 45 minutes past 8, a quarter to 9.",
+   "group": "quarter-to"
+  },
+  {
+   "id": "c-9-45",
+   "prompt": "What time?",
+   "answer": "9:45",
+   "model": {
+    "kind": "clock",
+    "h": 9,
+    "m": 45
+   },
+   "hint": "The long hand points at 9: 45 minutes past 9, a quarter to 10.",
+   "group": "quarter-to"
+  },
+  {
+   "id": "c-10-45",
+   "prompt": "What time?",
+   "answer": "10:45",
+   "model": {
+    "kind": "clock",
+    "h": 10,
+    "m": 45
+   },
+   "hint": "The long hand points at 9: 45 minutes past 10, a quarter to 11.",
+   "group": "quarter-to"
+  },
+  {
+   "id": "c-11-45",
+   "prompt": "What time?",
+   "answer": "11:45",
+   "model": {
+    "kind": "clock",
+    "h": 11,
+    "m": 45
+   },
+   "hint": "The long hand points at 9: 45 minutes past 11, a quarter to 12.",
+   "group": "quarter-to"
+  },
+  {
+   "id": "c-12-45",
+   "prompt": "What time?",
+   "answer": "12:45",
+   "model": {
+    "kind": "clock",
+    "h": 12,
+    "m": 45
+   },
+   "hint": "The long hand points at 9: 45 minutes past 12, a quarter to 1.",
+   "group": "quarter-to"
+  },
+  {
+   "id": "c-1-05",
+   "prompt": "What time?",
+   "answer": "1:05",
+   "model": {
+    "kind": "clock",
+    "h": 1,
+    "m": 5
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 5. The short hand has just passed 1.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-2-05",
+   "prompt": "What time?",
+   "answer": "2:05",
+   "model": {
+    "kind": "clock",
+    "h": 2,
+    "m": 5
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 5. The short hand has just passed 2.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-3-05",
+   "prompt": "What time?",
+   "answer": "3:05",
+   "model": {
+    "kind": "clock",
+    "h": 3,
+    "m": 5
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 5. The short hand has just passed 3.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-4-05",
+   "prompt": "What time?",
+   "answer": "4:05",
+   "model": {
+    "kind": "clock",
+    "h": 4,
+    "m": 5
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 5. The short hand has just passed 4.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-5-05",
+   "prompt": "What time?",
+   "answer": "5:05",
+   "model": {
+    "kind": "clock",
+    "h": 5,
+    "m": 5
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 5. The short hand has just passed 5.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-6-05",
+   "prompt": "What time?",
+   "answer": "6:05",
+   "model": {
+    "kind": "clock",
+    "h": 6,
+    "m": 5
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 5. The short hand has just passed 6.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-7-05",
+   "prompt": "What time?",
+   "answer": "7:05",
+   "model": {
+    "kind": "clock",
+    "h": 7,
+    "m": 5
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 5. The short hand has just passed 7.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-8-05",
+   "prompt": "What time?",
+   "answer": "8:05",
+   "model": {
+    "kind": "clock",
+    "h": 8,
+    "m": 5
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 5. The short hand has just passed 8.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-9-05",
+   "prompt": "What time?",
+   "answer": "9:05",
+   "model": {
+    "kind": "clock",
+    "h": 9,
+    "m": 5
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 5. The short hand has just passed 9.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-10-05",
+   "prompt": "What time?",
+   "answer": "10:05",
+   "model": {
+    "kind": "clock",
+    "h": 10,
+    "m": 5
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 5. The short hand has just passed 10.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-11-05",
+   "prompt": "What time?",
+   "answer": "11:05",
+   "model": {
+    "kind": "clock",
+    "h": 11,
+    "m": 5
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 5. The short hand has just passed 11.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-12-05",
+   "prompt": "What time?",
+   "answer": "12:05",
+   "model": {
+    "kind": "clock",
+    "h": 12,
+    "m": 5
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 5. The short hand has just passed 12.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-1-10",
+   "prompt": "What time?",
+   "answer": "1:10",
+   "model": {
+    "kind": "clock",
+    "h": 1,
+    "m": 10
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 10. The short hand has just passed 1.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-2-10",
+   "prompt": "What time?",
+   "answer": "2:10",
+   "model": {
+    "kind": "clock",
+    "h": 2,
+    "m": 10
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 10. The short hand has just passed 2.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-3-10",
+   "prompt": "What time?",
+   "answer": "3:10",
+   "model": {
+    "kind": "clock",
+    "h": 3,
+    "m": 10
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 10. The short hand has just passed 3.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-4-10",
+   "prompt": "What time?",
+   "answer": "4:10",
+   "model": {
+    "kind": "clock",
+    "h": 4,
+    "m": 10
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 10. The short hand has just passed 4.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-5-10",
+   "prompt": "What time?",
+   "answer": "5:10",
+   "model": {
+    "kind": "clock",
+    "h": 5,
+    "m": 10
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 10. The short hand has just passed 5.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-6-10",
+   "prompt": "What time?",
+   "answer": "6:10",
+   "model": {
+    "kind": "clock",
+    "h": 6,
+    "m": 10
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 10. The short hand has just passed 6.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-7-10",
+   "prompt": "What time?",
+   "answer": "7:10",
+   "model": {
+    "kind": "clock",
+    "h": 7,
+    "m": 10
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 10. The short hand has just passed 7.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-8-10",
+   "prompt": "What time?",
+   "answer": "8:10",
+   "model": {
+    "kind": "clock",
+    "h": 8,
+    "m": 10
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 10. The short hand has just passed 8.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-9-10",
+   "prompt": "What time?",
+   "answer": "9:10",
+   "model": {
+    "kind": "clock",
+    "h": 9,
+    "m": 10
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 10. The short hand has just passed 9.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-10-10",
+   "prompt": "What time?",
+   "answer": "10:10",
+   "model": {
+    "kind": "clock",
+    "h": 10,
+    "m": 10
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 10. The short hand has just passed 10.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-11-10",
+   "prompt": "What time?",
+   "answer": "11:10",
+   "model": {
+    "kind": "clock",
+    "h": 11,
+    "m": 10
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 10. The short hand has just passed 11.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-12-10",
+   "prompt": "What time?",
+   "answer": "12:10",
+   "model": {
+    "kind": "clock",
+    "h": 12,
+    "m": 10
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 10. The short hand has just passed 12.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-1-20",
+   "prompt": "What time?",
+   "answer": "1:20",
+   "model": {
+    "kind": "clock",
+    "h": 1,
+    "m": 20
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 20. The short hand has just passed 1.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-2-20",
+   "prompt": "What time?",
+   "answer": "2:20",
+   "model": {
+    "kind": "clock",
+    "h": 2,
+    "m": 20
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 20. The short hand has just passed 2.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-3-20",
+   "prompt": "What time?",
+   "answer": "3:20",
+   "model": {
+    "kind": "clock",
+    "h": 3,
+    "m": 20
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 20. The short hand has just passed 3.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-4-20",
+   "prompt": "What time?",
+   "answer": "4:20",
+   "model": {
+    "kind": "clock",
+    "h": 4,
+    "m": 20
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 20. The short hand has just passed 4.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-5-20",
+   "prompt": "What time?",
+   "answer": "5:20",
+   "model": {
+    "kind": "clock",
+    "h": 5,
+    "m": 20
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 20. The short hand has just passed 5.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-6-20",
+   "prompt": "What time?",
+   "answer": "6:20",
+   "model": {
+    "kind": "clock",
+    "h": 6,
+    "m": 20
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 20. The short hand has just passed 6.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-7-20",
+   "prompt": "What time?",
+   "answer": "7:20",
+   "model": {
+    "kind": "clock",
+    "h": 7,
+    "m": 20
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 20. The short hand has just passed 7.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-8-20",
+   "prompt": "What time?",
+   "answer": "8:20",
+   "model": {
+    "kind": "clock",
+    "h": 8,
+    "m": 20
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 20. The short hand has just passed 8.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-9-20",
+   "prompt": "What time?",
+   "answer": "9:20",
+   "model": {
+    "kind": "clock",
+    "h": 9,
+    "m": 20
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 20. The short hand has just passed 9.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-10-20",
+   "prompt": "What time?",
+   "answer": "10:20",
+   "model": {
+    "kind": "clock",
+    "h": 10,
+    "m": 20
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 20. The short hand has just passed 10.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-11-20",
+   "prompt": "What time?",
+   "answer": "11:20",
+   "model": {
+    "kind": "clock",
+    "h": 11,
+    "m": 20
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 20. The short hand has just passed 11.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-12-20",
+   "prompt": "What time?",
+   "answer": "12:20",
+   "model": {
+    "kind": "clock",
+    "h": 12,
+    "m": 20
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 20. The short hand has just passed 12.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-1-25",
+   "prompt": "What time?",
+   "answer": "1:25",
+   "model": {
+    "kind": "clock",
+    "h": 1,
+    "m": 25
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 25. The short hand has just passed 1.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-2-25",
+   "prompt": "What time?",
+   "answer": "2:25",
+   "model": {
+    "kind": "clock",
+    "h": 2,
+    "m": 25
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 25. The short hand has just passed 2.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-3-25",
+   "prompt": "What time?",
+   "answer": "3:25",
+   "model": {
+    "kind": "clock",
+    "h": 3,
+    "m": 25
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 25. The short hand has just passed 3.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-4-25",
+   "prompt": "What time?",
+   "answer": "4:25",
+   "model": {
+    "kind": "clock",
+    "h": 4,
+    "m": 25
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 25. The short hand has just passed 4.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-5-25",
+   "prompt": "What time?",
+   "answer": "5:25",
+   "model": {
+    "kind": "clock",
+    "h": 5,
+    "m": 25
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 25. The short hand has just passed 5.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-6-25",
+   "prompt": "What time?",
+   "answer": "6:25",
+   "model": {
+    "kind": "clock",
+    "h": 6,
+    "m": 25
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 25. The short hand has just passed 6.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-7-25",
+   "prompt": "What time?",
+   "answer": "7:25",
+   "model": {
+    "kind": "clock",
+    "h": 7,
+    "m": 25
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 25. The short hand has just passed 7.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-8-25",
+   "prompt": "What time?",
+   "answer": "8:25",
+   "model": {
+    "kind": "clock",
+    "h": 8,
+    "m": 25
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 25. The short hand has just passed 8.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-9-25",
+   "prompt": "What time?",
+   "answer": "9:25",
+   "model": {
+    "kind": "clock",
+    "h": 9,
+    "m": 25
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 25. The short hand has just passed 9.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-10-25",
+   "prompt": "What time?",
+   "answer": "10:25",
+   "model": {
+    "kind": "clock",
+    "h": 10,
+    "m": 25
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 25. The short hand has just passed 10.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-11-25",
+   "prompt": "What time?",
+   "answer": "11:25",
+   "model": {
+    "kind": "clock",
+    "h": 11,
+    "m": 25
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 25. The short hand has just passed 11.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-12-25",
+   "prompt": "What time?",
+   "answer": "12:25",
+   "model": {
+    "kind": "clock",
+    "h": 12,
+    "m": 25
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 25. The short hand has just passed 12.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-1-35",
+   "prompt": "What time?",
+   "answer": "1:35",
+   "model": {
+    "kind": "clock",
+    "h": 1,
+    "m": 35
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 35. The short hand has just passed 1.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-2-35",
+   "prompt": "What time?",
+   "answer": "2:35",
+   "model": {
+    "kind": "clock",
+    "h": 2,
+    "m": 35
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 35. The short hand has just passed 2.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-3-35",
+   "prompt": "What time?",
+   "answer": "3:35",
+   "model": {
+    "kind": "clock",
+    "h": 3,
+    "m": 35
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 35. The short hand has just passed 3.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-4-35",
+   "prompt": "What time?",
+   "answer": "4:35",
+   "model": {
+    "kind": "clock",
+    "h": 4,
+    "m": 35
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 35. The short hand has just passed 4.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-5-35",
+   "prompt": "What time?",
+   "answer": "5:35",
+   "model": {
+    "kind": "clock",
+    "h": 5,
+    "m": 35
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 35. The short hand has just passed 5.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-6-35",
+   "prompt": "What time?",
+   "answer": "6:35",
+   "model": {
+    "kind": "clock",
+    "h": 6,
+    "m": 35
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 35. The short hand has just passed 6.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-7-35",
+   "prompt": "What time?",
+   "answer": "7:35",
+   "model": {
+    "kind": "clock",
+    "h": 7,
+    "m": 35
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 35. The short hand has just passed 7.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-8-35",
+   "prompt": "What time?",
+   "answer": "8:35",
+   "model": {
+    "kind": "clock",
+    "h": 8,
+    "m": 35
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 35. The short hand has just passed 8.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-9-35",
+   "prompt": "What time?",
+   "answer": "9:35",
+   "model": {
+    "kind": "clock",
+    "h": 9,
+    "m": 35
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 35. The short hand has just passed 9.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-10-35",
+   "prompt": "What time?",
+   "answer": "10:35",
+   "model": {
+    "kind": "clock",
+    "h": 10,
+    "m": 35
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 35. The short hand has just passed 10.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-11-35",
+   "prompt": "What time?",
+   "answer": "11:35",
+   "model": {
+    "kind": "clock",
+    "h": 11,
+    "m": 35
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 35. The short hand has just passed 11.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-12-35",
+   "prompt": "What time?",
+   "answer": "12:35",
+   "model": {
+    "kind": "clock",
+    "h": 12,
+    "m": 35
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 35. The short hand has just passed 12.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-1-40",
+   "prompt": "What time?",
+   "answer": "1:40",
+   "model": {
+    "kind": "clock",
+    "h": 1,
+    "m": 40
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 40. The short hand has just passed 1.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-2-40",
+   "prompt": "What time?",
+   "answer": "2:40",
+   "model": {
+    "kind": "clock",
+    "h": 2,
+    "m": 40
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 40. The short hand has just passed 2.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-3-40",
+   "prompt": "What time?",
+   "answer": "3:40",
+   "model": {
+    "kind": "clock",
+    "h": 3,
+    "m": 40
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 40. The short hand has just passed 3.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-4-40",
+   "prompt": "What time?",
+   "answer": "4:40",
+   "model": {
+    "kind": "clock",
+    "h": 4,
+    "m": 40
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 40. The short hand has just passed 4.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-5-40",
+   "prompt": "What time?",
+   "answer": "5:40",
+   "model": {
+    "kind": "clock",
+    "h": 5,
+    "m": 40
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 40. The short hand has just passed 5.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-6-40",
+   "prompt": "What time?",
+   "answer": "6:40",
+   "model": {
+    "kind": "clock",
+    "h": 6,
+    "m": 40
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 40. The short hand has just passed 6.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-7-40",
+   "prompt": "What time?",
+   "answer": "7:40",
+   "model": {
+    "kind": "clock",
+    "h": 7,
+    "m": 40
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 40. The short hand has just passed 7.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-8-40",
+   "prompt": "What time?",
+   "answer": "8:40",
+   "model": {
+    "kind": "clock",
+    "h": 8,
+    "m": 40
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 40. The short hand has just passed 8.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-9-40",
+   "prompt": "What time?",
+   "answer": "9:40",
+   "model": {
+    "kind": "clock",
+    "h": 9,
+    "m": 40
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 40. The short hand has just passed 9.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-10-40",
+   "prompt": "What time?",
+   "answer": "10:40",
+   "model": {
+    "kind": "clock",
+    "h": 10,
+    "m": 40
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 40. The short hand has just passed 10.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-11-40",
+   "prompt": "What time?",
+   "answer": "11:40",
+   "model": {
+    "kind": "clock",
+    "h": 11,
+    "m": 40
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 40. The short hand has just passed 11.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-12-40",
+   "prompt": "What time?",
+   "answer": "12:40",
+   "model": {
+    "kind": "clock",
+    "h": 12,
+    "m": 40
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 40. The short hand has just passed 12.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-1-50",
+   "prompt": "What time?",
+   "answer": "1:50",
+   "model": {
+    "kind": "clock",
+    "h": 1,
+    "m": 50
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 50. The short hand has just passed 1.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-2-50",
+   "prompt": "What time?",
+   "answer": "2:50",
+   "model": {
+    "kind": "clock",
+    "h": 2,
+    "m": 50
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 50. The short hand has just passed 2.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-3-50",
+   "prompt": "What time?",
+   "answer": "3:50",
+   "model": {
+    "kind": "clock",
+    "h": 3,
+    "m": 50
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 50. The short hand has just passed 3.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-4-50",
+   "prompt": "What time?",
+   "answer": "4:50",
+   "model": {
+    "kind": "clock",
+    "h": 4,
+    "m": 50
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 50. The short hand has just passed 4.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-5-50",
+   "prompt": "What time?",
+   "answer": "5:50",
+   "model": {
+    "kind": "clock",
+    "h": 5,
+    "m": 50
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 50. The short hand has just passed 5.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-6-50",
+   "prompt": "What time?",
+   "answer": "6:50",
+   "model": {
+    "kind": "clock",
+    "h": 6,
+    "m": 50
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 50. The short hand has just passed 6.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-7-50",
+   "prompt": "What time?",
+   "answer": "7:50",
+   "model": {
+    "kind": "clock",
+    "h": 7,
+    "m": 50
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 50. The short hand has just passed 7.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-8-50",
+   "prompt": "What time?",
+   "answer": "8:50",
+   "model": {
+    "kind": "clock",
+    "h": 8,
+    "m": 50
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 50. The short hand has just passed 8.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-9-50",
+   "prompt": "What time?",
+   "answer": "9:50",
+   "model": {
+    "kind": "clock",
+    "h": 9,
+    "m": 50
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 50. The short hand has just passed 9.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-10-50",
+   "prompt": "What time?",
+   "answer": "10:50",
+   "model": {
+    "kind": "clock",
+    "h": 10,
+    "m": 50
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 50. The short hand has just passed 10.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-11-50",
+   "prompt": "What time?",
+   "answer": "11:50",
+   "model": {
+    "kind": "clock",
+    "h": 11,
+    "m": 50
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 50. The short hand has just passed 11.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-12-50",
+   "prompt": "What time?",
+   "answer": "12:50",
+   "model": {
+    "kind": "clock",
+    "h": 12,
+    "m": 50
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 50. The short hand has just passed 12.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-1-55",
+   "prompt": "What time?",
+   "answer": "1:55",
+   "model": {
+    "kind": "clock",
+    "h": 1,
+    "m": 55
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 55. The short hand has just passed 1.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-2-55",
+   "prompt": "What time?",
+   "answer": "2:55",
+   "model": {
+    "kind": "clock",
+    "h": 2,
+    "m": 55
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 55. The short hand has just passed 2.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-3-55",
+   "prompt": "What time?",
+   "answer": "3:55",
+   "model": {
+    "kind": "clock",
+    "h": 3,
+    "m": 55
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 55. The short hand has just passed 3.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-4-55",
+   "prompt": "What time?",
+   "answer": "4:55",
+   "model": {
+    "kind": "clock",
+    "h": 4,
+    "m": 55
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 55. The short hand has just passed 4.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-5-55",
+   "prompt": "What time?",
+   "answer": "5:55",
+   "model": {
+    "kind": "clock",
+    "h": 5,
+    "m": 55
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 55. The short hand has just passed 5.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-6-55",
+   "prompt": "What time?",
+   "answer": "6:55",
+   "model": {
+    "kind": "clock",
+    "h": 6,
+    "m": 55
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 55. The short hand has just passed 6.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-7-55",
+   "prompt": "What time?",
+   "answer": "7:55",
+   "model": {
+    "kind": "clock",
+    "h": 7,
+    "m": 55
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 55. The short hand has just passed 7.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-8-55",
+   "prompt": "What time?",
+   "answer": "8:55",
+   "model": {
+    "kind": "clock",
+    "h": 8,
+    "m": 55
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 55. The short hand has just passed 8.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-9-55",
+   "prompt": "What time?",
+   "answer": "9:55",
+   "model": {
+    "kind": "clock",
+    "h": 9,
+    "m": 55
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 55. The short hand has just passed 9.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-10-55",
+   "prompt": "What time?",
+   "answer": "10:55",
+   "model": {
+    "kind": "clock",
+    "h": 10,
+    "m": 55
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 55. The short hand has just passed 10.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-11-55",
+   "prompt": "What time?",
+   "answer": "11:55",
+   "model": {
+    "kind": "clock",
+    "h": 11,
+    "m": 55
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 55. The short hand has just passed 11.",
+   "group": "five-minutes"
+  },
+  {
+   "id": "c-12-55",
+   "prompt": "What time?",
+   "answer": "12:55",
+   "model": {
+    "kind": "clock",
+    "h": 12,
+    "m": 55
+   },
+   "hint": "Count by fives from 12 to where the long hand points: 55. The short hand has just passed 12.",
+   "group": "five-minutes"
+  }
+ ]
+}

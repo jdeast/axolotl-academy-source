@@ -1,0 +1,52 @@
+{
+  "id": "decodable-10-pip-and-the-pup",
+  "title": "Pip and the Pup",
+  "author": "Axolotl Academy",
+  "level": 1,
+  "license": "CC0-1.0",
+  "attribution": "Written and drawn for Axolotl Academy",
+  "sourceUrl": "https://github.com/jdeast/axolotl-academy-source",
+  "format": "picture",
+  "pages": [
+    {
+      "text": "Pip is in the sun.",
+      "image": "page-01.svg"
+    },
+    {
+      "text": "Pip has a big pup.",
+      "image": "page-02.svg"
+    },
+    {
+      "text": "The pup can run. Pip can run.",
+      "image": "page-03.svg"
+    },
+    {
+      "text": "Pip and the pup run up and up.",
+      "image": "page-04.svg"
+    },
+    {
+      "text": "Go, Pip, go!",
+      "image": "page-05.svg"
+    },
+    {
+      "text": "Go, pup, go!",
+      "image": "page-06.svg"
+    },
+    {
+      "text": "Pip and the pup get to the top.",
+      "image": "page-07.svg"
+    },
+    {
+      "text": "Pip and the pup nap in the sun.",
+      "image": "page-08.svg"
+    }
+  ],
+  "decodable": {
+    "group": "eurhb",
+    "tricky": [
+      "the",
+      "go",
+      "to"
+    ]
+  }
+}

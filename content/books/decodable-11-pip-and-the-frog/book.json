@@ -1,0 +1,53 @@
+{
+  "id": "decodable-11-pip-and-the-frog",
+  "title": "Pip and the Frog",
+  "author": "Axolotl Academy",
+  "level": 1,
+  "license": "CC0-1.0",
+  "attribution": "Written and drawn for Axolotl Academy",
+  "sourceUrl": "https://github.com/jdeast/axolotl-academy-source",
+  "format": "picture",
+  "pages": [
+    {
+      "text": "Pip is at the pond. Pip sits on a log.",
+      "image": "page-01.svg"
+    },
+    {
+      "text": "A frog sits on the log.",
+      "image": "page-02.svg"
+    },
+    {
+      "text": "The frog can hop. Hop, hop, hop!",
+      "image": "page-03.svg"
+    },
+    {
+      "text": "Pip hops on the log to the frog.",
+      "image": "page-04.svg"
+    },
+    {
+      "text": "Pip and the frog jump in! Plop!",
+      "image": "page-05.svg"
+    },
+    {
+      "text": "Pip is wet. The frog is wet.",
+      "image": "page-06.svg"
+    },
+    {
+      "text": "It is fun to be wet!",
+      "image": "page-07.svg"
+    },
+    {
+      "text": "Pip and the frog grin on the log. It was fun!",
+      "image": "page-08.svg"
+    }
+  ],
+  "decodable": {
+    "group": "fljvw",
+    "tricky": [
+      "the",
+      "to",
+      "be",
+      "was"
+    ]
+  }
+}

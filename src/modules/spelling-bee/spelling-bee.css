@@ -1,0 +1,152 @@
+.sb {
+  color: var(--ink-on-bg);
+}
+
+.sb-start {
+  align-items: center;
+  gap: 18px;
+}
+
+.sb-hero {
+  font-size: 7rem;
+  line-height: 1;
+  margin-top: 4vh;
+}
+
+.sb-known {
+  font-size: 1.3rem;
+}
+
+.sb-go {
+  font-size: 1.6rem;
+  padding: 0 40px;
+}
+
+.sb-summary {
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+.sb-row {
+  display: flex;
+  gap: 12px;
+}
+
+.sb-run {
+  gap: 14px;
+}
+
+.sb-count {
+  margin-left: auto;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.sb-card {
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  width: min(100%, 860px);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.sb-sentence {
+  font-size: clamp(1.3rem, 3.4vw, 2rem);
+  line-height: 1.4;
+  margin: 0;
+  text-align: center;
+}
+
+.sb-gap {
+  display: inline-block;
+  min-width: 3ch;
+  padding: 0 8px;
+  border-bottom: 3px solid var(--bg-2);
+  color: var(--bg-2);
+  font-weight: 800;
+}
+
+.sb-card.show .sb-gap {
+  color: #1e88e5;
+}
+
+.sb-marked {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.sb-marked .ok {
+  color: #2e7d32;
+}
+
+.sb-marked .fix {
+  color: #e53935;
+  text-decoration: underline;
+}
+
+.sb-entry {
+  min-height: 3.4rem;
+  min-width: 60%;
+  font-size: 2.6rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-align: center;
+  border-bottom: 4px solid var(--bg-2);
+}
+
+.sb-entry.ok {
+  color: #2e7d32;
+}
+
+.sb-keys {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: min(100%, 900px);
+  margin: 0 auto;
+}
+
+.sb-keyrow {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+
+.sb-keyrow button {
+  flex: 1 1 0;
+  max-width: 84px;
+  min-height: clamp(60px, 8vh, 96px);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 1.7rem;
+  font-weight: 700;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.18);
+  touch-action: manipulation;
+}
+
+.sb-keyrow button:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.18);
+}
+
+.sb-keyrow button.aux {
+  max-width: 160px;
+  background: #c7d2dd;
+}
+
+.sb-keyrow button.go {
+  max-width: 260px;
+  background: var(--accent);
+}
+
+.sb-keyrow button:disabled {
+  opacity: 0.5;
+}

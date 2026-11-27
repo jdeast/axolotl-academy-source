@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" data-title="Cat Face" data-level="easy">
+  <g id="step-1">
+    <path d="M45 110a55 55 0 1 0 110 0a55 55 0 1 0 -110 0"/>
+  </g>
+  <g id="step-2">
+    <path d="M58 75L62 30L92 58"/>
+    <path d="M142 75L138 30L108 58"/>
+  </g>
+  <g id="step-3">
+    <path d="M73 100a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"/>
+    <path d="M113 100a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"/>
+  </g>
+  <g id="step-4">
+    <path d="M95 120l5 6l5-6Z"/>
+    <path d="M100 126q-10 12-22 4M100 126q10 12 22 4"/>
+    <path d="M60 120h-30M60 128l-28 8M140 120h30M140 128l28 8"/>
+  </g>
+</svg>

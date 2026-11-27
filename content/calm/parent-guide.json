@@ -1,0 +1,51 @@
+{
+  "cards": [
+    {
+      "id": "reef",
+      "icon": "🪸",
+      "title": "The brave reef",
+      "body": [
+        "Facing a fear in small steps is the part of anxiety treatment with the most evidence behind it. The brave reef is a place to plan and celebrate those steps; the steps themselves happen in real life.",
+        "Pick one goal together, something your child wants to be able to do. Then list 4 to 8 smaller steps toward it, from \"I could almost do that now\" to the goal itself. Let your child rate each step on the wave thermometer; the reef puts the smallest first.",
+        "Do one step at a time, more than once if it helps. Move up when your child is ready, which you decide together, not when the fear has gone. Every try earns a star, however scared she felt."
+      ]
+    },
+    {
+      "id": "sentence",
+      "icon": "💬",
+      "title": "One sentence that helps",
+      "body": [
+        "When your child is worried, say what you see, then say you believe in her: \"This is hard for you, and I know you can do it.\"",
+        "The first half shows you understand. The second half shows confidence instead of rescue. Try it word for word at first; it gets natural quickly."
+      ]
+    },
+    {
+      "id": "accommodation",
+      "icon": "🪜",
+      "title": "Stepping back, gradually",
+      "body": [
+        "Parents naturally protect a worried child: answering the same question again and again, staying until she falls asleep, skipping places that scare her. These are called accommodations. They calm things today and keep the fear going.",
+        "Pick one accommodation and shrink it in a small, announced step (\"I'll answer once, then we'll move on\"). Say it with the sentence from the last card. Expect some protest at first; that is the fear testing the new rule, not a sign it is not working."
+      ]
+    },
+    {
+      "id": "praise",
+      "icon": "⭐",
+      "title": "Praise the trying",
+      "body": [
+        "Praise the attempt, not how calm she was: \"You walked up to the dog even though your heart was pounding.\" A try that felt scary is a big win.",
+        "That is why the reef gives a star for every try and never takes one away, and why pearls come only for the first try of each step: the paid reward fades while your praise and the real-world gain take over."
+      ]
+    },
+    {
+      "id": "calm-times",
+      "icon": "🫧",
+      "title": "Practise calm at calm times",
+      "body": [
+        "Breathing with Pip and the other calm activities work best when practised while your child is already calm, so they are familiar when she needs them.",
+        "Use them to help the body before a brave step, never instead of one: \"Let's do three slow breaths, then try the step.\" Calming is support for the brave thing, not a way to make the fear disappear first."
+      ]
+    }
+  ],
+  "notTreatment": "Calm Cove is a practice space, not treatment. Talk to a pediatrician when worries get in the way of school, sleep, friends, or family life; last for weeks; lead to more and more avoiding; or come with frequent stomach aches or headaches that have no medical cause. Any talk of self-harm: seek help the same day. The US Preventive Services Task Force recommends anxiety screening from age 8 (2022). The treatment to ask about for a child under 12 is CBT, and parent-led versions work."
+}
