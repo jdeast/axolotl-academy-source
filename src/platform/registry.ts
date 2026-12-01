@@ -103,4 +103,13 @@ export const modules: ModuleManifest[] = [
     minAge: 3,
     load: () => import('../modules/puzzle-pool/PuzzlePool'),
   },
+  {
+    id: 'pond-paint',
+    arcade: true,
+    title: 'Pond Paint',
+    icon: '🖌️',
+    category: 'play',
+    minAge: 5,
+    load: () => import('../modules/pond-paint/PondPaint'),
+  },
 ];

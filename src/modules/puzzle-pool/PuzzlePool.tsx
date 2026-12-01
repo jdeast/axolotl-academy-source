@@ -151,6 +151,7 @@ function Picker({
   onPick: (picture: string) => void;
 }) {
   const file = useRef<HTMLInputElement>(null);
+  const camera = useRef<HTMLInputElement>(null);
   const [busy, setBusy] = useState(false);
   const [failed, setFailed] = useState(false);
   const photoUrls = usePhotoUrls(ctx, current?.picture.startsWith('photo:') ? [...photos, current.picture] : photos);
@@ -197,22 +198,30 @@ function Picker({
             <span className="pp-badge">▶</span>
           </button>
         )}
-        <button type="button" className="pp-tile pp-camera" aria-label="Use a photo" disabled={busy} onClick={() => file.current?.click()}>
+        <button type="button" className="pp-tile pp-camera" aria-label="Take a photo" disabled={busy} onClick={() => camera.current?.click()}>
           <span>{busy ? '⏳' : failed ? '😕' : '📷'}</span>
+        </button>
+        <button type="button" className="pp-tile pp-camera" aria-label="Pick a saved picture" disabled={busy} onClick={() => file.current?.click()}>
+          <span>📁</span>
         </button>
         {photos.map((id) => tile(id, photoUrls[id], 'Your photo'))}
         {BOOK_PICTURES.map((p) => tile(p.id, p.url, 'Pip picture'))}
       </div>
-      <input
-        ref={file}
-        type="file"
-        accept="image/*"
-        hidden
-        onChange={(e) => {
-          void choose(e.target.files?.[0]);
-          e.target.value = '';
-        }}
-      />
+      {/* capture opens the camera straight away on phones and tablets; without it they offer the gallery. */}
+      {[camera, file].map((ref, k) => (
+        <input
+          key={k}
+          ref={ref}
+          type="file"
+          accept="image/*"
+          capture={k === 0 ? 'environment' : undefined}
+          hidden
+          onChange={(e) => {
+            void choose(e.target.files?.[0]);
+            e.target.value = '';
+          }}
+        />
+      ))}
     </main>
   );
 }

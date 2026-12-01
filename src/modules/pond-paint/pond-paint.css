@@ -1,0 +1,90 @@
+.pd {
+  height: 100%;
+  min-height: 0;
+  gap: 8px;
+  padding-bottom: 8px;
+  user-select: none;
+}
+
+.pd-meter {
+  position: relative;
+  flex: 1;
+  max-width: 360px;
+  height: 28px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.18);
+  overflow: hidden;
+}
+
+.pd-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  border-radius: 14px;
+  transition: width 0.3s;
+}
+
+.pd-goal {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.1rem;
+}
+
+.pd-stage {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  touch-action: none;
+  overflow: hidden;
+}
+
+.pd-stage canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+
+.pd-hint {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  font-size: 3rem;
+  pointer-events: none;
+  transform: translate(-50%, 30%);
+  animation: pd-nudge 1.2s ease-in-out infinite;
+}
+
+@keyframes pd-nudge {
+  50% {
+    transform: translate(-20%, 10%);
+  }
+}
+
+.pd-won {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.pd-cheer {
+  font-size: 4rem;
+  animation: pd-bounce 0.8s ease-out 2;
+}
+
+@keyframes pd-bounce {
+  50% {
+    transform: translateY(-14px) scale(1.15);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pd-hint,
+  .pd-cheer {
+    animation: none;
+  }
+}
