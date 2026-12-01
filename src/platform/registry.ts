@@ -94,4 +94,13 @@ export const modules: ModuleManifest[] = [
     minAge: 7,
     load: () => import('../modules/block-reef/BlockReef'),
   },
+  {
+    id: 'puzzle-pool',
+    arcade: true,
+    title: 'Puzzle Pool',
+    icon: '🧩',
+    category: 'play',
+    minAge: 3,
+    load: () => import('../modules/puzzle-pool/PuzzlePool'),
+  },
 ];

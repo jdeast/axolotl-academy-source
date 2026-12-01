@@ -1,0 +1,215 @@
+import { useEffect, useMemo, useReducer, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react';
+import { mulberry32 } from '../../platform/rng';
+import type { ModuleProps } from '../../platform/types';
+import { clampInto, cutPieces, edgesOnTop, home, isDone, layout, PAD, piecePath, scatter, sidesOf, snaps, type Saved } from './logic';
+
+// The puzzle table: the board and a tray of loose pieces. Each piece is its own canvas, drawn once per size; a drag
+// moves that canvas directly (no React render per move). Taps hit-test the piece outlines, top piece first, so the
+// see-through corners around a tab never steal a touch.
+
+const hit = document.createElement('canvas').getContext('2d')!;
+
+interface Props {
+  ctx: ModuleProps['ctx'];
+  start: Saved;
+  /** True for a new puzzle: scatter the pieces once the table has a size. */
+  fresh: boolean;
+  img: HTMLImageElement;
+  url: string;
+  ghost: boolean;
+  /** Bumped by the edges button. */
+  edgesTick: number;
+  onSave: (s: Saved) => void;
+  onFinished: () => void;
+}
+
+export function Table({ ctx, start, fresh, img, url, ghost, edgesTick, onSave, onFinished }: Props) {
+  const { cols, rows, seed } = start;
+  const n = cols * rows;
+  const aspect = img.naturalWidth / img.naturalHeight;
+  const stage = useRef<HTMLDivElement>(null);
+  const canvases = useRef<(HTMLCanvasElement | null)[]>([]);
+  const [size, setSize] = useState<{ w: number; h: number } | null>(null);
+  const [, render] = useReducer((x: number) => x + 1, 0);
+  const st = useRef({
+    placed: [...start.placed],
+    pos: start.pos.map((p) => [p[0], p[1]] as [number, number]),
+    order: start.placed.flatMap((p, i) => (p ? [] : [i])),
+    scattered: !fresh,
+  });
+  const drag = useRef<{ i: number; dx: number; dy: number; id: number } | null>(null);
+
+  const sides = useMemo(() => {
+    const cuts = cutPieces(cols, rows, mulberry32(seed));
+    return Array.from({ length: n }, (_, i) => sidesOf(cuts, cols, rows, i));
+  }, [cols, rows, seed, n]);
+
+  useEffect(() => {
+    const el = stage.current!;
+    const ro = new ResizeObserver(() => setSize({ w: el.clientWidth, h: el.clientHeight }));
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+
+  const geo = useMemo(() => {
+    if (!size || size.w < 50 || size.h < 50) return null;
+    const { board, tray } = layout(size.w, size.h, aspect, n);
+    const cw = board.w / cols;
+    const ch = board.h / rows;
+    const pad = PAD * Math.min(cw, ch);
+    const paths = sides.map((s) => new Path2D(piecePath(s, cw, ch)));
+    const toCells = (r: { x: number; y: number; w: number; h: number }) => ({ x: (r.x - board.x) / cw, y: (r.y - board.y) / ch, w: r.w / cw, h: r.h / ch });
+    return { board, cw, ch, pad, paths, tray: toCells(tray), stage: toCells({ x: 0, y: 0, w: size.w, h: size.h }) };
+  }, [size, aspect, cols, rows, sides]);
+
+  const save = () => onSave({ ...start, placed: [...st.current.placed], pos: st.current.pos.map((p) => [p[0], p[1]]) });
+
+  // New layout: scatter a new puzzle once, keep loose pieces on screen, then draw every piece at the new size.
+  useEffect(() => {
+    if (!geo) return;
+    const s = st.current;
+    if (!s.scattered) {
+      const spots = scatter(n, geo.tray, mulberry32(seed + 1));
+      s.pos = s.pos.map((p, i) => (s.placed[i] ? p : spots[i]));
+      s.scattered = true;
+      save();
+    } else {
+      s.pos = s.pos.map((p, i) => (s.placed[i] ? p : clampInto(p, geo.stage)));
+    }
+    const dpr = Math.min(2, window.devicePixelRatio || 1);
+    const art = document.createElement('canvas');
+    art.width = Math.round(geo.board.w * dpr);
+    art.height = Math.round(geo.board.h * dpr);
+    art.getContext('2d')!.drawImage(img, 0, 0, art.width, art.height);
+    canvases.current.forEach((c, i) => {
+      if (!c) return;
+      const [col, row] = home(i, cols);
+      c.width = Math.round((geo.cw + 2 * geo.pad) * dpr);
+      c.height = Math.round((geo.ch + 2 * geo.pad) * dpr);
+      const g = c.getContext('2d')!;
+      g.scale(dpr, dpr);
+      g.translate(geo.pad, geo.pad);
+      const path = geo.paths[i];
+      g.save();
+      g.clip(path);
+      g.drawImage(art, -col * geo.cw, -row * geo.ch, geo.board.w, geo.board.h);
+      g.translate(1, 1); // a light inner rim on the top-left, like a pressed cardboard edge
+      g.strokeStyle = 'rgba(255,255,255,0.45)';
+      g.lineWidth = 2;
+      g.stroke(path);
+      g.restore();
+      g.strokeStyle = 'rgba(0,0,0,0.4)';
+      g.lineWidth = 1.2;
+      g.stroke(path);
+    });
+    render();
+  }, [geo]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  useEffect(() => {
+    if (!edgesTick || !geo) return;
+    st.current.order = edgesOnTop(st.current.order, cols, rows);
+    render();
+  }, [edgesTick]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const corner = (i: number) => {
+    const p = st.current.pos[i];
+    return [geo!.board.x + p[0] * geo!.cw, geo!.board.y + p[1] * geo!.ch];
+  };
+  const place = (i: number) => {
+    const [x, y] = corner(i);
+    return `translate(${x - geo!.pad}px, ${y - geo!.pad}px)`;
+  };
+  const local = (e: ReactPointerEvent) => {
+    const r = stage.current!.getBoundingClientRect();
+    return [e.clientX - r.left, e.clientY - r.top];
+  };
+
+  const down = (e: ReactPointerEvent<HTMLDivElement>) => {
+    if (!geo || drag.current) return;
+    const [px, py] = local(e);
+    const { order } = st.current;
+    let picked = -1;
+    for (let k = order.length - 1; k >= 0 && picked < 0; k--) {
+      const [x, y] = corner(order[k]);
+      if (hit.isPointInPath(geo.paths[order[k]], px - x, py - y)) picked = order[k];
+    }
+    if (picked < 0) {
+      // Small fingers: take the nearest piece whose middle is close enough.
+      let best = Math.min(geo.cw, geo.ch) * 0.6;
+      for (let k = order.length - 1; k >= 0; k--) {
+        const [x, y] = corner(order[k]);
+        const d = Math.hypot(px - x - geo.cw / 2, py - y - geo.ch / 2);
+        if (d < best) [best, picked] = [d, order[k]];
+      }
+    }
+    if (picked < 0) return;
+    const [x, y] = corner(picked);
+    drag.current = { i: picked, dx: px - x, dy: py - y, id: e.pointerId };
+    st.current.order = [...order.filter((i) => i !== picked), picked];
+    try {
+      stage.current!.setPointerCapture(e.pointerId);
+    } catch {
+      // Not an active pointer (a synthetic event): the drag still works while the finger stays on the stage.
+    }
+    canvases.current[picked]?.classList.add('lifted');
+    render();
+  };
+
+  const move = (e: ReactPointerEvent<HTMLDivElement>) => {
+    const d = drag.current;
+    if (!d || d.id !== e.pointerId || !geo) return;
+    const [px, py] = local(e);
+    st.current.pos[d.i] = [(px - d.dx - geo.board.x) / geo.cw, (py - d.dy - geo.board.y) / geo.ch];
+    const c = canvases.current[d.i];
+    if (c) c.style.transform = place(d.i);
+  };
+
+  const up = (e: ReactPointerEvent<HTMLDivElement>) => {
+    const d = drag.current;
+    if (!d || d.id !== e.pointerId || !geo) return;
+    drag.current = null;
+    canvases.current[d.i]?.classList.remove('lifted');
+    const s = st.current;
+    if (snaps(s.pos[d.i], d.i, cols)) {
+      s.pos[d.i] = home(d.i, cols);
+      s.placed[d.i] = true;
+      s.order = s.order.filter((i) => i !== d.i);
+      if (isDone(s.placed)) {
+        ctx.audio.play('done');
+        save();
+        onFinished();
+      } else {
+        ctx.audio.play('pop');
+        save();
+      }
+    } else {
+      s.pos[d.i] = clampInto(s.pos[d.i], geo.stage);
+      save();
+    }
+    render();
+  };
+
+  const z = new Array<number>(n).fill(0);
+  st.current.order.forEach((i, k) => (z[i] = k + 1));
+
+  return (
+    <div className="pp-stage" ref={stage} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up}>
+      {geo && (
+        <div className="pp-board" style={{ left: geo.board.x, top: geo.board.y, width: geo.board.w, height: geo.board.h }}>
+          <img src={url} alt="" style={{ opacity: ghost ? 0.28 : 0 }} draggable={false} />
+        </div>
+      )}
+      {geo &&
+        Array.from({ length: n }, (_, i) => (
+          <canvas
+            key={i}
+            ref={(el) => {
+              canvases.current[i] = el;
+            }}
+            className="pp-piece"
+            style={{ width: geo.cw + 2 * geo.pad, height: geo.ch + 2 * geo.pad, transform: place(i), zIndex: z[i] }}
+          />
+        ))}
+    </div>
+  );
+}

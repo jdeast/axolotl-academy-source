@@ -1,0 +1,373 @@
+import { useEffect, useRef, useState } from 'react';
+import type { ModuleProps } from '../../platform/types';
+import { countsForAge, fitsBoard, ghostByDefault, gridFor, isSaved, layout, type Saved } from './logic';
+import { addPhoto, BOOK_PICTURES, loadImage, PHOTOS_KEY, pictureUrl } from './pictures';
+import { Table } from './Table';
+import './puzzle-pool.css';
+
+// Puzzle Pool (G-05): jigsaw puzzles from the Pip book pictures or the child's own photos. Pick a picture, pick how
+// many pieces (shown as a little grid, no reading needed), and drag pieces to the board; each snaps in when it is
+// close to its spot. No timer, no score. The puzzle in progress is saved after every move.
+
+const CURRENT = 'current';
+const DONE = 'done';
+const COUNT = 'count';
+
+type View = { kind: 'pick' } | { kind: 'size'; picture: string } | { kind: 'play'; saved: Saved; fresh: boolean };
+
+export default function PuzzlePool({ ctx }: ModuleProps) {
+  const age = new Date().getFullYear() - ctx.profile.birthYear;
+  const [view, setView] = useState<View>({ kind: 'pick' });
+  const [current, setCurrent] = useState<Saved | null>(null);
+  const [done, setDone] = useState<string[]>([]);
+  const [photos, setPhotos] = useState<string[]>([]);
+  const [lastCount, setLastCount] = useState<number | null>(null);
+
+  useEffect(() => {
+    let live = true;
+    void Promise.all([
+      ctx.store.get<unknown>(CURRENT, null),
+      ctx.store.get<string[]>(DONE, []),
+      ctx.store.get<string[]>(PHOTOS_KEY, []),
+      ctx.store.get<number | null>(COUNT, null),
+    ]).then(([c, d, p, n]) => {
+      if (!live) return;
+      setCurrent(isSaved(c) ? c : null);
+      setDone(d);
+      setPhotos(p);
+      setLastCount(n);
+    });
+    return () => {
+      live = false;
+    };
+  }, [ctx.store]);
+
+  if (view.kind === 'play') {
+    return (
+      <Play
+        ctx={ctx}
+        age={age}
+        saved={view.saved}
+        fresh={view.fresh}
+        onSave={(s) => {
+          setCurrent(s);
+          void ctx.store.set(CURRENT, s);
+        }}
+        onFinished={(s) => {
+          setCurrent(null);
+          void ctx.store.remove(CURRENT);
+          if (!done.includes(s.picture)) {
+            const d = [...done, s.picture];
+            setDone(d);
+            void ctx.store.set(DONE, d);
+          }
+        }}
+        onAgain={(picture) => setView({ kind: 'size', picture })}
+        onPicker={() => setView({ kind: 'pick' })}
+      />
+    );
+  }
+
+  if (view.kind === 'size') {
+    return (
+      <SizePick
+        ctx={ctx}
+        age={age}
+        picture={view.picture}
+        last={lastCount}
+        onBack={() => setView({ kind: 'pick' })}
+        onPick={(count, aspect) => {
+          const { cols, rows } = gridFor(count, aspect);
+          const n = cols * rows;
+          const saved: Saved = {
+            picture: view.picture,
+            count,
+            cols,
+            rows,
+            seed: Date.now() % 2147483647,
+            placed: new Array(n).fill(false),
+            pos: Array.from({ length: n }, () => [0, 0] as [number, number]),
+          };
+          setLastCount(count);
+          void ctx.store.set(COUNT, count);
+          setView({ kind: 'play', saved, fresh: true });
+        }}
+      />
+    );
+  }
+
+  return (
+    <Picker
+      ctx={ctx}
+      current={current}
+      done={done}
+      photos={photos}
+      onPhotos={setPhotos}
+      onResume={(s) => setView({ kind: 'play', saved: s, fresh: false })}
+      onPick={(picture) => setView({ kind: 'size', picture })}
+    />
+  );
+}
+
+/** Object URLs for photo ids, revoked when the list changes or the screen closes. */
+function usePhotoUrls(ctx: ModuleProps['ctx'], ids: string[]): Record<string, string> {
+  const [urls, setUrls] = useState<Record<string, string>>({});
+  useEffect(() => {
+    let live = true;
+    const made: string[] = [];
+    void Promise.all(ids.map(async (id) => [id, await pictureUrl(ctx.store, id)] as const)).then((pairs) => {
+      const map: Record<string, string> = {};
+      for (const [id, url] of pairs) {
+        if (!url) continue;
+        made.push(url);
+        map[id] = url;
+      }
+      if (live) setUrls(map);
+      else made.forEach((u) => URL.revokeObjectURL(u));
+    });
+    return () => {
+      live = false;
+      made.forEach((u) => URL.revokeObjectURL(u));
+    };
+  }, [ctx.store, ids.join('|')]); // eslint-disable-line react-hooks/exhaustive-deps
+  return urls;
+}
+
+function Picker({
+  ctx,
+  current,
+  done,
+  photos,
+  onPhotos,
+  onResume,
+  onPick,
+}: {
+  ctx: ModuleProps['ctx'];
+  current: Saved | null;
+  done: string[];
+  photos: string[];
+  onPhotos: (ids: string[]) => void;
+  onResume: (s: Saved) => void;
+  onPick: (picture: string) => void;
+}) {
+  const file = useRef<HTMLInputElement>(null);
+  const [busy, setBusy] = useState(false);
+  const [failed, setFailed] = useState(false);
+  const photoUrls = usePhotoUrls(ctx, current?.picture.startsWith('photo:') ? [...photos, current.picture] : photos);
+  const urlOf = (id: string) => (id.startsWith('book:') ? BOOK_PICTURES.find((p) => p.id === id)?.url : photoUrls[id]);
+  const currentUrl = current ? urlOf(current.picture) : undefined;
+
+  const choose = async (f: File | undefined) => {
+    if (!f) return;
+    setBusy(true);
+    setFailed(false);
+    try {
+      const id = await addPhoto(ctx.store, f, Date.now());
+      onPhotos(await ctx.store.get<string[]>(PHOTOS_KEY, []));
+      onPick(id);
+    } catch {
+      setFailed(true);
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const tile = (id: string, url: string | undefined, label: string) =>
+    url && (
+      <button key={id} type="button" className="pp-tile" aria-label={label} onClick={() => onPick(id)}>
+        <img src={url} alt="" loading="lazy" draggable={false} />
+        {done.includes(id) && <span className="pp-star">⭐</span>}
+      </button>
+    );
+
+  return (
+    <main className="screen">
+      <header className="bar">
+        <button className="pill" onClick={ctx.exit} aria-label="Home">
+          ← 🏠
+        </button>
+        <span className="pill" aria-hidden="true">
+          🧩
+        </span>
+      </header>
+      <div className="pp-tiles">
+        {current && currentUrl && (
+          <button type="button" className="pp-tile pp-resume" aria-label="Keep going" onClick={() => onResume(current)}>
+            <img src={currentUrl} alt="" draggable={false} />
+            <span className="pp-badge">▶</span>
+          </button>
+        )}
+        <button type="button" className="pp-tile pp-camera" aria-label="Use a photo" disabled={busy} onClick={() => file.current?.click()}>
+          <span>{busy ? '⏳' : failed ? '😕' : '📷'}</span>
+        </button>
+        {photos.map((id) => tile(id, photoUrls[id], 'Your photo'))}
+        {BOOK_PICTURES.map((p) => tile(p.id, p.url, 'Pip picture'))}
+      </div>
+      <input
+        ref={file}
+        type="file"
+        accept="image/*"
+        hidden
+        onChange={(e) => {
+          void choose(e.target.files?.[0]);
+          e.target.value = '';
+        }}
+      />
+    </main>
+  );
+}
+
+function usePicture(ctx: ModuleProps['ctx'], picture: string) {
+  const [pic, setPic] = useState<{ url: string; img: HTMLImageElement } | null | 'gone'>(null);
+  useEffect(() => {
+    let live = true;
+    let made: string | null = null;
+    void pictureUrl(ctx.store, picture).then(async (url) => {
+      if (!url) return live && setPic('gone');
+      if (url.startsWith('blob:')) made = url;
+      try {
+        const img = await loadImage(url);
+        if (live) setPic({ url, img });
+      } catch {
+        if (live) setPic('gone');
+      }
+    });
+    return () => {
+      live = false;
+      if (made) URL.revokeObjectURL(made);
+    };
+  }, [ctx.store, picture]);
+  return pic;
+}
+
+function SizePick({
+  ctx,
+  age,
+  picture,
+  last,
+  onBack,
+  onPick,
+}: {
+  ctx: ModuleProps['ctx'];
+  age: number;
+  picture: string;
+  last: number | null;
+  onBack: () => void;
+  onPick: (count: number, aspect: number) => void;
+}) {
+  const pic = usePicture(ctx, picture);
+  useEffect(() => {
+    if (pic === 'gone') onBack();
+  }, [pic]); // eslint-disable-line react-hooks/exhaustive-deps
+  if (!pic || pic === 'gone') return <main className="screen center">⏳</main>;
+  const aspect = pic.img.naturalWidth / pic.img.naturalHeight;
+  // The table is about the screen minus the header; each count gets the board size it would really have.
+  const counts = countsForAge(age).filter((n, k) => {
+    const { board } = layout(window.innerWidth - 32, window.innerHeight - 110, aspect, n);
+    return k === 0 || fitsBoard(n, aspect, board.w, board.h);
+  });
+
+  return (
+    <main className="screen">
+      <header className="bar">
+        <button className="pill" onClick={onBack} aria-label="Pictures">
+          ← 🖼️
+        </button>
+      </header>
+      <img className="pp-preview" src={pic.url} alt="" draggable={false} />
+      <div className="pp-counts">
+        {counts.map((n) => {
+          const { cols, rows } = gridFor(n, aspect);
+          return (
+            <button key={n} type="button" className="pp-count" aria-pressed={n === last} aria-label={`${cols * rows} pieces`} onClick={() => onPick(n, aspect)}>
+              <span
+                className="pp-mini"
+                style={{ aspectRatio: String(aspect), backgroundSize: `${100 / cols}% ${100 / rows}%` }}
+              />
+              <span className="pp-num">{cols * rows}</span>
+            </button>
+          );
+        })}
+      </div>
+    </main>
+  );
+}
+
+function Play({
+  ctx,
+  age,
+  saved,
+  fresh,
+  onSave,
+  onFinished,
+  onAgain,
+  onPicker,
+}: {
+  ctx: ModuleProps['ctx'];
+  age: number;
+  saved: Saved;
+  fresh: boolean;
+  onSave: (s: Saved) => void;
+  onFinished: (s: Saved) => void;
+  onAgain: (picture: string) => void;
+  onPicker: () => void;
+}) {
+  const pic = usePicture(ctx, saved.picture);
+  const [ghost, setGhost] = useState(ghostByDefault(age));
+  const [edgesTick, setEdgesTick] = useState(0);
+  const [finished, setFinished] = useState(false);
+  useEffect(() => {
+    if (pic === 'gone') onPicker();
+  }, [pic]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  return (
+    <main className="screen pp-play">
+      <header className="bar">
+        <button className="pill" onClick={onPicker} aria-label="Pictures">
+          ← 🖼️
+        </button>
+        {!finished && (
+          <span className="pp-tools">
+            <button className="pill" aria-pressed={ghost} aria-label="Faint picture on the board" onClick={() => setGhost(!ghost)}>
+              🖼️
+            </button>
+            <button className="pill" aria-label="Edge pieces on top" onClick={() => setEdgesTick((t) => t + 1)}>
+              <span className="pp-edge-icon" aria-hidden="true" />
+            </button>
+          </span>
+        )}
+      </header>
+      {pic && pic !== 'gone' ? (
+        <Table
+          ctx={ctx}
+          start={saved}
+          fresh={fresh}
+          img={pic.img}
+          url={pic.url}
+          ghost={ghost && !finished}
+          edgesTick={edgesTick}
+          onSave={onSave}
+          onFinished={() => {
+            setFinished(true);
+            onFinished(saved);
+          }}
+        />
+      ) : (
+        <div className="pp-stage">⏳</div>
+      )}
+      {finished && (
+        <div className="pp-finished">
+          <span className="pp-cheer" aria-hidden="true">
+            🎉
+          </span>
+          <button className="pill big" aria-label="Same picture again" onClick={() => onAgain(saved.picture)}>
+            🔁
+          </button>
+          <button className="pill big" aria-label="Another picture" onClick={onPicker}>
+            🖼️
+          </button>
+        </div>
+      )}
+    </main>
+  );
+}
