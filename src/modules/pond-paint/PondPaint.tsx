@@ -1,27 +1,38 @@
 import { useEffect, useRef, useState } from 'react';
 import { mulberry32 } from '../../platform/rng';
 import type { ModuleProps } from '../../platform/types';
-import { dirToward, gridFor, levelFor, newGame, reverse, share, update, WINS_KEY, type Dir, type Game } from './logic';
+import { levelFor, newGame, share, update, won, WINS_KEY, type Game } from './logic';
 import './pond-paint.css';
 
-// Pond Paint (G-06): swim out of your patch, loop back, and the loop becomes yours. Hold a finger on the pond and
-// the swimmer heads toward it (or use the arrow keys). One canvas, redrawn each frame; the rules live in logic.ts.
+// Pond Paint (G-06): glide out of your patch, loop back, and the loop becomes yours; paint the whole pond.
+// Steering works from anywhere: drag a finger anywhere on the pond like a joystick (the swimmer heads the way the
+// finger moved), point the mouse, or use the arrow keys. The view follows the swimmer; a minimap shows the whole
+// pond. One canvas, redrawn each frame; the rules live in logic.ts.
 
-const FISH = ['🐟', '🐠', '🐡', '🦀'];
-const KEYS: Record<string, Dir> = { ArrowUp: 0, ArrowRight: 1, ArrowDown: 2, ArrowLeft: 3, w: 0, d: 1, s: 2, a: 3 };
+const FISH = ['🐟', '🐠', '🐡', '🦀', '🐙', '🦐', '🐢'];
+/** A joystick drag shorter than this (px) does not steer; the base follows a finger that moves further than STICK. */
+const DEAD = 10;
+const STICK = 60;
+const KEY_VEC: Record<string, [number, number]> = {
+  ArrowUp: [0, -1],
+  ArrowDown: [0, 1],
+  ArrowLeft: [-1, 0],
+  ArrowRight: [1, 0],
+  w: [0, -1],
+  s: [0, 1],
+  a: [-1, 0],
+  d: [1, 0],
+};
 
 export default function PondPaint({ ctx }: ModuleProps) {
   const age = new Date().getFullYear() - ctx.profile.birthYear;
   const level = levelFor(age);
   const stage = useRef<HTMLDivElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
-  const game = useRef<Game | null>(null);
-  const want = useRef<Dir | null>(null);
-  const finger = useRef<{ x: number; y: number } | null>(null);
   const [round, setRound] = useState(0);
   const [started, setStarted] = useState(false);
   const [painted, setPainted] = useState(0);
-  const [won, setWon] = useState(false);
+  const [finished, setFinished] = useState(false);
   const [wins, setWins] = useState(0);
   const winsRef = useRef(0);
 
@@ -37,38 +48,44 @@ export default function PondPaint({ ctx }: ModuleProps) {
     };
   }, [ctx.store]);
 
-  // One round: build the pond for this stage size, then run the loop until the round changes or the screen closes.
+  // One round: a new pond, then the loop runs until the round changes or the screen closes.
   useEffect(() => {
     const el = stage.current!;
     const cv = canvas.current!;
-    const { w, h } = gridFor(el.clientWidth, el.clientHeight);
     const rng = mulberry32(Date.now() % 2147483647);
-    const g = newGame(w, h, level, rng);
-    game.current = g;
-    want.current = null;
+    const g: Game = newGame(level, rng);
+    const colors = ['', ...g.players.map((_, k) => ctx.skin.gameColors[k % ctx.skin.gameColors.length])];
     setStarted(false);
-    setWon(false);
+    setFinished(false);
     setPainted(share(g));
-    const colors = ['', ...[0, 1, 2, 3, 4].map((k) => ctx.skin.gameColors[k % ctx.skin.gameColors.length])];
-    let cell = 10;
-    let ox = 0;
-    let oy = 0;
+    let W = 0;
+    let H = 0;
+    let cell = 30;
+    let steer: number | null = null;
+    let stick: { id: number; bx: number; by: number; fx: number; fy: number } | null = null;
+    const keys = new Set<string>();
     let running = false;
     let done = false;
     let last = performance.now();
     let frame = 0;
     let shown = -1;
+    const mini = document.createElement('canvas');
+    mini.width = g.w;
+    mini.height = g.h;
+    const miniCtx = mini.getContext('2d')!;
+    const miniImg = miniCtx.createImageData(g.w, g.h);
+    const rgb = colors.map((c) => (c ? [1, 3, 5].map((k) => parseInt(c.slice(k, k + 2), 16)) : [0, 0, 0]));
 
     const fit = () => {
       const dpr = Math.min(2, window.devicePixelRatio || 1);
-      // A little room around the pond so a swimmer at the edge is not cut off.
-      cell = Math.max(4, Math.floor(Math.min((el.clientWidth - 24) / w, (el.clientHeight - 24) / h)));
-      ox = Math.floor((el.clientWidth - cell * w) / 2);
-      oy = Math.floor((el.clientHeight - cell * h) / 2);
-      cv.width = Math.round(el.clientWidth * dpr);
-      cv.height = Math.round(el.clientHeight * dpr);
-      cv.style.width = `${el.clientWidth}px`;
-      cv.style.height = `${el.clientHeight}px`;
+      W = el.clientWidth;
+      H = el.clientHeight;
+      // About 30 cells across the longer side of the screen.
+      cell = Math.max(16, Math.round(Math.max(W, H) / 30));
+      cv.width = Math.round(W * dpr);
+      cv.height = Math.round(H * dpr);
+      cv.style.width = `${W}px`;
+      cv.style.height = `${H}px`;
       cv.getContext('2d')!.setTransform(dpr, 0, 0, dpr, 0, 0);
     };
     fit();
@@ -77,42 +94,55 @@ export default function PondPaint({ ctx }: ModuleProps) {
 
     const draw = () => {
       const c = cv.getContext('2d')!;
-      c.clearRect(0, 0, el.clientWidth, el.clientHeight);
-      c.fillStyle = 'rgba(0, 40, 80, 0.35)';
-      c.beginPath();
-      c.roundRect(ox - 4, oy - 4, cell * w + 8, cell * h + 8, 10);
-      c.fill();
-      for (let k = 0; k < w * h; k++) {
-        const o = g.owner[k];
-        const t = g.trail[k];
-        if (!o && !t) continue;
-        const x = ox + (k % w) * cell;
-        const y = oy + Math.floor(k / w) * cell;
-        if (o) {
+      const me = g.players[0];
+      // The camera keeps the child in the middle.
+      const ox = W / 2 - me.x * cell;
+      const oy = H / 2 - me.y * cell;
+      c.fillStyle = 'rgba(0, 0, 0, 0.35)';
+      c.fillRect(0, 0, W, H);
+      c.fillStyle = '#1d4f7a';
+      c.fillRect(ox, oy, g.w * cell, g.h * cell);
+      // Faint grid dots so the water shows movement.
+      c.fillStyle = 'rgba(255, 255, 255, 0.08)';
+      const x0 = Math.max(0, Math.floor(-ox / cell));
+      const y0 = Math.max(0, Math.floor(-oy / cell));
+      const x1 = Math.min(g.w, Math.ceil((W - ox) / cell));
+      const y1 = Math.min(g.h, Math.ceil((H - oy) / cell));
+      for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) c.fillRect(ox + x * cell - 1, oy + y * cell - 1, 2, 2);
+      for (let y = y0; y < y1; y++) {
+        for (let x = x0; x < x1; x++) {
+          const o = g.owner[y * g.w + x];
+          if (!o) continue;
           c.fillStyle = colors[o];
-          c.fillRect(x, y, cell + 0.5, cell + 0.5);
+          c.fillRect(Math.floor(ox + x * cell), Math.floor(oy + y * cell), Math.ceil(cell) + 1, Math.ceil(cell) + 1);
         }
-        if (t) {
-          c.globalAlpha = 0.55;
-          c.fillStyle = colors[t];
-          c.beginPath();
-          c.arc(x + cell / 2, y + cell / 2, cell * 0.42, 0, Math.PI * 2);
-          c.fill();
-          c.globalAlpha = 1;
-        }
+      }
+      c.lineCap = 'round';
+      c.lineJoin = 'round';
+      for (const p of g.players) {
+        if (!p.alive || !p.path.length) continue;
+        c.strokeStyle = colors[p.id];
+        c.globalAlpha = 0.6;
+        c.lineWidth = cell * 0.55;
+        c.beginPath();
+        c.moveTo(ox + p.path[0][0] * cell, oy + p.path[0][1] * cell);
+        for (const [x, y] of p.path) c.lineTo(ox + x * cell, oy + y * cell);
+        c.lineTo(ox + p.x * cell, oy + p.y * cell);
+        c.stroke();
+        c.globalAlpha = 1;
       }
       c.textAlign = 'center';
       c.textBaseline = 'middle';
       for (const p of g.players) {
         if (!p.alive) continue;
-        const f = p.wait > 0 ? 1 : Math.min(1, p.clock / p.interval);
-        const x = ox + (p.px + (p.x - p.px) * f + 0.5) * cell;
-        const y = oy + (p.py + (p.y - p.py) * f + 0.5) * cell;
-        const r = cell * (p.bot ? 0.9 : 1.1);
+        const x = ox + p.x * cell;
+        const y = oy + p.y * cell;
+        if (x < -cell * 2 || y < -cell * 2 || x > W + cell * 2 || y > H + cell * 2) continue;
+        const r = cell * (p.bot ? 0.75 : 0.9);
+        c.globalAlpha = p.wait > 0 ? 0.5 : 1;
         c.fillStyle = colors[p.id];
         c.strokeStyle = '#fff';
-        c.lineWidth = Math.max(2, cell * 0.15);
-        c.globalAlpha = p.wait > 0 ? 0.5 : 1;
+        c.lineWidth = Math.max(2, cell * 0.12);
         c.beginPath();
         c.arc(x, y, r, 0, Math.PI * 2);
         c.fill();
@@ -121,33 +151,71 @@ export default function PondPaint({ ctx }: ModuleProps) {
         c.fillText(p.bot ? FISH[(p.id - 2) % FISH.length] : ctx.skin.mascot, x, y + r * 0.06);
         c.globalAlpha = 1;
       }
+      // The joystick under the finger.
+      if (stick) {
+        c.strokeStyle = 'rgba(255, 255, 255, 0.5)';
+        c.lineWidth = 3;
+        c.beginPath();
+        c.arc(stick.bx, stick.by, STICK, 0, Math.PI * 2);
+        c.stroke();
+        c.fillStyle = 'rgba(255, 255, 255, 0.35)';
+        c.beginPath();
+        c.arc(stick.fx, stick.fy, 22, 0, Math.PI * 2);
+        c.fill();
+      }
+      // The minimap: the whole pond, top right.
+      const d = miniImg.data;
+      for (let k = 0; k < g.owner.length; k++) {
+        const o = g.owner[k];
+        const [r, gg, b] = o ? rgb[o] : [29, 79, 122];
+        d[k * 4] = r;
+        d[k * 4 + 1] = gg;
+        d[k * 4 + 2] = b;
+        d[k * 4 + 3] = 255;
+      }
+      miniCtx.putImageData(miniImg, 0, 0);
+      const ms = Math.round(Math.min(110, Math.min(W, H) * 0.22));
+      const mx = W - ms - 10;
+      const my = 10;
+      c.globalAlpha = 0.85;
+      c.imageSmoothingEnabled = false;
+      c.drawImage(mini, mx, my, ms, ms);
+      c.globalAlpha = 1;
+      c.strokeStyle = 'rgba(255, 255, 255, 0.7)';
+      c.lineWidth = 2;
+      c.strokeRect(mx, my, ms, ms);
+      c.fillStyle = '#fff';
+      c.beginPath();
+      c.arc(mx + (me.x / g.w) * ms, my + (me.y / g.h) * ms, 3.5, 0, Math.PI * 2);
+      c.fill();
     };
 
     const tick = (now: number) => {
       const dt = now - last;
       last = now;
       if (running && !done) {
-        const me = g.players[0];
-        if (finger.current) {
-          const d = dirToward(me.x + 0.5, me.y + 0.5, (finger.current.x - ox) / cell, (finger.current.y - oy) / cell);
-          if (d !== null) want.current = d === reverse(me.dir) && me.trail.length ? want.current : d;
+        if (keys.size) {
+          let vx = 0;
+          let vy = 0;
+          for (const k of keys) [vx, vy] = [vx + KEY_VEC[k][0], vy + KEY_VEC[k][1]];
+          if (vx || vy) steer = Math.atan2(vy, vx);
         }
-        const ev = update(g, dt, want.current, rng);
+        const ev = update(g, dt, steer, rng);
         if (ev.popped.includes(1)) ctx.audio.play('oops');
         else if (ev.pops.some((p) => p.by === 1)) ctx.audio.play('correct');
         else if (ev.claimed.some((c) => c.id === 1)) ctx.audio.play('pop');
         const s = share(g);
-        if (Math.round(s * 100) !== shown) {
-          shown = Math.round(s * 100);
+        if (Math.floor(s * 100) !== shown) {
+          shown = Math.floor(s * 100);
           setPainted(s);
         }
-        if (s >= level.goal) {
+        if (won(g)) {
           done = true;
           ctx.audio.play('done');
-          setWon(true);
           winsRef.current += 1;
           setWins(winsRef.current);
           void ctx.store.set(WINS_KEY, winsRef.current);
+          setFinished(true);
         }
       }
       draw();
@@ -161,31 +229,74 @@ export default function PondPaint({ ctx }: ModuleProps) {
         setStarted(true);
       }
     };
-    const key = (e: KeyboardEvent) => {
-      const d = KEYS[e.key];
-      if (d === undefined) return;
+    const local = (e: PointerEvent) => {
+      const r = el.getBoundingClientRect();
+      return [e.clientX - r.left, e.clientY - r.top];
+    };
+    const down = (e: PointerEvent) => {
+      if (done) return;
+      const [x, y] = local(e);
+      go();
+      if (e.pointerType === 'mouse') {
+        steer = Math.atan2(y - H / 2, x - W / 2);
+        return;
+      }
+      if (stick) return;
+      stick = { id: e.pointerId, bx: x, by: y, fx: x, fy: y };
+      try {
+        el.setPointerCapture(e.pointerId);
+      } catch {
+        // a synthetic event
+      }
+    };
+    const move = (e: PointerEvent) => {
+      const [x, y] = local(e);
+      if (e.pointerType === 'mouse') {
+        // The swimmer is always in the middle, so it heads toward the mouse.
+        if (running && Math.hypot(x - W / 2, y - H / 2) > DEAD) steer = Math.atan2(y - H / 2, x - W / 2);
+        return;
+      }
+      if (!stick || stick.id !== e.pointerId) return;
+      stick.fx = x;
+      stick.fy = y;
+      const vx = x - stick.bx;
+      const vy = y - stick.by;
+      const len = Math.hypot(vx, vy);
+      if (len > DEAD) steer = Math.atan2(vy, vx);
+      if (len > STICK) {
+        stick.bx = x - (vx / len) * STICK;
+        stick.by = y - (vy / len) * STICK;
+      }
+    };
+    const up = (e: PointerEvent) => {
+      if (stick && stick.id === e.pointerId) stick = null;
+    };
+    const keyDown = (e: KeyboardEvent) => {
+      if (!KEY_VEC[e.key]) return;
       e.preventDefault();
-      want.current = d;
+      keys.add(e.key);
       go();
     };
-    const startHere = () => go();
-    el.addEventListener('pointerdown', startHere);
-    window.addEventListener('keydown', key);
+    const keyUp = (e: KeyboardEvent) => keys.delete(e.key);
+    el.addEventListener('pointerdown', down);
+    el.addEventListener('pointermove', move);
+    el.addEventListener('pointerup', up);
+    el.addEventListener('pointercancel', up);
+    window.addEventListener('keydown', keyDown);
+    window.addEventListener('keyup', keyUp);
     return () => {
       cancelAnimationFrame(frame);
       ro.disconnect();
-      el.removeEventListener('pointerdown', startHere);
-      window.removeEventListener('keydown', key);
+      el.removeEventListener('pointerdown', down);
+      el.removeEventListener('pointermove', move);
+      el.removeEventListener('pointerup', up);
+      el.removeEventListener('pointercancel', up);
+      window.removeEventListener('keydown', keyDown);
+      window.removeEventListener('keyup', keyUp);
     };
   }, [round]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const at = (e: React.PointerEvent) => {
-    const r = stage.current!.getBoundingClientRect();
-    finger.current = { x: e.clientX - r.left, y: e.clientY - r.top };
-  };
-
-  const pct = Math.round(painted * 100);
-  const goal = Math.round(level.goal * 100);
+  const pct = Math.floor(painted * 100);
 
   return (
     <main className="screen pd">
@@ -193,38 +304,22 @@ export default function PondPaint({ ctx }: ModuleProps) {
         <button className="pill" onClick={ctx.exit} aria-label="Home">
           ← 🏠
         </button>
-        <span className="pd-meter" role="img" aria-label={`${pct} of ${goal} percent painted`}>
-          <span className="pd-fill" style={{ width: `${Math.min(100, (painted / level.goal) * 100)}%`, background: ctx.skin.gameColors[0] }} />
-          <span className="pd-goal" aria-hidden="true">
-            🎉
-          </span>
+        <span className="pd-meter" role="img" aria-label={`${pct} percent painted`}>
+          <span className="pd-fill" style={{ width: `${painted * 100}%`, background: ctx.skin.gameColors[0] }} />
+          <span className="pd-pct">{pct}%</span>
         </span>
         <span className="pill" aria-label={`Ponds painted: ${wins}`}>
           🏆 {wins}
         </span>
       </header>
-      <div
-        className="pd-stage"
-        ref={stage}
-        onPointerDown={(e) => {
-          try {
-            stage.current!.setPointerCapture(e.pointerId);
-          } catch {
-            // a synthetic event
-          }
-          at(e);
-        }}
-        onPointerMove={(e) => finger.current && at(e)}
-        onPointerUp={() => (finger.current = null)}
-        onPointerCancel={() => (finger.current = null)}
-      >
+      <div className="pd-stage" ref={stage}>
         <canvas ref={canvas} />
         {!started && (
           <span className="pd-hint" aria-hidden="true">
             👆
           </span>
         )}
-        {won && (
+        {finished && (
           <div className="pd-won">
             <span className="pd-cheer" aria-hidden="true">
               🎉
