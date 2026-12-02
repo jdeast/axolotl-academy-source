@@ -51,6 +51,9 @@ export interface Swimmer {
   /** Grid direction of the fish's current step, and the cell it is heading for (-1: decide). */
   dir: Dir;
   goal: number;
+  /** Middle of the fish's latest home patch, for when the search for home gives up. */
+  hx: number;
+  hy: number;
 }
 
 export interface Level {
@@ -67,10 +70,14 @@ export interface Level {
   hunts: boolean;
 }
 
+/** Cells per unit of size: the grid is this much finer than a swimmer's width, so territory edges look smooth. */
+export const RES = 4;
+
 export function levelFor(age: number): Level {
-  if (age < 6) return { size: 40, bots: 3, speed: 5, botSpeed: 0.6, loop: [3, 6], hunts: false };
-  if (age < 8) return { size: 56, bots: 4, speed: 6, botSpeed: 0.72, loop: [4, 8], hunts: false };
-  return { size: 72, bots: 5, speed: 7, botSpeed: 0.85, loop: [4, 11], hunts: true };
+  const r = (n: number) => n * RES;
+  if (age < 6) return { size: r(40), bots: 3, speed: r(5), botSpeed: 0.6, loop: [r(3), r(6)], hunts: false };
+  if (age < 8) return { size: r(56), bots: 4, speed: r(6), botSpeed: 0.72, loop: [r(4), r(8)], hunts: false };
+  return { size: r(72), bots: 5, speed: r(7), botSpeed: 0.85, loop: [r(4), r(11)], hunts: true };
 }
 
 export interface Game {
@@ -80,6 +87,36 @@ export interface Game {
   trail: Uint8Array;
   players: Swimmer[];
   level: Level;
+  /** Goes up whenever `owner` changes, so the screen redraws territory only then. */
+  version: number;
+  /** Cells whose owner changed since the screen last took this (inclusive bounds), or null. */
+  dirty: Rect | null;
+}
+
+export interface Rect {
+  x0: number;
+  y0: number;
+  x1: number;
+  y1: number;
+}
+
+/** Notes that cell (x, y) changed owner. */
+function touch(g: Game, x: number, y: number) {
+  const d = g.dirty;
+  if (!d) g.dirty = { x0: x, y0: y, x1: x, y1: y };
+  else {
+    if (x < d.x0) d.x0 = x;
+    if (x > d.x1) d.x1 = x;
+    if (y < d.y0) d.y0 = y;
+    if (y > d.y1) d.y1 = y;
+  }
+}
+
+/** Hands over the changed area and clears it. */
+export function takeDirty(g: Game): Rect | null {
+  const d = g.dirty;
+  g.dirty = null;
+  return d;
 }
 
 export interface Events {
@@ -91,16 +128,20 @@ export interface Events {
   claimed: { id: number; cells: number }[];
 }
 
-/** How far a home patch reaches from its middle cell (a 5 × 5 square). */
-export const PATCH = 2;
+/** Radius of a home patch, a disc, in cells. */
+export const PATCH = 2.6 * RES;
 /** ms a popped fish stays away (longer while there is no free water); a popped child pauses for HUMAN_WAIT. */
 export const BOT_AWAY = 3500;
 export const HUMAN_WAIT = 900;
 /** Longest dt one update takes, so a paused tab does not jump ahead. */
 export const MAX_DT = 100;
 /** The child turns in a circle about this many cells across at most, so a U-turn never crosses its own trail. */
-const CHILD_TURN_RADIUS = 1.1;
-const FISH_TURN_RADIUS = 0.5;
+const CHILD_TURN_RADIUS = 1.1 * RES;
+const FISH_TURN_RADIUS = 0.6 * RES;
+/** Fish look this many cells ahead when steering, so their corners are curves too. */
+const FISH_LOOK = 2;
+/** Most cells a fish's search for home visits before it just heads for its patch's middle. */
+const SEARCH_CAP = 6000;
 
 const inside = (g: Game, x: number, y: number) => x >= 0 && y >= 0 && x < g.w && y < g.h;
 
@@ -131,12 +172,23 @@ function makeSwimmer(id: number, cx: number, cy: number, speed: number, bot: boo
     plan: [],
     dir: dirOf(angle),
     goal: -1,
+    hx: cx,
+    hy: cy,
   };
 }
 
+/** Paints a disc of radius PATCH around cell (cx, cy). */
 function paintPatch(g: Game, id: number, cx: number, cy: number) {
-  for (let y = cy - PATCH; y <= cy + PATCH; y++)
-    for (let x = cx - PATCH; x <= cx + PATCH; x++) if (inside(g, x, y)) g.owner[y * g.w + x] = id;
+  const m = Math.ceil(PATCH);
+  for (let y = cy - m; y <= cy + m; y++)
+    for (let x = cx - m; x <= cx + m; x++)
+      if (inside(g, x, y) && (x - cx) ** 2 + (y - cy) ** 2 <= PATCH * PATCH) {
+        g.owner[y * g.w + x] = id;
+        touch(g, x, y);
+      }
+  g.version++;
+  const p = g.players[id - 1];
+  if (p) [p.hx, p.hy] = [cx, cy];
 }
 
 /**
@@ -144,7 +196,7 @@ function paintPatch(g: Game, id: number, cx: number, cy: number) {
  * With `needFree`, null when no try found a patch of completely free water.
  */
 export function spawnSpot(g: Game, rng: Rng, needFree = false): [number, number] | null {
-  const m = PATCH + 1;
+  const m = Math.ceil(PATCH) + 1;
   let best: [number, number] | null = null;
   let bestScore = -Infinity;
   for (let t = 0; t < 160; t++) {
@@ -165,7 +217,7 @@ export function spawnSpot(g: Game, rng: Rng, needFree = false): [number, number]
 export function newGame(level: Level, rng: Rng): Game {
   const w = level.size;
   const h = level.size;
-  const g: Game = { w, h, owner: new Uint8Array(w * h), trail: new Uint8Array(w * h), players: [], level };
+  const g: Game = { w, h, owner: new Uint8Array(w * h), trail: new Uint8Array(w * h), players: [], level, version: 0, dirty: null };
   const cx = Math.floor(w / 2);
   const cy = Math.floor(h / 2);
   g.players.push(makeSwimmer(1, cx, cy, level.speed, false, 0));
@@ -203,7 +255,12 @@ function pop(g: Game, p: Swimmer, ev: Events) {
   p.goal = -1;
   ev.popped.push(p.id);
   if (p.bot) {
-    for (let c = 0; c < g.owner.length; c++) if (g.owner[c] === p.id) g.owner[c] = 0;
+    for (let c = 0; c < g.owner.length; c++)
+      if (g.owner[c] === p.id) {
+        g.owner[c] = 0;
+        touch(g, c % g.w, Math.floor(c / g.w));
+      }
+    g.version++;
     p.alive = false;
     p.wait = BOT_AWAY;
     return;
@@ -231,10 +288,12 @@ function claim(g: Game, p: Swimmer, ev: Events) {
   for (const c of p.trail) {
     if (g.owner[c] !== p.id) cells++;
     g.owner[c] = p.id;
+    touch(g, c % g.w, Math.floor(c / g.w));
     if (g.trail[c] === p.id) g.trail[c] = 0;
   }
   p.trail = [];
   p.path = [];
+  g.version++;
   const seen = new Uint8Array(g.w * g.h);
   const stack: number[] = [];
   const visit = (c: number) => {
@@ -262,6 +321,7 @@ function claim(g: Game, p: Swimmer, ev: Events) {
   for (let c = 0; c < g.owner.length; c++) {
     if (!seen[c] && g.owner[c] !== p.id) {
       g.owner[c] = p.id;
+      touch(g, c % g.w, Math.floor(c / g.w));
       cells++;
     }
   }
@@ -311,7 +371,7 @@ function wayHome(g: Game, p: Swimmer): Dir | null {
     first[c] = d;
     queue.push(c);
   }
-  for (let k = 0; k < queue.length; k++) {
+  for (let k = 0; k < queue.length && k < SEARCH_CAP; k++) {
     const c = queue[k];
     const x = c % g.w;
     const y = Math.floor(c / g.w);
@@ -336,10 +396,12 @@ export function fishDir(g: Game, p: Swimmer, rng: Rng): Dir {
   const ok = DIRS.filter((d) => canGo(g, p, d));
   if (!ok.length) return p.dir;
   const pick = () => ok[Math.floor(rng() * ok.length)];
+  const toward = (x: number, y: number) =>
+    ok.reduce((a, b) => (Math.hypot(p.cx + DX[b] - x, p.cy + DY[b] - y) < Math.hypot(p.cx + DX[a] - x, p.cy + DY[a] - y) ? b : a));
   const leaves = (d: Dir) => g.owner[(p.cy + DY[d]) * g.w + p.cx + DX[d]] !== p.id;
 
   if (!p.trail.length) {
-    const d = ok.includes(p.dir) && rng() > 0.12 ? p.dir : pick();
+    const d = ok.includes(p.dir) && rng() > 0.04 ? p.dir : pick();
     if (leaves(d)) {
       const [lo, hi] = g.level.loop;
       const len = () => lo + Math.floor(rng() * (hi - lo + 1));
@@ -361,7 +423,7 @@ export function fishDir(g: Game, p: Swimmer, rng: Rng): Dir {
     }
   }
   const child = g.players[0];
-  if (child.alive && Math.abs(child.cx - p.cx) + Math.abs(child.cy - p.cy) <= 3) p.plan = [];
+  if (child.alive && Math.abs(child.cx - p.cx) + Math.abs(child.cy - p.cy) <= 3 * RES) p.plan = [];
   while (p.plan.length && p.plan[0].steps <= 0) p.plan.shift();
   if (p.plan.length) {
     const leg = p.plan[0];
@@ -371,7 +433,7 @@ export function fishDir(g: Game, p: Swimmer, rng: Rng): Dir {
     }
     p.plan = [];
   }
-  return wayHome(g, p) ?? pick();
+  return wayHome(g, p) ?? toward(p.hx, p.hy);
 }
 
 function swim(g: Game, p: Swimmer, dts: number, rng: Rng, ev: Events) {
@@ -385,7 +447,11 @@ function swim(g: Game, p: Swimmer, dts: number, rng: Rng, ev: Events) {
       const gy = p.cy + DY[p.dir];
       p.goal = inside(g, gx, gy) ? gy * g.w + gx : -1;
     }
-    if (p.goal >= 0) p.target = Math.atan2(Math.floor(p.goal / g.w) + 0.5 - p.y, (p.goal % g.w) + 0.5 - p.x);
+    if (p.goal >= 0) {
+      const tx = (p.goal % g.w) + 0.5 + DX[p.dir] * FISH_LOOK;
+      const ty = Math.floor(p.goal / g.w) + 0.5 + DY[p.dir] * FISH_LOOK;
+      p.target = Math.atan2(ty - p.y, tx - p.x);
+    }
   }
   p.angle = turnToward(p.angle, p.target, p.turn * dts);
   const dist = p.speed * dts;
@@ -409,7 +475,7 @@ function swim(g: Game, p: Swimmer, dts: number, rng: Rng, ev: Events) {
     }
     if (p.trail.length) {
       const last = p.path[p.path.length - 1];
-      if (!last || Math.hypot(last[0] - p.x, last[1] - p.y) > 0.3) p.path.push([p.x, p.y]);
+      if (!last || Math.hypot(last[0] - p.x, last[1] - p.y) > 0.25 * RES) p.path.push([p.x, p.y]);
     }
   }
 }

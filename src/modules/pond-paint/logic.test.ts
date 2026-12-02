@@ -1,16 +1,19 @@
 import { describe, expect, it } from 'vitest';
 import { mulberry32 } from '../../platform/rng';
-import { areas, dirOf, HUMAN_WAIT, levelFor, newGame, share, turnToward, update, won, type Game } from './logic';
+import { areas, dirOf, HUMAN_WAIT, levelFor, newGame, PATCH, RES, share, takeDirty, turnToward, update, won, type Game } from './logic';
 
 const R = 0;
 const D = Math.PI / 2;
 const L = Math.PI;
 const U = -Math.PI / 2;
 
-/** A pond with only the child (5 cells a second), who starts in the middle of a 5 × 5 patch. */
+/** A pond `size` swimmer-widths wide with only the child (5 widths a second), who starts in a round patch. */
 function solo(size = 30): Game {
-  return newGame({ ...levelFor(10), size, bots: 0, speed: 5 }, mulberry32(1));
+  return newGame({ ...levelFor(10), size: size * RES, bots: 0, speed: 5 * RES }, mulberry32(1));
 }
+
+/** Cells in one round home patch. */
+const patchArea = areas(solo())[1];
 
 /** Steers the child at `angle` for `ms`, in 20 ms updates. */
 function steer(g: Game, angle: number, ms: number) {
@@ -39,11 +42,17 @@ describe('levels and headings', () => {
 });
 
 describe('newGame', () => {
-  it('gives the child and every fish a 5 × 5 patch', () => {
+  it('gives the child and every fish a round patch', () => {
     const g = newGame(levelFor(9), mulberry32(7));
     const a = areas(g);
     expect(g.players).toHaveLength(6);
-    for (let id = 1; id <= 6; id++) expect(a[id]).toBe(25);
+    for (let id = 1; id <= 6; id++) expect(a[id]).toBe(patchArea);
+    // A disc, not a square: close to πr², and the corner of the bounding square is water.
+    expect(patchArea).toBeGreaterThan(Math.PI * PATCH * PATCH * 0.85);
+    expect(patchArea).toBeLessThan(Math.PI * PATCH * PATCH * 1.2);
+    const me = g.players[0];
+    const m = Math.ceil(PATCH);
+    expect(g.owner[(me.cy - m) * g.w + me.cx - m]).toBe(0);
   });
 });
 
@@ -67,7 +76,26 @@ describe('swimming', () => {
     expect(evs.some((e) => e.claimed.some((c) => c.id === 1))).toBe(true);
     expect(me(g).trail).toEqual([]);
     expect(g.trail.every((t) => t === 0)).toBe(true);
-    expect(areas(g)[1]).toBeGreaterThan(before + 20);
+    expect(areas(g)[1]).toBeGreaterThan(before + 20 * RES * RES);
+  });
+
+  it('reports which cells changed owner, so the screen redraws only there', () => {
+    const g = solo();
+    const start = takeDirty(g)!;
+    expect(start.x1 - start.x0).toBe(2 * Math.floor(PATCH));
+    expect(takeDirty(g)).toBeNull();
+    steer(g, R, 1200);
+    expect(takeDirty(g)).toBeNull(); // a trail is not territory yet
+    steer(g, D, 1200);
+    steer(g, L, 1200);
+    steer(g, U, 1400);
+    const d = takeDirty(g)!;
+    for (let c = 0; c < g.owner.length; c++) {
+      if (g.owner[c] !== 1) continue;
+      const [x, y] = [c % g.w, Math.floor(c / g.w)];
+      const inPatch = Math.abs(x - start.x0 - PATCH) <= PATCH + 1 && Math.abs(y - start.y0 - PATCH) <= PATCH + 1;
+      if (!inPatch) expect(x >= d.x0 && x <= d.x1 && y >= d.y0 && y <= d.y1).toBe(true);
+    }
   });
 
   it('lays a trail joined edge to edge, even on a slant', () => {
@@ -92,7 +120,7 @@ describe('swimming', () => {
     const g = solo(16);
     steer(g, U, 3000);
     expect(me(g).y).toBeLessThan(0.01);
-    steer(g, U - 0.3, 300);
+    steer(g, U - 0.3, 600);
     expect(me(g).y).toBeLessThan(0.01);
     expect(me(g).alive).toBe(true);
   });
@@ -115,12 +143,12 @@ describe('swimming', () => {
 
 describe('fish', () => {
   it('crossing a fish trail pops the fish and empties its patch', () => {
-    const g = newGame({ ...levelFor(10), size: 30, bots: 1, speed: 5, botSpeed: 1e-6 }, mulberry32(1));
+    const g = newGame({ ...levelFor(10), size: 30 * RES, bots: 1, speed: 5 * RES, botSpeed: 1e-6 }, mulberry32(1));
     const fish = g.players[1];
     const row = me(g).cy;
-    // A trail of the fish's across the child's row, a few cells to the right.
-    for (let y = row - 2; y <= row + 2; y++) {
-      const c = y * g.w + me(g).cx + 5;
+    // A trail of the fish's across the child's row, just past the child's patch.
+    for (let y = row - 6; y <= row + 6; y++) {
+      const c = y * g.w + me(g).cx + Math.ceil(PATCH) + 4;
       g.trail[c] = 2;
       fish.trail.push(c);
     }
@@ -162,11 +190,11 @@ describe('the end', () => {
     const g = solo();
     g.owner.fill(0);
     update(g, 10, null, mulberry32(3));
-    expect(areas(g)[1]).toBe(25);
+    expect(areas(g)[1]).toBe(patchArea);
     expect(me(g).alive).toBe(true);
   });
   it('wins only with the whole pond, and fish wait when there is no free water', () => {
-    const g = newGame({ ...levelFor(10), size: 12, bots: 1 }, mulberry32(4));
+    const g = newGame({ ...levelFor(10), size: 12 * RES, bots: 1 }, mulberry32(4));
     g.owner.fill(1);
     update(g, 10, null, mulberry32(3)); // the fish has nothing left: popped
     expect(g.players[1].alive).toBe(false);

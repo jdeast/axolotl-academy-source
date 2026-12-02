@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { mulberry32 } from '../../platform/rng';
 import type { ModuleProps } from '../../platform/types';
-import { levelFor, newGame, share, update, won, WINS_KEY, type Game } from './logic';
+import { levelFor, newGame, RES, share, takeDirty, update, won, WINS_KEY, type Game } from './logic';
+import { Territory } from './smooth';
 import './pond-paint.css';
 
 // Pond Paint (G-06): glide out of your patch, loop back, and the loop becomes yours; paint the whole pond.
@@ -13,6 +14,8 @@ const FISH = ['🐟', '🐠', '🐡', '🦀', '🐙', '🦐', '🐢'];
 /** A joystick drag shorter than this (px) does not steer; the base follows a finger that moves further than STICK. */
 const DEAD = 10;
 const STICK = 60;
+/** Least ms between rebuilds of the territory outlines. */
+const REBUILD_MS = 120;
 const KEY_VEC: Record<string, [number, number]> = {
   ArrowUp: [0, -1],
   ArrowDown: [0, 1],
@@ -69,19 +72,42 @@ export default function PondPaint({ ctx }: ModuleProps) {
     let last = performance.now();
     let frame = 0;
     let shown = -1;
-    const mini = document.createElement('canvas');
-    mini.width = g.w;
-    mini.height = g.h;
-    const miniCtx = mini.getContext('2d')!;
-    const miniImg = miniCtx.createImageData(g.w, g.h);
+    // Territory is rebuilt only when it changes: one pixel per cell for the minimap, and smooth outlines
+    // (smooth.ts) for the pond, so edges follow curves rather than the grid's steps.
     const rgb = colors.map((c) => (c ? [1, 3, 5].map((k) => parseInt(c.slice(k, k + 2), 16)) : [0, 0, 0]));
+    const raw = document.createElement('canvas');
+    raw.width = g.w;
+    raw.height = g.h;
+    const rawCtx = raw.getContext('2d')!;
+    const rawImg = rawCtx.createImageData(g.w, g.h);
+    const territory = new Territory(g.w, g.h, colors.length);
+    let first = true;
+    let built = -1;
+    let builtAt = -Infinity;
+    const rebuild = (now: number) => {
+      if (built === g.version || now - builtAt < REBUILD_MS) return;
+      built = g.version;
+      builtAt = now;
+      const d = rawImg.data;
+      for (let k = 0; k < g.owner.length; k++) {
+        const o = g.owner[k];
+        d[k * 4] = rgb[o][0];
+        d[k * 4 + 1] = rgb[o][1];
+        d[k * 4 + 2] = rgb[o][2];
+        d[k * 4 + 3] = o ? 255 : 0;
+      }
+      rawCtx.putImageData(rawImg, 0, 0);
+      const changed = takeDirty(g);
+      territory.rebuild(g.owner, first ? null : changed);
+      first = false;
+    };
 
     const fit = () => {
       const dpr = Math.min(2, window.devicePixelRatio || 1);
       W = el.clientWidth;
       H = el.clientHeight;
-      // About 30 cells across the longer side of the screen.
-      cell = Math.max(16, Math.round(Math.max(W, H) / 30));
+      // About 30 swimmer-widths across the longer side of the screen.
+      cell = Math.max(16, Math.max(W, H) / 30) / RES;
       cv.width = Math.round(W * dpr);
       cv.height = Math.round(H * dpr);
       cv.style.width = `${W}px`;
@@ -92,38 +118,40 @@ export default function PondPaint({ ctx }: ModuleProps) {
     const ro = new ResizeObserver(fit);
     ro.observe(el);
 
-    const draw = () => {
+    const draw = (now: number) => {
+      rebuild(now);
       const c = cv.getContext('2d')!;
+      const unit = cell * RES;
       const me = g.players[0];
       // The camera keeps the child in the middle.
       const ox = W / 2 - me.x * cell;
       const oy = H / 2 - me.y * cell;
-      c.fillStyle = 'rgba(0, 0, 0, 0.35)';
+      c.fillStyle = '#10304d'; // beyond the pond's edge
       c.fillRect(0, 0, W, H);
       c.fillStyle = '#1d4f7a';
       c.fillRect(ox, oy, g.w * cell, g.h * cell);
-      // Faint grid dots so the water shows movement.
+      // Faint dots so the water shows movement.
       c.fillStyle = 'rgba(255, 255, 255, 0.08)';
-      const x0 = Math.max(0, Math.floor(-ox / cell));
-      const y0 = Math.max(0, Math.floor(-oy / cell));
-      const x1 = Math.min(g.w, Math.ceil((W - ox) / cell));
-      const y1 = Math.min(g.h, Math.ceil((H - oy) / cell));
-      for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) c.fillRect(ox + x * cell - 1, oy + y * cell - 1, 2, 2);
-      for (let y = y0; y < y1; y++) {
-        for (let x = x0; x < x1; x++) {
-          const o = g.owner[y * g.w + x];
-          if (!o) continue;
-          c.fillStyle = colors[o];
-          c.fillRect(Math.floor(ox + x * cell), Math.floor(oy + y * cell), Math.ceil(cell) + 1, Math.ceil(cell) + 1);
-        }
-      }
+      const u0 = Math.max(0, Math.floor(-ox / unit));
+      const v0 = Math.max(0, Math.floor(-oy / unit));
+      const u1 = Math.min(g.w / RES, Math.ceil((W - ox) / unit));
+      const v1 = Math.min(g.h / RES, Math.ceil((H - oy) / unit));
+      for (let v = v0; v < v1; v++) for (let u = u0; u < u1; u++) c.fillRect(ox + u * unit - 1, oy + v * unit - 1, 2, 2);
+      c.save();
+      c.translate(ox, oy);
+      c.scale(cell, cell);
+      c.beginPath();
+      c.rect(0, 0, g.w, g.h);
+      c.clip();
+      territory.draw(c, { x0: -ox / cell, y0: -oy / cell, x1: (W - ox) / cell, y1: (H - oy) / cell }, colors);
+      c.restore();
       c.lineCap = 'round';
       c.lineJoin = 'round';
       for (const p of g.players) {
         if (!p.alive || !p.path.length) continue;
         c.strokeStyle = colors[p.id];
         c.globalAlpha = 0.6;
-        c.lineWidth = cell * 0.55;
+        c.lineWidth = unit * 0.5;
         c.beginPath();
         c.moveTo(ox + p.path[0][0] * cell, oy + p.path[0][1] * cell);
         for (const [x, y] of p.path) c.lineTo(ox + x * cell, oy + y * cell);
@@ -137,12 +165,12 @@ export default function PondPaint({ ctx }: ModuleProps) {
         if (!p.alive) continue;
         const x = ox + p.x * cell;
         const y = oy + p.y * cell;
-        if (x < -cell * 2 || y < -cell * 2 || x > W + cell * 2 || y > H + cell * 2) continue;
-        const r = cell * (p.bot ? 0.75 : 0.9);
+        if (x < -unit * 2 || y < -unit * 2 || x > W + unit * 2 || y > H + unit * 2) continue;
+        const r = unit * (p.bot ? 0.75 : 0.9);
         c.globalAlpha = p.wait > 0 ? 0.5 : 1;
         c.fillStyle = colors[p.id];
         c.strokeStyle = '#fff';
-        c.lineWidth = Math.max(2, cell * 0.12);
+        c.lineWidth = Math.max(2, unit * 0.12);
         c.beginPath();
         c.arc(x, y, r, 0, Math.PI * 2);
         c.fill();
@@ -164,22 +192,13 @@ export default function PondPaint({ ctx }: ModuleProps) {
         c.fill();
       }
       // The minimap: the whole pond, top right.
-      const d = miniImg.data;
-      for (let k = 0; k < g.owner.length; k++) {
-        const o = g.owner[k];
-        const [r, gg, b] = o ? rgb[o] : [29, 79, 122];
-        d[k * 4] = r;
-        d[k * 4 + 1] = gg;
-        d[k * 4 + 2] = b;
-        d[k * 4 + 3] = 255;
-      }
-      miniCtx.putImageData(miniImg, 0, 0);
       const ms = Math.round(Math.min(110, Math.min(W, H) * 0.22));
       const mx = W - ms - 10;
       const my = 10;
       c.globalAlpha = 0.85;
-      c.imageSmoothingEnabled = false;
-      c.drawImage(mini, mx, my, ms, ms);
+      c.fillStyle = '#1d4f7a';
+      c.fillRect(mx, my, ms, ms);
+      c.drawImage(raw, mx, my, ms, ms);
       c.globalAlpha = 1;
       c.strokeStyle = 'rgba(255, 255, 255, 0.7)';
       c.lineWidth = 2;
@@ -218,7 +237,7 @@ export default function PondPaint({ ctx }: ModuleProps) {
           setFinished(true);
         }
       }
-      draw();
+      draw(now);
       frame = requestAnimationFrame(tick);
     };
     frame = requestAnimationFrame(tick);
