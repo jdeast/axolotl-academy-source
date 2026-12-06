@@ -110,6 +110,17 @@ Access is controlled by the parent's arcade setting (see Architecture, Economy).
 
 ---
 
+## doodle-guess (play, age 4+): family drawing game
+
+An original draw-and-guess party game for passing the tablet around. Not an arcade game (it is played together, so the arcade limit does not apply).
+
+- **Levels**: easy, medium, hard, as tiles (🐱 🟢, 🔤 🟡🟡, 🧠 🔴🔴🔴); the starting choice follows age (under 7 easy, under 10 medium) and the last pick is remembered. Word lists are data in `content/doodle-guess/words.json`. **Easy words each have an emoji picture** shown big above the word, so a drawer who cannot read knows what to draw (things: animals, food, toys, vehicles). Medium is harder things to draw (lighthouse, treasure chest); hard adds actions, feelings, and ideas (sneezing, tug of war, upside down).
+- **A turn**: 🙈 screen to hand the tablet to the drawer, tap to peek at the word (🔊 reads it, 🔀 swaps it), ✏️ ▶ to draw. Drawing: 8 colors, eraser, thin/thick, undo, clear; hold 👀 to see the word again. Everyone else guesses out loud; ✅ when someone gets it (🎉, a ⭐ for this sitting), 🤷 to show the answer. The answer is shown and read aloud, then 🔁 ✏️ for the next drawer.
+- **No pressure**: no score kept between visits, nothing lost. An optional ⏳ sand timer (off, 1:00, 1:30, 2:00) just shows the answer when it runs out.
+- Words are dealt from a shuffled deck per level, saved in `ctx.store`, so every word comes up once before any repeats. Pure `logic.ts`: list checks (every easy word has a picture, no repeats), level by age, deck shuffle and deal, sand timer.
+
+---
+
 ## pips-pond (play/home, age 3+): Pip's world
 
 Pip the axolotl is the host of the whole app and has a pond to look after. This is where rewards live.

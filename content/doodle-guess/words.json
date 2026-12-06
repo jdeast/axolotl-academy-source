@@ -1,0 +1,868 @@
+{
+ "easy": [
+  {
+   "word": "sun",
+   "picture": "☀️"
+  },
+  {
+   "word": "moon",
+   "picture": "🌙"
+  },
+  {
+   "word": "star",
+   "picture": "⭐"
+  },
+  {
+   "word": "cloud",
+   "picture": "☁️"
+  },
+  {
+   "word": "rainbow",
+   "picture": "🌈"
+  },
+  {
+   "word": "tree",
+   "picture": "🌳"
+  },
+  {
+   "word": "flower",
+   "picture": "🌸"
+  },
+  {
+   "word": "leaf",
+   "picture": "🍁"
+  },
+  {
+   "word": "cactus",
+   "picture": "🌵"
+  },
+  {
+   "word": "mushroom",
+   "picture": "🍄"
+  },
+  {
+   "word": "apple",
+   "picture": "🍎"
+  },
+  {
+   "word": "banana",
+   "picture": "🍌"
+  },
+  {
+   "word": "grapes",
+   "picture": "🍇"
+  },
+  {
+   "word": "strawberry",
+   "picture": "🍓"
+  },
+  {
+   "word": "watermelon",
+   "picture": "🍉"
+  },
+  {
+   "word": "cherries",
+   "picture": "🍒"
+  },
+  {
+   "word": "pear",
+   "picture": "🍐"
+  },
+  {
+   "word": "carrot",
+   "picture": "🥕"
+  },
+  {
+   "word": "ice cream",
+   "picture": "🍦"
+  },
+  {
+   "word": "pizza",
+   "picture": "🍕"
+  },
+  {
+   "word": "cake",
+   "picture": "🎂"
+  },
+  {
+   "word": "cupcake",
+   "picture": "🧁"
+  },
+  {
+   "word": "cookie",
+   "picture": "🍪"
+  },
+  {
+   "word": "lollipop",
+   "picture": "🍭"
+  },
+  {
+   "word": "hamburger",
+   "picture": "🍔"
+  },
+  {
+   "word": "egg",
+   "picture": "🥚"
+  },
+  {
+   "word": "cheese",
+   "picture": "🧀"
+  },
+  {
+   "word": "house",
+   "picture": "🏠"
+  },
+  {
+   "word": "castle",
+   "picture": "🏰"
+  },
+  {
+   "word": "tent",
+   "picture": "⛺"
+  },
+  {
+   "word": "car",
+   "picture": "🚗"
+  },
+  {
+   "word": "boat",
+   "picture": "⛵"
+  },
+  {
+   "word": "airplane",
+   "picture": "✈️"
+  },
+  {
+   "word": "rocket",
+   "picture": "🚀"
+  },
+  {
+   "word": "train",
+   "picture": "🚂"
+  },
+  {
+   "word": "bike",
+   "picture": "🚲"
+  },
+  {
+   "word": "ball",
+   "picture": "⚽"
+  },
+  {
+   "word": "balloon",
+   "picture": "🎈"
+  },
+  {
+   "word": "kite",
+   "picture": "🪁"
+  },
+  {
+   "word": "umbrella",
+   "picture": "☂️"
+  },
+  {
+   "word": "hat",
+   "picture": "🎩"
+  },
+  {
+   "word": "crown",
+   "picture": "👑"
+  },
+  {
+   "word": "shoe",
+   "picture": "👟"
+  },
+  {
+   "word": "sock",
+   "picture": "🧦"
+  },
+  {
+   "word": "glasses",
+   "picture": "👓"
+  },
+  {
+   "word": "key",
+   "picture": "🔑"
+  },
+  {
+   "word": "clock",
+   "picture": "⏰"
+  },
+  {
+   "word": "book",
+   "picture": "📖"
+  },
+  {
+   "word": "pencil",
+   "picture": "✏️"
+  },
+  {
+   "word": "bell",
+   "picture": "🔔"
+  },
+  {
+   "word": "drum",
+   "picture": "🥁"
+  },
+  {
+   "word": "guitar",
+   "picture": "🎸"
+  },
+  {
+   "word": "candle",
+   "picture": "🕯️"
+  },
+  {
+   "word": "door",
+   "picture": "🚪"
+  },
+  {
+   "word": "bed",
+   "picture": "🛏️"
+  },
+  {
+   "word": "chair",
+   "picture": "🪑"
+  },
+  {
+   "word": "cup",
+   "picture": "☕"
+  },
+  {
+   "word": "spoon",
+   "picture": "🥄"
+  },
+  {
+   "word": "cat",
+   "picture": "🐱"
+  },
+  {
+   "word": "dog",
+   "picture": "🐶"
+  },
+  {
+   "word": "fish",
+   "picture": "🐟"
+  },
+  {
+   "word": "bird",
+   "picture": "🐦"
+  },
+  {
+   "word": "snake",
+   "picture": "🐍"
+  },
+  {
+   "word": "snail",
+   "picture": "🐌"
+  },
+  {
+   "word": "spider",
+   "picture": "🕷️"
+  },
+  {
+   "word": "butterfly",
+   "picture": "🦋"
+  },
+  {
+   "word": "bee",
+   "picture": "🐝"
+  },
+  {
+   "word": "ladybug",
+   "picture": "🐞"
+  },
+  {
+   "word": "worm",
+   "picture": "🪱"
+  },
+  {
+   "word": "turtle",
+   "picture": "🐢"
+  },
+  {
+   "word": "pig",
+   "picture": "🐷"
+  },
+  {
+   "word": "duck",
+   "picture": "🦆"
+  },
+  {
+   "word": "mouse",
+   "picture": "🐭"
+  },
+  {
+   "word": "rabbit",
+   "picture": "🐰"
+  },
+  {
+   "word": "octopus",
+   "picture": "🐙"
+  },
+  {
+   "word": "crab",
+   "picture": "🦀"
+  },
+  {
+   "word": "whale",
+   "picture": "🐳"
+  },
+  {
+   "word": "dinosaur",
+   "picture": "🦕"
+  },
+  {
+   "word": "bone",
+   "picture": "🦴"
+  },
+  {
+   "word": "snowman",
+   "picture": "⛄"
+  },
+  {
+   "word": "snowflake",
+   "picture": "❄️"
+  },
+  {
+   "word": "fire",
+   "picture": "🔥"
+  },
+  {
+   "word": "lightning",
+   "picture": "⚡"
+  },
+  {
+   "word": "volcano",
+   "picture": "🌋"
+  },
+  {
+   "word": "heart",
+   "picture": "❤️"
+  },
+  {
+   "word": "ghost",
+   "picture": "👻"
+  },
+  {
+   "word": "robot",
+   "picture": "🤖"
+  },
+  {
+   "word": "hand",
+   "picture": "✋"
+  },
+  {
+   "word": "tooth",
+   "picture": "🦷"
+  }
+ ],
+ "medium": [
+  {
+   "word": "spider web"
+  },
+  {
+   "word": "treasure chest"
+  },
+  {
+   "word": "pirate ship"
+  },
+  {
+   "word": "fire truck"
+  },
+  {
+   "word": "school bus"
+  },
+  {
+   "word": "helicopter"
+  },
+  {
+   "word": "submarine"
+  },
+  {
+   "word": "lighthouse"
+  },
+  {
+   "word": "waterfall"
+  },
+  {
+   "word": "island"
+  },
+  {
+   "word": "mountain"
+  },
+  {
+   "word": "bridge"
+  },
+  {
+   "word": "igloo"
+  },
+  {
+   "word": "playground"
+  },
+  {
+   "word": "swing"
+  },
+  {
+   "word": "slide"
+  },
+  {
+   "word": "sandcastle"
+  },
+  {
+   "word": "swimming pool"
+  },
+  {
+   "word": "beach ball"
+  },
+  {
+   "word": "bucket"
+  },
+  {
+   "word": "campfire"
+  },
+  {
+   "word": "rain boots"
+  },
+  {
+   "word": "scarecrow"
+  },
+  {
+   "word": "windmill"
+  },
+  {
+   "word": "tractor"
+  },
+  {
+   "word": "barn"
+  },
+  {
+   "word": "nest"
+  },
+  {
+   "word": "beehive"
+  },
+  {
+   "word": "caterpillar"
+  },
+  {
+   "word": "jellyfish"
+  },
+  {
+   "word": "starfish"
+  },
+  {
+   "word": "seahorse"
+  },
+  {
+   "word": "shark"
+  },
+  {
+   "word": "penguin"
+  },
+  {
+   "word": "polar bear"
+  },
+  {
+   "word": "giraffe"
+  },
+  {
+   "word": "elephant"
+  },
+  {
+   "word": "kangaroo"
+  },
+  {
+   "word": "zebra"
+  },
+  {
+   "word": "monkey"
+  },
+  {
+   "word": "lion"
+  },
+  {
+   "word": "owl"
+  },
+  {
+   "word": "bat"
+  },
+  {
+   "word": "frog"
+  },
+  {
+   "word": "crocodile"
+  },
+  {
+   "word": "unicorn"
+  },
+  {
+   "word": "dragon"
+  },
+  {
+   "word": "mermaid"
+  },
+  {
+   "word": "wizard"
+  },
+  {
+   "word": "king"
+  },
+  {
+   "word": "queen"
+  },
+  {
+   "word": "astronaut"
+  },
+  {
+   "word": "alien"
+  },
+  {
+   "word": "spaceship"
+  },
+  {
+   "word": "teddy bear"
+  },
+  {
+   "word": "toothbrush"
+  },
+  {
+   "word": "hairbrush"
+  },
+  {
+   "word": "scissors"
+  },
+  {
+   "word": "ladder"
+  },
+  {
+   "word": "hammer"
+  },
+  {
+   "word": "flashlight"
+  },
+  {
+   "word": "backpack"
+  },
+  {
+   "word": "lunchbox"
+  },
+  {
+   "word": "sandwich"
+  },
+  {
+   "word": "popcorn"
+  },
+  {
+   "word": "pancakes"
+  },
+  {
+   "word": "birthday cake"
+  },
+  {
+   "word": "present"
+  },
+  {
+   "word": "party hat"
+  },
+  {
+   "word": "ice skates"
+  },
+  {
+   "word": "skateboard"
+  },
+  {
+   "word": "soccer goal"
+  },
+  {
+   "word": "trophy"
+  },
+  {
+   "word": "mailbox"
+  },
+  {
+   "word": "stop sign"
+  },
+  {
+   "word": "traffic light"
+  },
+  {
+   "word": "television"
+  },
+  {
+   "word": "computer"
+  },
+  {
+   "word": "telephone"
+  },
+  {
+   "word": "camera"
+  },
+  {
+   "word": "piano"
+  },
+  {
+   "word": "trumpet"
+  },
+  {
+   "word": "map"
+  },
+  {
+   "word": "compass"
+  },
+  {
+   "word": "magnifying glass"
+  },
+  {
+   "word": "hourglass"
+  },
+  {
+   "word": "fishing rod"
+  },
+  {
+   "word": "snow globe"
+  }
+ ],
+ "hard": [
+  {
+   "word": "brushing teeth"
+  },
+  {
+   "word": "sneezing"
+  },
+  {
+   "word": "hiccups"
+  },
+  {
+   "word": "yawning"
+  },
+  {
+   "word": "sleepwalking"
+  },
+  {
+   "word": "juggling"
+  },
+  {
+   "word": "jumping rope"
+  },
+  {
+   "word": "hide and seek"
+  },
+  {
+   "word": "tug of war"
+  },
+  {
+   "word": "snowball fight"
+  },
+  {
+   "word": "pillow fight"
+  },
+  {
+   "word": "roller coaster"
+  },
+  {
+   "word": "merry-go-round"
+  },
+  {
+   "word": "traffic jam"
+  },
+  {
+   "word": "birthday party"
+  },
+  {
+   "word": "sleepover"
+  },
+  {
+   "word": "camping"
+  },
+  {
+   "word": "picnic"
+  },
+  {
+   "word": "thunderstorm"
+  },
+  {
+   "word": "tornado"
+  },
+  {
+   "word": "earthquake"
+  },
+  {
+   "word": "sunset"
+  },
+  {
+   "word": "shadow"
+  },
+  {
+   "word": "echo"
+  },
+  {
+   "word": "reflection"
+  },
+  {
+   "word": "gravity"
+  },
+  {
+   "word": "magnet"
+  },
+  {
+   "word": "recycling"
+  },
+  {
+   "word": "homework"
+  },
+  {
+   "word": "haircut"
+  },
+  {
+   "word": "sunburn"
+  },
+  {
+   "word": "bubble bath"
+  },
+  {
+   "word": "blowing bubbles"
+  },
+  {
+   "word": "baking cookies"
+  },
+  {
+   "word": "walking the dog"
+  },
+  {
+   "word": "flying a kite"
+  },
+  {
+   "word": "building a snowman"
+  },
+  {
+   "word": "riding a horse"
+  },
+  {
+   "word": "climbing a tree"
+  },
+  {
+   "word": "catching a fish"
+  },
+  {
+   "word": "losing a tooth"
+  },
+  {
+   "word": "tying shoes"
+  },
+  {
+   "word": "washing dishes"
+  },
+  {
+   "word": "doing laundry"
+  },
+  {
+   "word": "grocery shopping"
+  },
+  {
+   "word": "planting seeds"
+  },
+  {
+   "word": "time machine"
+  },
+  {
+   "word": "treasure map"
+  },
+  {
+   "word": "haunted house"
+  },
+  {
+   "word": "lost and found"
+  },
+  {
+   "word": "upside down"
+  },
+  {
+   "word": "inside out"
+  },
+  {
+   "word": "invisible"
+  },
+  {
+   "word": "tiny"
+  },
+  {
+   "word": "enormous"
+  },
+  {
+   "word": "heavy"
+  },
+  {
+   "word": "slippery"
+  },
+  {
+   "word": "noisy"
+  },
+  {
+   "word": "quiet"
+  },
+  {
+   "word": "cold"
+  },
+  {
+   "word": "hot"
+  },
+  {
+   "word": "fast"
+  },
+  {
+   "word": "slow"
+  },
+  {
+   "word": "dizzy"
+  },
+  {
+   "word": "surprised"
+  },
+  {
+   "word": "sleepy"
+  },
+  {
+   "word": "hungry"
+  },
+  {
+   "word": "music"
+  },
+  {
+   "word": "dream"
+  },
+  {
+   "word": "wish"
+  },
+  {
+   "word": "secret"
+  },
+  {
+   "word": "surprise"
+  },
+  {
+   "word": "tickle"
+  },
+  {
+   "word": "whisper"
+  },
+  {
+   "word": "melting"
+  },
+  {
+   "word": "growing"
+  },
+  {
+   "word": "bouncing"
+  },
+  {
+   "word": "stretching"
+  },
+  {
+   "word": "balancing"
+  },
+  {
+   "word": "knock knock"
+  }
+ ]
+}

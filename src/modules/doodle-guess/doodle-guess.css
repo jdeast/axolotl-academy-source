@@ -1,0 +1,211 @@
+.dg {
+  position: relative;
+  height: 100%;
+  min-height: 0;
+}
+
+.dg-levels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 18px;
+  width: 100%;
+  max-width: 760px;
+  margin: auto;
+}
+
+.dg-level .tile-icon {
+  font-size: 5rem;
+}
+
+.dg-dots {
+  font-size: 1.4rem;
+  letter-spacing: 2px;
+}
+
+.dg-last {
+  outline: 5px solid var(--accent);
+}
+
+.dg-top {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  right: 16px;
+  width: auto;
+}
+
+.dg-draw .dg-top {
+  position: static;
+}
+
+.dg-hand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 28px 48px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.18);
+}
+
+.dg-hand-icon {
+  font-size: 7rem;
+  line-height: 1;
+  animation: dg-wiggle 1.6s ease-in-out infinite;
+}
+
+.dg-hand-text {
+  font-size: 2rem;
+}
+
+@keyframes dg-wiggle {
+  50% {
+    transform: rotate(-8deg) scale(1.05);
+  }
+}
+
+.dg-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  min-width: min(80vw, 320px);
+  padding: 24px 36px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.18);
+}
+
+.dg-picture {
+  font-size: min(12rem, 32vh);
+  line-height: 1.1;
+}
+
+.dg-word {
+  font-size: clamp(2.2rem, 7vw, 4rem);
+  font-weight: 800;
+  text-align: center;
+}
+
+.dg-word.small {
+  font-size: clamp(1.6rem, 5vw, 2.6rem);
+}
+
+.dg-row {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.dg-cheer {
+  font-size: 4rem;
+  animation: dg-bounce 0.8s ease-out 2;
+}
+
+@keyframes dg-bounce {
+  50% {
+    transform: translateY(-14px) scale(1.15);
+  }
+}
+
+.dg-draw {
+  gap: 10px;
+  padding-bottom: 10px;
+}
+
+.dg-sand {
+  height: 12px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.18);
+  overflow: hidden;
+}
+
+.dg-sand-fill {
+  height: 100%;
+  border-radius: 6px;
+  background: #ffd54f;
+  transition: width 0.25s linear;
+}
+
+.dg-stage {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  container-type: size;
+}
+
+.dg-canvas {
+  width: min(100cqw, 100cqh * 4 / 3);
+  aspect-ratio: 4 / 3;
+  border-radius: 18px;
+  background: #fff;
+  touch-action: none;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+}
+
+.dg-canvas.tall {
+  width: min(100cqw, 100cqh * 3 / 4);
+  aspect-ratio: 3 / 4;
+}
+
+.dg-peek {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+
+.dg-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+}
+
+.dg-color {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+}
+
+.dg-color[aria-pressed='true'],
+.dg-tool[aria-pressed='true'] {
+  box-shadow: 0 0 0 4px var(--accent);
+}
+
+.dg-tool {
+  padding: 0 16px;
+  justify-content: center;
+  min-width: 56px;
+}
+
+.dg-tool:disabled {
+  opacity: 0.4;
+}
+
+.dg-dot {
+  display: inline-block;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.dg-gap {
+  width: 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dg-hand-icon,
+  .dg-cheer {
+    animation: none;
+  }
+}

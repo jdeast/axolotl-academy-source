@@ -112,4 +112,12 @@ export const modules: ModuleManifest[] = [
     minAge: 5,
     load: () => import('../modules/pond-paint/PondPaint'),
   },
+  {
+    id: 'doodle-guess',
+    title: 'Doodle Guess',
+    icon: '🖍️',
+    category: 'play',
+    minAge: 4,
+    load: () => import('../modules/doodle-guess/DoodleGuess'),
+  },
 ];

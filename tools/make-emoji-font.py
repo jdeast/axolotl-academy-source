@@ -4,6 +4,7 @@ every emoji in the app (text, buttons, content files) use the same illustrated s
 
 Usage (Python 3 with fonttools and Pillow):
   git clone --depth 1 --filter=blob:none --sparse https://github.com/microsoft/fluentui-emoji.git <dir>
+  git -C <dir> sparse-checkout set --no-cone '/assets/*/metadata.json'
   python tools/make-emoji-font.py <dir>
 The script finds the emoji used under src/ and content/, checks out their 3D images (sparse), and writes the font.
 Re-run it after adding new emoji to the app; emoji missing from the font fall back to the device's own.
