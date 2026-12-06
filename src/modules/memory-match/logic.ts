@@ -1,12 +1,15 @@
 import type { Rng } from '../../platform/rng';
 
 // Memory Match: cards lie face down in pairs; turn two over, keep them if they match. One player (fewest flips is
-// the best) or two taking turns on one tablet (a miss passes the turn). Pure: dealing, flipping, turns, layout.
+// the best) or up to four taking turns on one tablet (a miss passes the turn). Pure: dealing, flipping, turns,
+// winners, layout.
+
+export const MAX_PLAYERS = 4;
 
 export interface Card {
   pic: string;
   matched: boolean;
-  /** Which player found the pair (0 or 1). */
+  /** Which player found the pair (0 to players - 1). */
   by: number;
 }
 
@@ -14,7 +17,8 @@ export interface Game {
   cards: Card[];
   /** Face-up cards that are not matched yet (at most two). */
   open: number[];
-  players: 1 | 2;
+  /** 1 to MAX_PLAYERS. */
+  players: number;
   turn: number;
   scores: number[];
   flips: number;
@@ -37,10 +41,11 @@ export function shuffle<T>(items: readonly T[], rng: Rng): T[] {
   return a;
 }
 
-export function newGame(pictures: readonly string[], pairs: number, players: 1 | 2, rng: Rng): Game {
+export function newGame(pictures: readonly string[], pairs: number, players: number, rng: Rng): Game {
   const pics = shuffle(pictures, rng).slice(0, pairs);
   const cards = shuffle([...pics, ...pics], rng).map((pic) => ({ pic, matched: false, by: -1 }));
-  return { cards, open: [], players, turn: 0, scores: players === 2 ? [0, 0] : [0], flips: 0 };
+  const n = Math.min(MAX_PLAYERS, Math.max(1, Math.round(players)));
+  return { cards, open: [], players: n, turn: 0, scores: new Array<number>(n).fill(0), flips: 0 };
 }
 
 /** Two unmatched cards are showing; they turn back over (and the turn passes) on the next tap or after a pause. */
@@ -67,6 +72,12 @@ export function flip(g0: Game, i: number): Game {
 }
 
 export const isDone = (g: Game): boolean => g.cards.every((c) => c.matched);
+
+/** The players with the most pairs (more than one on a tie). */
+export function winners(g: Game): number[] {
+  const top = Math.max(...g.scores);
+  return g.scores.flatMap((s, p) => (s === top ? [p] : []));
+}
 
 /** Columns and rows for `n` cards (each 3:4) in a box `aspect` = width / height, keeping the cards as big as possible. */
 export function gridFor(n: number, aspect: number): { cols: number; rows: number } {

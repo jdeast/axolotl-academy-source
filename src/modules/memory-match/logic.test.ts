@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { mulberry32 } from '../../platform/rng';
-import { flip, gridFor, isDone, needsSettle, newGame, pairsForAge, settle, type Game } from './logic';
+import { flip, gridFor, isDone, needsSettle, newGame, pairsForAge, settle, winners, type Game } from './logic';
 
 const PICS = ['🐱', '🐶', '🐟', '🐦', '🐢', '🐷', '🦆', '🐰'];
 
@@ -69,6 +69,29 @@ describe('flipping', () => {
     }
     expect(isDone(g)).toBe(true);
     expect(g.flips).toBe(10);
+  });
+});
+
+describe('more players', () => {
+  it('four players take turns in order, and a miss by the last goes back to the first', () => {
+    let g = newGame(PICS, 6, 4, mulberry32(8));
+    expect(g.scores).toEqual([0, 0, 0, 0]);
+    for (const expected of [1, 2, 3, 0]) {
+      const a = g.cards.findIndex((c) => !c.matched);
+      g = settle(flip(flip(g, a), missOf(g, a)));
+      expect(g.turn).toBe(expected);
+    }
+  });
+
+  it('player counts are kept between 1 and 4', () => {
+    expect(newGame(PICS, 3, 9, mulberry32(1)).scores).toHaveLength(4);
+    expect(newGame(PICS, 3, 0, mulberry32(1)).scores).toHaveLength(1);
+  });
+
+  it('the most pairs wins, and a tie has several winners', () => {
+    const g = newGame(PICS, 4, 3, mulberry32(1));
+    expect(winners({ ...g, scores: [1, 2, 1] })).toEqual([1]);
+    expect(winners({ ...g, scores: [2, 0, 2] })).toEqual([0, 2]);
   });
 });
 

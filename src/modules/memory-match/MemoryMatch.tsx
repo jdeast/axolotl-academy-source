@@ -2,29 +2,37 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { mulberry32 } from '../../platform/rng';
 import type { ModuleProps } from '../../platform/types';
 import data from '../../../content/memory-match/pictures.json';
-import { flip, gridFor, isDone, needsSettle, newGame, pairsForAge, settle, type Game } from './logic';
+import { flip, gridFor, isDone, MAX_PLAYERS, needsSettle, newGame, pairsForAge, settle, winners, type Game } from './logic';
 import './memory-match.css';
 
 // Memory Match: pick how many cards (shown as a little card grid) and 👤 or 👥, then find the pairs. A miss turns
-// back after a pause, or at once on the next tap. One player keeps a 🏆 for the fewest flips per size; two players
-// each get a color and a count. No timer.
+// back after a pause, or at once on the next tap. One player keeps a 🏆 for the fewest flips per size; two to four
+// players pass the tablet, each with a color and a count. No timer.
 
 const PICTURES: string[] = data.pictures;
 const PLAYERS_KEY = 'players';
 const PAIRS_KEY = 'pairs';
 const bestKey = (pairs: number) => `best:${pairs}`;
 const MISS_MS = 1100;
+const COUNTS = Array.from({ length: MAX_PLAYERS }, (_, i) => i + 1);
+
+/** One color per player from the skin's game colors (red, blue, green, purple in the default skin). */
+function playerColors(game: string[]): string[] {
+  const fallback = ['#e53935', '#1e88e5', '#43a047', '#8e24aa'];
+  return [0, 3, 4, 5].map((k, i) => game[k] ?? fallback[i]);
+}
 
 export default function MemoryMatch({ ctx }: ModuleProps) {
   const age = new Date().getFullYear() - ctx.profile.birthYear;
   const options = pairsForAge(age);
-  const [players, setPlayers] = useState<1 | 2>(1);
+  const [players, setPlayers] = useState(1);
+  const colors = playerColors(ctx.skin.gameColors);
   const [lastPairs, setLastPairs] = useState<number | null>(null);
   const [pairs, setPairs] = useState<number | null>(null);
 
   useEffect(() => {
-    void Promise.all([ctx.store.get<1 | 2>(PLAYERS_KEY, 1), ctx.store.get<number | null>(PAIRS_KEY, null)]).then(([p, n]) => {
-      setPlayers(p === 2 ? 2 : 1);
+    void Promise.all([ctx.store.get<number>(PLAYERS_KEY, 1), ctx.store.get<number | null>(PAIRS_KEY, null)]).then(([p, n]) => {
+      setPlayers(COUNTS.includes(p) ? p : 1);
       setLastPairs(n);
     });
   }, [ctx.store]);
@@ -38,18 +46,22 @@ export default function MemoryMatch({ ctx }: ModuleProps) {
           ← 🏠
         </button>
         <div className="mm-players">
-          {([1, 2] as const).map((p) => (
+          {COUNTS.map((p) => (
             <button
               key={p}
-              className="pill"
+              className="pill mm-count"
               aria-pressed={players === p}
-              aria-label={p === 1 ? 'One player' : 'Two players'}
+              aria-label={p === 1 ? 'One player' : `${p} players`}
               onClick={() => {
                 setPlayers(p);
                 void ctx.store.set(PLAYERS_KEY, p);
               }}
             >
-              {p === 1 ? '👤' : '👥'}
+              {p === 1 ? (
+                '👤'
+              ) : (
+                colors.slice(0, p).map((c, k) => <span key={k} className="mm-chip" style={{ background: c }} />)
+              )}
             </button>
           ))}
         </div>
@@ -83,8 +95,8 @@ export default function MemoryMatch({ ctx }: ModuleProps) {
   );
 }
 
-function Play({ ctx, pairs, players, onBack }: { ctx: ModuleProps['ctx']; pairs: number; players: 1 | 2; onBack: () => void }) {
-  const colors = [ctx.skin.gameColors[0] ?? '#e53935', ctx.skin.gameColors[3] ?? '#1e88e5'];
+function Play({ ctx, pairs, players, onBack }: { ctx: ModuleProps['ctx']; pairs: number; players: number; onBack: () => void }) {
+  const colors = playerColors(ctx.skin.gameColors);
   const deal = () => newGame(PICTURES, pairs, players, mulberry32(Date.now() % 2147483647));
   const [game, setGame] = useState<Game>(deal);
   const [best, setBest] = useState<number | null>(null);
@@ -143,7 +155,7 @@ function Play({ ctx, pairs, players, onBack }: { ctx: ModuleProps['ctx']; pairs:
   const { cols, rows } = gridFor(game.cards.length, box.w / Math.max(1, box.h));
   const gap = 8;
   const cardW = Math.max(20, Math.min((box.w - gap * (cols - 1)) / cols, ((box.h - gap * (rows - 1)) / rows) * 0.75));
-  const winner = players === 2 && done ? (game.scores[0] === game.scores[1] ? -1 : game.scores[0] > game.scores[1] ? 0 : 1) : null;
+  const won = players > 1 && done ? winners(game) : null;
 
   return (
     <main className="screen mm mm-play">
@@ -151,9 +163,9 @@ function Play({ ctx, pairs, players, onBack }: { ctx: ModuleProps['ctx']; pairs:
         <button className="pill" onClick={onBack} aria-label="Back">
           ←
         </button>
-        {players === 2 ? (
+        {players > 1 ? (
           <div className="mm-players">
-            {[0, 1].map((p) => (
+            {game.scores.map((_, p) => (
               <span key={p} className={`pill mm-score${game.turn === p && !done ? ' mm-turn' : ''}`} aria-label={`Player ${p + 1}: ${game.scores[p]} pairs`}>
                 <span className="mm-chip" style={{ background: colors[p] }} />
                 {game.scores[p]}
@@ -179,7 +191,7 @@ function Play({ ctx, pairs, players, onBack }: { ctx: ModuleProps['ctx']; pairs:
                 key={i}
                 type="button"
                 className={`mm-card${up ? ' up' : ''}${c.matched ? ' found' : ''}`}
-                style={{ width: cardW, ['--who' as string]: players === 2 && c.matched ? colors[c.by] : 'transparent' }}
+                style={{ width: cardW, ['--who' as string]: players > 1 && c.matched ? colors[c.by] : 'transparent' }}
                 aria-label={up ? c.pic : 'Card'}
                 onClick={() => tap(i)}
               >
@@ -196,8 +208,11 @@ function Play({ ctx, pairs, players, onBack }: { ctx: ModuleProps['ctx']; pairs:
         {done && (
           <div className="mm-done">
             <span className="mm-cheer">
-              {winner === null ? (newBest ? '🏆' : '🎉') : winner === -1 ? '🤝' : <span className="mm-chip big" style={{ background: colors[winner] }} />}
-              {winner !== null && winner >= 0 && ' 🎉'}
+              {won === null
+                ? newBest
+                  ? '🏆'
+                  : '🎉'
+                : [...won.map((p) => <span key={p} className="mm-chip big" style={{ background: colors[p] }} />), won.length > 1 ? ' 🤝' : ' 🎉']}
             </span>
             <button className="pill big" onClick={again} aria-label="Play again">
               🔁

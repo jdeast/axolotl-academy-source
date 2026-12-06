@@ -5,12 +5,21 @@
 
 .mm-players {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 10px;
 }
 
 .mm-players .pill[aria-pressed='true'] {
   background: var(--accent);
   color: var(--ink);
+}
+
+.mm-count {
+  gap: 4px;
+  padding: 0 16px;
+  justify-content: center;
+  min-width: 56px;
 }
 
 .mm-sizes {
@@ -62,6 +71,7 @@
 .mm-chip.big {
   width: 52px;
   height: 52px;
+  margin: 0 4px;
   vertical-align: middle;
 }
 
