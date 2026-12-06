@@ -1,0 +1,162 @@
+.mm {
+  height: 100%;
+  min-height: 0;
+}
+
+.mm-players {
+  display: flex;
+  gap: 10px;
+}
+
+.mm-players .pill[aria-pressed='true'] {
+  background: var(--accent);
+  color: var(--ink);
+}
+
+.mm-sizes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px;
+  width: 100%;
+  max-width: 900px;
+  margin: auto;
+}
+
+.mm-last {
+  outline: 5px solid var(--accent);
+}
+
+.mm-mini {
+  display: grid;
+  gap: 4px;
+  width: 70%;
+  aspect-ratio: 4 / 3;
+}
+
+.mm-mini span {
+  border-radius: 3px;
+  background: var(--accent);
+}
+
+.mm-play {
+  gap: 12px;
+}
+
+.mm-score {
+  gap: 8px;
+  padding: 0 18px;
+}
+
+.mm-turn {
+  box-shadow: 0 0 0 4px var(--accent);
+}
+
+.mm-chip {
+  display: inline-block;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+}
+
+.mm-chip.big {
+  width: 52px;
+  height: 52px;
+  vertical-align: middle;
+}
+
+.mm-best {
+  margin-left: 14px;
+}
+
+.mm-stage {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+}
+
+.mm-grid {
+  display: grid;
+  justify-content: center;
+}
+
+.mm-card {
+  aspect-ratio: 3 / 4;
+  padding: 0;
+  background: none;
+  perspective: 600px;
+}
+
+.mm-inner {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.3s;
+  transform-style: preserve-3d;
+}
+
+.mm-card.up .mm-inner {
+  transform: rotateY(180deg);
+}
+
+.mm-back,
+.mm-face {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  backface-visibility: hidden;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.2);
+}
+
+.mm-back {
+  font-size: 1.6rem;
+  background: repeating-linear-gradient(45deg, var(--accent) 0 10px, color-mix(in srgb, var(--accent) 80%, #fff) 10px 20px);
+}
+
+.mm-face {
+  transform: rotateY(180deg);
+  background: #fff;
+  line-height: 1;
+}
+
+.mm-card.found .mm-face {
+  outline: 5px solid var(--who);
+  outline-offset: -5px;
+  animation: mm-pop 0.35s ease-out;
+}
+
+@keyframes mm-pop {
+  50% {
+    scale: 1.08;
+  }
+}
+
+.mm-done {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.35);
+  border-radius: 16px;
+}
+
+.mm-cheer {
+  font-size: 4rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mm-inner {
+    transition: none;
+  }
+
+  .mm-card.found .mm-face {
+    animation: none;
+  }
+}
