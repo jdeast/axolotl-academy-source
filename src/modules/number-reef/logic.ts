@@ -1,6 +1,7 @@
 import { nextTrial, planSession, type Session, type Slot } from '../../learning/planner';
 import { fluencyThreshold, isDue, newItemState, updateItem } from '../../learning/scheduler';
 import type { Deck, InputMode, Item, ItemState, Trial } from '../../learning/types';
+import { EASY_YEARS, MIN_SHOWN } from '../../platform/levels';
 import type { Rng } from '../../platform/rng';
 
 // Number Reef rules. Pure: time, randomness, and latency come in as arguments. UI lives in NumberReef.tsx.
@@ -59,11 +60,24 @@ export const openedByProgress = (d: DeckInfo, age: number) => d.minAge > age;
  * A deck this many years below her age is well under her ability: it earns no pearls or arcade time (she can still
  * practise it), and its unseen facts are asked cold instead of taught.
  */
-export const WELL_BELOW_YEARS = 3;
+export const WELL_BELOW_YEARS = EASY_YEARS;
 export const isWellBelow = (deckId: string, age: number) => {
   const info = DECKS.find((d) => d.id === deckId);
   return !!info && age >= info.minAge + WELL_BELOW_YEARS;
 };
+
+/**
+ * Deck tiles in order: sets at her level first. Sets well below her are hidden (a grown-up can show them again);
+ * when that would leave fewer than MIN_SHOWN, the hardest of them stay, last and marked as earning no pearls.
+ */
+export function shownDecks(open: DeckInfo[], age: number, showEasy: boolean): DeckInfo[] {
+  const atLevel = open.filter((d) => !isWellBelow(d.id, age));
+  const below = open.filter((d) => isWellBelow(d.id, age));
+  if (showEasy) return [...atLevel, ...below];
+  const room = Math.max(0, MIN_SHOWN - atLevel.length);
+  const hardest = [...below].sort((a, b) => b.minAge - a.minAge).slice(0, room);
+  return [...atLevel, ...below.filter((d) => hardest.includes(d))];
+}
 
 /** The deck as this child gets it: checks of unseen facts when it is well below her age. */
 export const deckForChild = (deck: Deck, age: number): Deck =>

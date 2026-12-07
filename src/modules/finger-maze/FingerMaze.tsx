@@ -1,12 +1,14 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { shownRungs, showsEasy, useLadderWins } from '../../platform/levels';
 import { mulberry32 } from '../../platform/rng';
 import type { ModuleProps } from '../../platform/types';
-import { dims, E, follow, generate, goalOf, N, S, sizesForAge, solve, W, type Maze } from './logic';
+import { countsAsWin, dims, E, follow, generate, goalOf, N, S, SIZE_LADDER, solve, W, type Maze } from './logic';
 import './finger-maze.css';
 
 // Finger Maze: pick a size (each tile shows a little maze of that size), then drag the mascot from the top-left
 // corner to the ⭐. The trail follows the finger through open passages only; sliding back rubs it out. 💡 shows the
-// way for a moment. A new maze every time; finished mazes are counted, nothing else.
+// way for a moment. A new maze every time; finished mazes are counted. Bigger sizes open by age, or after three
+// solves without 💡 at the biggest open size (✨ marks those); sizes far below her age are hidden (platform/levels.ts).
 
 const SIZE_KEY = 'size';
 const SOLVED_KEY = 'solved';
@@ -14,7 +16,8 @@ const HINT_MS = 1600;
 
 export default function FingerMaze({ ctx }: ModuleProps) {
   const age = new Date().getFullYear() - ctx.profile.birthYear;
-  const sizes = sizesForAge(age);
+  const { wins, win } = useLadderWins(ctx.store);
+  const sizes = shownRungs(SIZE_LADDER, age, wins ?? {}, showsEasy(ctx.settings));
   const [size, setSize] = useState<number | null>(null);
   const [last, setLast] = useState<number | null>(null);
   const [solved, setSolved] = useState(0);
@@ -32,7 +35,8 @@ export default function FingerMaze({ ctx }: ModuleProps) {
         ctx={ctx}
         size={size}
         solved={solved}
-        onSolved={() => {
+        onSolved={(hinted) => {
+          if (countsAsWin(hinted)) win(size);
           setSolved((n) => {
             void ctx.store.set(SOLVED_KEY, n + 1);
             return n + 1;
@@ -41,6 +45,8 @@ export default function FingerMaze({ ctx }: ModuleProps) {
         onBack={() => setSize(null)}
       />
     );
+
+  if (!wins) return <main className="screen fm" />;
 
   return (
     <main className="screen fm">
@@ -53,12 +59,12 @@ export default function FingerMaze({ ctx }: ModuleProps) {
         </span>
       </header>
       <div className="fm-sizes">
-        {sizes.map((s) => (
+        {sizes.map(({ value: s, earned }) => (
           <button
             key={s}
             type="button"
             className={`tile fm-size${s === last ? ' fm-last' : ''}`}
-            aria-label={`Maze size ${s}`}
+            aria-label={`Maze size ${s}${earned ? ', new' : ''}`}
             onClick={() => {
               ctx.audio.play('tap');
               setLast(s);
@@ -67,6 +73,7 @@ export default function FingerMaze({ ctx }: ModuleProps) {
             }}
           >
             <Preview size={s} />
+            {earned && <span className="earned" aria-hidden>✨</span>}
           </button>
         ))}
       </div>
@@ -107,13 +114,14 @@ function drawWalls(g: CanvasRenderingContext2D, m: Maze, cell: number, ox: numbe
   g.stroke();
 }
 
-function Play({ ctx, size, solved, onSolved, onBack }: { ctx: ModuleProps['ctx']; size: number; solved: number; onSolved: () => void; onBack: () => void }) {
+function Play({ ctx, size, solved, onSolved, onBack }: { ctx: ModuleProps['ctx']; size: number; solved: number; onSolved: (hinted: boolean) => void; onBack: () => void }) {
   const stage = useRef<HTMLDivElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
   const [box, setBox] = useState<{ w: number; h: number } | null>(null);
   const [maze, setMaze] = useState<Maze | null>(null);
   const [path, setPath] = useState<number[]>([0]);
   const [hint, setHint] = useState(false);
+  const hinted = useRef(false);
   const dragging = useRef(false);
   const done = maze !== null && path[path.length - 1] === goalOf(maze);
 
@@ -131,6 +139,7 @@ function Play({ ctx, size, solved, onSolved, onBack }: { ctx: ModuleProps['ctx']
     setMaze(generate(cols, rows, mulberry32(Date.now() % 2147483647)));
     setPath([0]);
     setHint(false);
+    hinted.current = false;
   };
   // The maze's shape follows the screen when it is first laid out.
   useEffect(() => {
@@ -206,7 +215,7 @@ function Play({ ctx, size, solved, onSolved, onBack }: { ctx: ModuleProps['ctx']
     if (next[next.length - 1] === goalOf(maze)) {
       dragging.current = false;
       ctx.audio.play('done');
-      onSolved();
+      onSolved(hinted.current);
     } else if (next.length > path.length) ctx.audio.play('tap');
   };
 
@@ -220,7 +229,10 @@ function Play({ ctx, size, solved, onSolved, onBack }: { ctx: ModuleProps['ctx']
           ⭐ {solved}
         </span>
         <div className="fm-tools">
-          <button className="pill" onClick={() => setHint(true)} aria-label="Show the way" disabled={done}>
+          <button className="pill" onClick={() => {
+              hinted.current = true;
+              setHint(true);
+            }} aria-label="Show the way" disabled={done}>
             💡
           </button>
           <button className="pill" onClick={fresh} aria-label="New maze">

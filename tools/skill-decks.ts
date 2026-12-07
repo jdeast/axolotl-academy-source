@@ -7,6 +7,11 @@ const NUM = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eig
 const TENS = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety'];
 const TEENS = ['ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'];
 
+/** Youngest age each group suits (learning/placement.ts): older children are checked on these, not taught them. */
+export const CLOCK_AGES = { oclock: 5, half: 6, 'quarter-past': 7, 'quarter-to': 7, 'five-minutes': 8 };
+export const COIN_AGES = { pennies: 5, nickels: 6, dimes: 6, quarters: 7, dollars: 8, change: 8 };
+export const FRACTION_AGES = { 'halves-quarters': 7, 'thirds-sixths': 8, 'fifths-tenths': 9, eighths: 9, equivalent: 9 };
+
 /** 0 to 99 in words. */
 export function words(n: number): string {
   if (n < 10) return NUM[n];
@@ -50,7 +55,7 @@ export function clockDeck(): Deck {
         const text = `${h}:${String(m).padStart(2, '0')}`;
         items.push({ id: `c-${h}-${m}`, prompt: text, answer: text, group, hint: clockHint(h, m), model: { kind: 'clock', h, m, say: clockSay(h, m) } });
       }
-  return { id: 'clock-shop', title: 'Clock Shop', groups: groups.map(([g]) => g), items, recallMs: 6000 };
+  return { id: 'clock-shop', title: 'Clock Shop', groups: groups.map(([g]) => g), groupAges: CLOCK_AGES, items, recallMs: 6000 };
 }
 
 // ---- Coin Counter -------------------------------------------------------------------------------------------------
@@ -117,7 +122,7 @@ export function coinDeck(): Deck {
       model: { kind: 'coins', cents: change, allowed, best: fewestCoins(change, allowed), thing, price, paid: 100, say: `It costs ${moneySay(price)}. You pay one dollar. Give the change.` },
     });
   }
-  return { id: 'coin-counter', title: 'Coin Counter', groups: [...plan.map(([g]) => g), 'change'], items, recallMs: 8000 };
+  return { id: 'coin-counter', title: 'Coin Counter', groups: [...plan.map(([g]) => g), 'change'], groupAges: COIN_AGES, items, recallMs: 8000 };
 }
 
 function hintFor(cents: number, allowed: number[]): string {
@@ -177,7 +182,7 @@ export function fractionDeck(): Deck {
       model: { kind: 'pizza', k, n: d, fixedN: d, a, b, say: `${fractionSay(a, b)} is how many ${PART[d][1]}? Show it.` },
     });
   }
-  return { id: 'fraction-kitchen', title: 'Fraction Kitchen', groups: [...plan.map(([g]) => g), 'equivalent'], items, recallMs: 6000 };
+  return { id: 'fraction-kitchen', title: 'Fraction Kitchen', groups: [...plan.map(([g]) => g), 'equivalent'], groupAges: FRACTION_AGES, items, recallMs: 6000 };
 }
 
 export const SKILL_DECKS = () => [clockDeck(), coinDeck(), fractionDeck()];

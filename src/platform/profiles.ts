@@ -114,10 +114,22 @@ export function suggestInput(existing: Profile[], year: number): ProfileInput {
   return { name: '', birthYear: year - 6, avatar, color };
 }
 
-/** Modules this profile may see: old enough, and enabled by the parent. */
+/** Shows a module's too-easy levels (and the module itself, once outgrown) again. Read by modules as ctx.settings.showEasy. */
+export const showsEasyFor = (p: Profile, id: string) => p.moduleSettings[id]?.showEasy === true;
+
+export const setShowEasy = (p: Profile, id: string, on: boolean): Profile => ({
+  ...p,
+  moduleSettings: { ...p.moduleSettings, [id]: { ...p.moduleSettings[id], showEasy: on } },
+});
+
+/** True when the whole module is too easy for her age (and a grown-up has not shown it again). */
+export const isOutgrown = (m: ModuleManifest, p: Profile, year: number) =>
+  m.outgrownAt !== undefined && ageOf(p, year) >= m.outgrownAt && !showsEasyFor(p, m.id);
+
+/** Modules this profile may see: old enough, not outgrown, and enabled by the parent. */
 export function visibleModules(all: ModuleManifest[], p: Profile, year: number): ModuleManifest[] {
   const age = ageOf(p, year);
-  return all.filter((m) => m.minAge <= age && isModuleEnabled(p, m.id));
+  return all.filter((m) => m.minAge <= age && !isOutgrown(m, p, year) && isModuleEnabled(p, m.id));
 }
 
 /** Reads profiles, dropping anything malformed and filling fields added after a profile was saved. */

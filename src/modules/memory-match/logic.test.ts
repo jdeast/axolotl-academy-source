@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { mulberry32 } from '../../platform/rng';
-import { flip, gridFor, isDone, needsSettle, newGame, pairsForAge, settle, winners, type Game } from './logic';
+import { flip, gridFor, isDone, needsSettle, newGame, PAIRS_LADDER, isGoodGame, settle, winners, type Game } from './logic';
 
 const PICS = ['🐱', '🐶', '🐟', '🐦', '🐢', '🐷', '🦆', '🐰'];
 
@@ -17,8 +17,10 @@ describe('dealing', () => {
   });
 
   it('offers small games to young players', () => {
-    expect(Math.max(...pairsForAge(4))).toBeLessThanOrEqual(6);
-    expect(Math.max(...pairsForAge(10))).toBe(18);
+    const upTo = (age: number) => PAIRS_LADDER.filter((r) => r.minAge <= age).map((r) => r.value);
+    expect(Math.max(...upTo(4))).toBeLessThanOrEqual(6);
+    expect(Math.max(...upTo(10))).toBe(18);
+    expect(isGoodGame({ ...newGame(['a', 'b'], 2, 1, () => 0.5), flips: 4 })).toBe(false); // not finished
   });
 });
 

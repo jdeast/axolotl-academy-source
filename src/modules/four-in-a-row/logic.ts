@@ -1,14 +1,29 @@
+import type { Rung } from '../../platform/levels';
 import type { Rng } from '../../platform/rng';
 
 // Four in a Row: drop pieces into a 7 × 6 board; four in a line (across, down, or slanted) wins. Two players on one
-// tablet, or one player against the computer at three strengths. Pure: board, drops, wins, and the computer's move.
+// tablet, or one player against the computer at four strengths. Pure: board, drops, wins, and the computer's move.
 
 export const COLS = 7;
 export const ROWS = 6;
 /** 0 empty, 1 first player, 2 second player (or the computer). Row 0 is the top. */
 export type Cell = 0 | 1 | 2;
 export type Board = Cell[];
-export type Ai = 'easy' | 'medium' | 'hard';
+export type Ai = 'easy' | 'medium' | 'hard' | 'expert';
+
+/**
+ * Computer strengths, easiest first, with the youngest age each suits (platform/levels.ts). A stronger one opens by
+ * age, or by beating the strongest open one WINS_TO_OPEN times.
+ */
+export const AI_LADDER: Rung<Ai>[] = [
+  { value: 'easy', minAge: 4 },
+  { value: 'medium', minAge: 5 },
+  { value: 'hard', minAge: 7 },
+  { value: 'expert', minAge: 10 },
+];
+
+/** How many moves ahead (beyond its own) the looking-ahead strengths search. */
+export const LOOKAHEAD: Partial<Record<Ai, number>> = { hard: 5, expert: 7 };
 
 export const emptyBoard = (): Board => new Array<Cell>(COLS * ROWS).fill(0);
 export const other = (p: 1 | 2): 1 | 2 => (p === 1 ? 2 : 1);
@@ -141,7 +156,7 @@ export function aiMove(b: Board, me: 1 | 2, ai: Ai, rng: Rng): number {
   let picks: number[] = [];
   for (const c of ORDER) {
     if (!cols.includes(c)) continue;
-    const v = -negamax(drop(b, c, me)!.board, other(me), 5, -Infinity, Infinity);
+    const v = -negamax(drop(b, c, me)!.board, other(me), LOOKAHEAD[ai] ?? 5, -Infinity, Infinity);
     if (v > best) {
       best = v;
       picks = [c];

@@ -18,6 +18,8 @@ import {
   suggestInput,
   validateProfile,
   visibleModules,
+  setShowEasy,
+  showsEasyFor,
   type ProfileInput,
 } from './profiles';
 import { createStorage, memoryBackend } from './storage';
@@ -77,6 +79,15 @@ describe('age and visibility', () => {
     expect(visibleModules(mods, p, YEAR).map((m) => m.id)).toEqual(['a', 'b']);
     expect(visibleModules(mods, p, YEAR + 2).map((m) => m.id)).toEqual(['a', 'b', 'c']);
     expect(visibleModules(mods, { ...p, enabledModules: ['b', 'c'] }, YEAR).map((m) => m.id)).toEqual(['b']);
+  });
+
+  it('hides outgrown modules until a grown-up shows easy things again', () => {
+    const p = makeProfile(input({ birthYear: 2021 }), 'p');
+    const old: ModuleManifest[] = [...mods, { id: 'd', title: 'D', icon: '', category: 'learn', minAge: 3, outgrownAt: 5 }];
+    expect(visibleModules(old, p, YEAR - 1).map((m) => m.id)).toContain('d');
+    expect(visibleModules(old, p, YEAR).map((m) => m.id)).not.toContain('d');
+    expect(visibleModules(old, setShowEasy(p, 'd', true), YEAR).map((m) => m.id)).toContain('d');
+    expect(showsEasyFor(setShowEasy(p, 'd', true), 'd')).toBe(true);
   });
 
   it('offers birth years youngest first, within bounds', () => {

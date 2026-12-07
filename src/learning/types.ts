@@ -26,6 +26,10 @@ export interface Deck {
    * answers skips the lessons; one she misses is taught as usual. For decks an older child may largely know already.
    */
   checkUnseen?: boolean;
+  /** Like checkUnseen, for these groups only: their unseen items are asked cold, the rest introduced in order. */
+  checkGroups?: string[];
+  /** Youngest age each group suits, for placing a child by age (placement.ts). Groups not listed suit any age. */
+  groupAges?: Record<string, number>;
   /**
    * Time allowed to work an answer out, beyond typing it, before it counts as fluent (default RECALL_ALLOWANCE_MS).
    * Larger for decks that take a few steps, such as 2-digit × 1-digit.

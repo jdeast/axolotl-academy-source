@@ -1,3 +1,4 @@
+import type { Rung } from '../../platform/levels';
 import type { Rng } from '../../platform/rng';
 
 // Puzzle Pool rules (G-05). Positions are in cell units: the board spans [0, cols] × [0, rows], and piece i
@@ -12,10 +13,9 @@ export const MIN_PIECE_PX = 36;
 /** How close (in cells) a dropped piece must be to its spot to snap in. */
 export const SNAP = 0.35;
 
-export function countsForAge(age: number): number[] {
-  const [lo, hi] = age < 5 ? [4, 9] : age < 7 ? [4, 25] : age < 9 ? [9, 64] : [16, 150];
-  return COUNTS.filter((n) => n >= lo && n <= hi);
-}
+/** Youngest age each piece count suits (platform/levels.ts). Bigger counts also open by finishing the biggest open one. */
+const COUNT_AGES: Record<(typeof COUNTS)[number], number> = { 4: 3, 6: 3, 9: 3, 12: 5, 16: 5, 25: 5, 36: 7, 49: 7, 64: 7, 100: 9, 150: 9 };
+export const COUNT_LADDER: Rung<number>[] = COUNTS.map((n) => ({ value: n, minAge: COUNT_AGES[n] }));
 
 /** Columns and rows for about `count` pieces of a picture `aspect` (width / height) wide, pieces close to square. */
 export function gridFor(count: number, aspect: number): { cols: number; rows: number } {

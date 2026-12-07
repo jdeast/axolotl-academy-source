@@ -219,7 +219,9 @@ for (const [c, names] of Object.entries(LEARN))
     if (!k) throw new Error(`unknown country ${n}`);
     items.push({ id: `country-${k.key}`, prompt: k.name, answer: k.key, group: c, hint: `${k.name} is in ${CONTINENT_NAMES[c]}.`, model: { kind: 'map', type: 'country', key: k.key, region: c, say: `Find ${k.say}.` } });
   }
-const deck: Deck = { id: 'map-explorer', title: 'Map Explorer', groups: ['continents', 'oceans', ...Object.keys(LEARN)], items, recallMs: 5000 };
+/** Youngest age each group suits (learning/placement.ts). */
+const MAP_AGES: Record<string, number> = { continents: 6, oceans: 6, 'north-america': 7, europe: 8, 'south-america': 8, oceania: 8, africa: 9, asia: 9 };
+const deck: Deck = { id: 'map-explorer', title: 'Map Explorer', groups: ['continents', 'oceans', ...Object.keys(LEARN)], groupAges: MAP_AGES, items, recallMs: 5000 };
 assertDeck(deck);
 
 function hintFor(type: string, key: string): string {

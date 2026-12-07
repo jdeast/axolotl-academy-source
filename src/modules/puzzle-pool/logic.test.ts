@@ -3,7 +3,7 @@ import { mulberry32 } from '../../platform/rng';
 import {
   clampInto,
   COUNTS,
-  countsForAge,
+  COUNT_LADDER,
   countsThatFit,
   cutPieces,
   edgesOnTop,
@@ -24,10 +24,10 @@ const points = (d: string) => (d.match(/-?\d+(\.\d+)?/g) ?? []).map(Number).redu
 
 describe('counts and grids', () => {
   it('offers few pieces to the youngest and up to 150 to older kids', () => {
+    const countsForAge = (age: number) => COUNT_LADDER.filter((r) => r.minAge <= age).map((r) => r.value);
     expect(countsForAge(3)).toEqual([4, 6, 9]);
     expect(Math.max(...countsForAge(6))).toBe(25);
     expect(Math.max(...countsForAge(10))).toBe(150);
-    for (const age of [3, 5, 7, 9, 12]) expect(countsForAge(age).length).toBeGreaterThan(2);
   });
 
   it('makes about the asked number of near-square pieces', () => {

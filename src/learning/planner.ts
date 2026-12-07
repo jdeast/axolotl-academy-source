@@ -50,6 +50,9 @@ export interface TrialResult {
   correct: boolean;
 }
 
+/** Unseen items in this group are asked cold (a check) rather than introduced. */
+export const asksCold = (deck: Deck, group: string) => !!deck.checkUnseen || !!deck.checkGroups?.includes(group);
+
 const stateOf = (states: Record<string, ItemState>, id: string) => states[id] ?? newItemState(id);
 
 function shuffle<T>(xs: T[], rng: Rng): T[] {
@@ -100,7 +103,7 @@ export function chooseHardItems(states: Record<string, ItemState>, deck: Deck): 
     .slice(0, MAX_HARD_ITEMS);
   const room = MAX_HARD_ITEMS - active.length;
   const fresh = ordered
-    .filter((it) => stateOf(states, it.id).stage === 0)
+    .filter((it) => stateOf(states, it.id).stage === 0 && !asksCold(deck, it.group))
     .map((it) => it.id)
     .slice(0, Math.max(0, room));
   return { active, fresh };
@@ -150,7 +153,7 @@ export function planSession(
   const chosenHard = chooseHardItems(states, deck);
   const active = chosenHard.active;
   // With checks, unseen items are asked cold rather than introduced, so none start as hard items.
-  const fresh = deck.checkUnseen ? [] : chosenHard.fresh;
+  const fresh = chosenHard.fresh;
   const n = active.length + fresh.length;
   const pool = easyPool(states, deck, now);
   // The 1:4 ratio wins over repetitions: with enough known facts, hard items get 2 slots each (errors add retries).
@@ -173,7 +176,7 @@ export function planSession(
   // Due reviews first (pool order), shuffled within the chosen set so order is not predictable, then spread by group.
   const chosen = pool.slice(0, Math.max(0, MAX_TRIALS - hardCount));
   // Checks fill what reviews leave, drawn at random from every unseen item in the deck.
-  const unseen = deck.checkUnseen ? deck.items.map((it) => it.id).filter((id) => stateOf(states, id).stage === 0) : [];
+  const unseen = deck.items.filter((it) => asksCold(deck, it.group) && stateOf(states, it.id).stage === 0).map((it) => it.id);
   const checks = shuffle(unseen, rng).slice(0, Math.max(0, MAX_TRIALS - hardCount - chosen.length));
   const kindOf = new Map<string, Slot['kind']>([...chosen.map((id) => [id, 'review'] as const), ...checks.map((id) => [id, 'check'] as const)]);
   const easy = interleaveByGroup(shuffle([...chosen, ...checks], rng), (id) => groupOf.get(id) ?? '').map(

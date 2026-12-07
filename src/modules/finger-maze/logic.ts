@@ -1,3 +1,4 @@
+import type { Rung } from '../../platform/levels';
 import type { Rng } from '../../platform/rng';
 
 // Finger Maze: a fresh maze every time (a "perfect" maze: exactly one path between any two cells), traced with a
@@ -22,13 +23,26 @@ export interface Maze {
   walls: Uint8Array;
 }
 
-/** Short-side cell counts offered for an age. */
-export function sizesForAge(age: number): number[] {
-  if (age < 5) return [3, 4, 5];
-  if (age < 7) return [4, 6, 8];
-  if (age < 9) return [6, 9, 12];
-  return [8, 12, 16, 22];
-}
+/**
+ * Short-side cell counts, easiest first, with the youngest age each suits (platform/levels.ts). Bigger ones open by
+ * age or by solving the biggest open size WINS_TO_OPEN times without 💡.
+ */
+export const SIZE_LADDER: Rung<number>[] = [
+  { value: 3, minAge: 3 },
+  { value: 4, minAge: 3 },
+  { value: 5, minAge: 4 },
+  { value: 6, minAge: 5 },
+  { value: 8, minAge: 5 },
+  { value: 9, minAge: 7 },
+  { value: 12, minAge: 7 },
+  { value: 16, minAge: 9 },
+  { value: 22, minAge: 9 },
+  { value: 28, minAge: 11 },
+  { value: 34, minAge: 12 },
+];
+
+/** A solve counts toward opening the next size only without 💡. */
+export const countsAsWin = (hinted: boolean) => !hinted;
 
 /** Columns and rows for a short side of `short` cells in a box `aspect` = width / height. */
 export function dims(short: number, aspect: number): { cols: number; rows: number } {

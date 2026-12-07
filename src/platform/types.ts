@@ -116,6 +116,10 @@ export interface ModuleManifest {
   icon: string;
   category: Category;
   minAge: number;
+  /** From this age the whole activity is too easy: hidden unless a grown-up shows easy things again (showEasy). */
+  outgrownAt?: number;
+  /** Levels it hides as too easy (platform/levels.ts), for the grown-up area: what they are, and the age they start hiding. */
+  easyLevels?: { what: string; from: number };
   /** Arcade games are limited by the parent's arcade setting (G-04). */
   arcade?: boolean;
   /** Lazy component loader. Absent means planned: shown greyed out on the home screen. */

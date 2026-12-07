@@ -1,14 +1,16 @@
 import { useEffect, useRef, useState } from 'react';
 import { mulberry32 } from '../../platform/rng';
+import { topRung, useLadderWins, type Rung } from '../../platform/levels';
 import type { ModuleProps } from '../../platform/types';
-import { levelFor, newGame, RES, share, takeDirty, update, won, WINS_KEY, type Game } from './logic';
+import { LEVEL_LADDER, LEVELS, newGame, RES, share, takeDirty, update, won, WINS_KEY, type Game } from './logic';
 import { Territory } from './smooth';
 import './pond-paint.css';
 
 // Pond Paint (G-06): glide out of your patch, loop back, and the loop becomes yours; paint the whole pond.
 // Steering works from anywhere: drag a finger anywhere on the pond like a joystick (the swimmer heads the way the
 // finger moved), point the mouse, or use the arrow keys. The view follows the swimmer; a minimap shows the whole
-// pond. One canvas, redrawn each frame; the rules live in logic.ts.
+// pond. One canvas, redrawn each frame; the rules live in logic.ts. She plays the hardest pond open to her (⭐ per
+// level): by age, or after three wins on the hardest open one (✨), from the next 🔁 on.
 
 const FISH = ['🐟', '🐠', '🐡', '🦀', '🐙', '🦐', '🐢'];
 /** A joystick drag shorter than this (px) does not steer; the base follows a finger that moves further than STICK. */
@@ -29,7 +31,17 @@ const KEY_VEC: Record<string, [number, number]> = {
 
 export default function PondPaint({ ctx }: ModuleProps) {
   const age = new Date().getFullYear() - ctx.profile.birthYear;
-  const level = levelFor(age);
+  const ladder = useLadderWins(ctx.store);
+  if (!ladder.wins) return <main className="screen pd" />;
+  return <Pond ctx={ctx} age={age} next={topRung(LEVEL_LADDER, age, ladder.wins)} onWin={ladder.win} />;
+}
+
+/** `next` is the pond the next round uses: a harder one opened by a win waits for 🔁. */
+function Pond({ ctx, age, next, onWin }: ModuleProps & { age: number; next: Rung<number>; onWin: (level: number) => void }) {
+  const [rung, setRung] = useState(next);
+  const levelIndex = rung.value;
+  const earned = rung.minAge > age;
+  const level = LEVELS[levelIndex];
   const stage = useRef<HTMLDivElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
   const [round, setRound] = useState(0);
@@ -235,6 +247,7 @@ export default function PondPaint({ ctx }: ModuleProps) {
           setWins(winsRef.current);
           void ctx.store.set(WINS_KEY, winsRef.current);
           setFinished(true);
+          onWin(levelIndex);
         }
       }
       draw(now);
@@ -327,6 +340,10 @@ export default function PondPaint({ ctx }: ModuleProps) {
           <span className="pd-fill" style={{ width: `${painted * 100}%`, background: ctx.skin.gameColors[0] }} />
           <span className="pd-pct">{pct}%</span>
         </span>
+        <span className="pill pd-level" aria-label={`Pond level ${levelIndex + 1}${earned ? ', new' : ''}`}>
+          {'⭐'.repeat(levelIndex + 1)}
+          {earned && ' ✨'}
+        </span>
         <span className="pill" aria-label={`Ponds painted: ${wins}`}>
           🏆 {wins}
         </span>
@@ -343,7 +360,10 @@ export default function PondPaint({ ctx }: ModuleProps) {
             <span className="pd-cheer" aria-hidden="true">
               🎉
             </span>
-            <button className="pill big" aria-label="Play again" onClick={() => setRound((r) => r + 1)}>
+            <button className="pill big" aria-label="Play again" onClick={() => {
+                setRung(next);
+                setRound((r) => r + 1);
+              }}>
               🔁
             </button>
           </div>

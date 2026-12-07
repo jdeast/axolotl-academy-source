@@ -185,6 +185,21 @@ export const SPELLING: { group: string; title: string; words: [string, string][]
 /** Where the word sits in its sentence, matched as a whole word, any case. */
 export const findWord = (sentence: string, word: string) => sentence.search(new RegExp(`\\b${word}\\b`, 'i'));
 
+/** Youngest age each group suits (learning/placement.ts): older children are checked on these, not taught them. */
+export const SPELLING_AGES: Record<string, number> = {
+  'short-vowels': 6,
+  digraphs: 6,
+  'magic-e': 7,
+  'vowel-teams': 7,
+  'oo-ew-ou-ow': 7,
+  'r-controlled': 8,
+  endings: 8,
+  'tricky-words': 8,
+  homophones: 9,
+  'silent-letters': 9,
+  'longer-words': 10,
+};
+
 export function spellingDeck(): Deck {
   const items: Item[] = SPELLING.flatMap((g) =>
     g.words.map(([word, sentence]) => ({
@@ -195,5 +210,5 @@ export function spellingDeck(): Deck {
       group: g.group,
     })),
   );
-  return { id: 'spelling', title: 'Spelling', groups: SPELLING.map((g) => g.group), items };
+  return { id: 'spelling', title: 'Spelling', groups: SPELLING.map((g) => g.group), groupAges: SPELLING_AGES, items };
 }

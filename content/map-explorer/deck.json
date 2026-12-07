@@ -11,6 +11,16 @@
   "asia",
   "oceania"
  ],
+ "groupAges": {
+  "continents": 6,
+  "oceans": 6,
+  "north-america": 7,
+  "europe": 8,
+  "south-america": 8,
+  "oceania": 8,
+  "africa": 9,
+  "asia": 9
+ },
  "items": [
   {
    "id": "continent-north-america",

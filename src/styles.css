@@ -95,6 +95,7 @@ button {
 }
 
 .tile {
+  position: relative;
   aspect-ratio: 1;
   border-radius: var(--radius);
   background: var(--surface);
@@ -225,4 +226,14 @@ button {
   width: 1.5em;
   height: 1em;
   vertical-align: -0.12em;
+}
+
+/* ✨ on a level opened by her wins rather than her age (platform/levels.ts). */
+.earned {
+  position: absolute;
+  top: 6px;
+  left: 10px;
+  font-size: 1.2rem;
+  line-height: 1;
+  pointer-events: none;
 }

@@ -1,12 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
 import { mulberry32 } from '../../platform/rng';
 import type { ModuleProps, SfxId } from '../../platform/types';
-import { BEAT_MS, hear, newRhythm, newTune, nextRound, noteMs, rhythmMatches, startLength, waitMs, type Echo } from './logic';
+import { BEAT_MS, hear, MAX_LENGTH, newRhythm, openingLength, newTune, nextRound, noteMs, rhythmMatches, startLength, waitMs, type Echo } from './logic';
 import './rhythm-echo.css';
 
 // Rhythm Echo: 🎨 four colored pads play a tune, she plays it back, and it grows by a note; 👏 a drum plays a
 // rhythm, she taps it back on the drum. 🔊 hears it again at any time. A slip replays it (two make it shorter);
-// nothing is lost. Her longest is kept as 🏆.
+// nothing is lost. Her longest is kept as 🏆, and a game starts just under it (logic.ts openingLength).
 
 type Mode = 'notes' | 'rhythm';
 const PAD_SOUNDS: SfxId[] = ['pad1', 'pad2', 'pad3', 'pad4'];
@@ -76,7 +76,7 @@ function Notes({ ctx, best, onBest, onBack }: { ctx: ModuleProps['ctx']; best: n
   const start = startLength(age);
   const ms = noteMs(age);
   const rng = useRef(mulberry32(Date.now() >>> 0));
-  const [echo, setEcho] = useState<Echo>(() => ({ tune: newTune(start, rng.current), played: 0, slips: 0 }));
+  const [echo, setEcho] = useState<Echo>(() => ({ tune: newTune(openingLength(start, best, MAX_LENGTH), rng.current), played: 0, slips: 0 }));
   const [phase, setPhase] = useState<Phase>('ready');
   const [lit, setLit] = useState<number | null>(null);
   const timers = useTimers();
@@ -170,8 +170,8 @@ function Notes({ ctx, best, onBest, onBack }: { ctx: ModuleProps['ctx']; best: n
 
 function Rhythm({ ctx, best, onBest, onBack }: { ctx: ModuleProps['ctx']; best: number; onBest: (n: number) => void; onBack: () => void }) {
   const rng = useRef(mulberry32(Date.now() >>> 0));
-  const [hits, setHits] = useState(START_HITS);
-  const [gaps, setGaps] = useState(() => newRhythm(START_HITS, rng.current));
+  const [hits, setHits] = useState(() => openingLength(START_HITS, best, MAX_HITS));
+  const [gaps, setGaps] = useState(() => newRhythm(hits, rng.current));
   const [phase, setPhase] = useState<Phase>('ready');
   const [slips, setSlips] = useState(0);
   const [beat, setBeat] = useState(0);

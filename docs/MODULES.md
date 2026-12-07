@@ -230,7 +230,8 @@ See EVIDENCE.md, Early reading tutor (T1 to T6), and the learn-module checklist.
 
 ## Parent area (platform, not a module)
 
-Behind the gate: profiles (name, birth year, skin), module toggles per profile, arcade mode and daily limits, quiet hours,
+Behind the gate: profiles (name, birth year, skin), module toggles per profile, too-easy things per profile (outgrown
+modules and hidden easy levels, shown again by a switch; ARCHITECTURE.md "Level ladders"), arcade mode and daily limits, quiet hours,
 worry time, learning dashboard, gallery management, backup export/import (single JSON file plus art), PIN change, and an
 "About the evidence" page summarizing EVIDENCE.md.
 
@@ -250,7 +251,7 @@ Same learning engine as Number Reef (planner, stages, reviews). Words are data i
 
 ## Hands-on learn modules (shared frame)
 
-Clock Shop, Coin Counter, Fraction Kitchen, and Map Explorer run on the learning engine like Number Reef (planner, stages, spaced review, trial log, Learning report), through one shared frame: `src/platform/practice/Practice.tsx` (start screen with how many she knows, one item at a time, summary) and `src/learning/run.ts` (a session over a deck where the module decides what counts as right). The answer is made by hand, not typed. A new item, and an item after a miss, shows the answer as a model and she makes it herself (a copy); the planner re-asks a miss later. Decks are data: `npm run skill-decks` (`tools/skill-decks.ts`) writes the three math decks, `npm run world-map` the map and its deck. 5 pearls for a finished session of at least 5 answers, whatever the score; the three math modules also give Dumpling Drop power-ups.
+Clock Shop, Coin Counter, Fraction Kitchen, and Map Explorer run on the learning engine like Number Reef (planner, stages, spaced review, trial log, Learning report), through one shared frame: `src/platform/practice/Practice.tsx` (start screen with how many she knows, one item at a time, summary) and `src/learning/run.ts` (a session over a deck where the module decides what counts as right). The answer is made by hand, not typed. A new item, and an item after a miss, shows the answer as a model and she makes it herself (a copy); the planner re-asks a miss later. Decks are data: `npm run skill-decks` (`tools/skill-decks.ts`) writes the three math decks, `npm run world-map` the map and its deck. 5 pearls for a finished session of at least 5 answers, whatever the score; the three math modules also give Dumpling Drop power-ups. Each deck carries `groupAges`: groups at her age are checked before they are taught, groups far below it are left out (ARCHITECTURE.md "Level ladders").
 
 ## letter-tracing (learn, age 3+): handwriting
 

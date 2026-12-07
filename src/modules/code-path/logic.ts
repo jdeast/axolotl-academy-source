@@ -2,6 +2,8 @@
 // (a count, or until the ⭐); a 🔀 card tries one way and, if a rock is there, goes the other (an if/else). Pure:
 // levels, the program tree, running it, and the reference solutions used by the tests.
 
+import { isEasy } from '../../platform/levels';
+
 export type Dir = 'U' | 'R' | 'D' | 'L';
 export const DIRS: Dir[] = ['U', 'R', 'D', 'L'];
 export const STEP: Record<Dir, [number, number]> = { U: [0, -1], R: [1, 0], D: [0, 1], L: [-1, 0] };
@@ -31,6 +33,27 @@ export interface Level {
   goal: [number, number];
   max: number;
   tools: Tool[];
+}
+
+// ---- which levels she sees -----------------------------------------------------------------------------------------
+
+/** Levels come in tiers by the newest card they use: ➡️ arrows, 🔁 repeat, 🔀 try. */
+export type Tier = 'move' | 'loop' | 'try';
+export const tierOf = (tools: readonly Tool[]): Tier => (tools.includes('try') ? 'try' : tools.includes('loop') ? 'loop' : 'move');
+/** Youngest age each tier suits (platform/levels.ts). */
+export const TIER_AGES: Record<Tier, number> = { move: 5, loop: 7, try: 8 };
+
+/**
+ * Level indexes she sees, with whether each is open. A level opens when the one before it is solved (mastery) or
+ * its tier suits her age. A tier far below her age is hidden unless a grown-up shows easy levels again; the last tier
+ * always stays.
+ */
+export function levelView(tiers: readonly Tier[], age: number, solved: readonly number[], showEasy: boolean): { index: number; open: boolean }[] {
+  const lastTier = tiers[tiers.length - 1];
+  return tiers
+    .map((t, i) => ({ index: i, t, open: i === 0 || solved.includes(i) || solved.includes(i - 1) || TIER_AGES[t] <= age }))
+    .filter(({ t }) => showEasy || t === lastTier || !isEasy(TIER_AGES[t], age))
+    .map(({ index, open }) => ({ index, open }));
 }
 
 export function readLevel(d: LevelData): Level {

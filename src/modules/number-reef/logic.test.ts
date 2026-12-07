@@ -13,6 +13,7 @@ import {
   openDecks,
   UNLOCK_SHARE,
   isWellBelow,
+  shownDecks,
   answer,
   decksForAge,
   formatEntry,
@@ -281,5 +282,23 @@ describe('typed times', () => {
     expect(formatEntry(t, '124')).toBe('1:24');
     expect(formatEntry(t, '1')).toBe('1');
     expect(modelIsQuestion(t)).toBe(true);
+  });
+});
+
+describe('too-easy decks', () => {
+  const ids = (ds: { id: string }[]) => ds.map((d) => d.id);
+  it('hides decks well below her age unless a grown-up shows them', () => {
+    const open = decksForAge(9);
+    const shown = ids(shownDecks(open, 9, false));
+    expect(shown).not.toContain('subitize');
+    expect(shown).not.toContain('add-10');
+    expect(shown).toContain('times');
+    expect(ids(shownDecks(open, 9, true))).toContain('subitize');
+  });
+
+  it('keeps the hardest easy decks when too few are left', () => {
+    const shown = ids(shownDecks(decksForAge(6), 14, false));
+    expect(shown).toHaveLength(3);
+    expect(shown).not.toContain('subitize');
   });
 });

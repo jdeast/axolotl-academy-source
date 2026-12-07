@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { mulberry32 } from '../../platform/rng';
-import { dims, follow, generate, goalOf, neighbors, open, sizesForAge, solve } from './logic';
+import { dims, follow, generate, goalOf, neighbors, open, SIZE_LADDER, solve, countsAsWin } from './logic';
 
 describe('generate', () => {
   it('makes a perfect maze: every cell reachable, no loops', () => {
@@ -32,7 +32,10 @@ describe('generate', () => {
 
 describe('sizes', () => {
   it('grow with age and fit the screen shape', () => {
-    expect(Math.max(...sizesForAge(4))).toBeLessThan(Math.max(...sizesForAge(10)));
+    const v = SIZE_LADDER.map((r) => r.value);
+    expect(v).toEqual([...v].sort((a, b) => a - b));
+    expect(SIZE_LADDER.map((r) => r.minAge)).toEqual(SIZE_LADDER.map((r) => r.minAge).sort((a, b) => a - b));
+    expect(countsAsWin(true)).toBe(false);
     expect(dims(6, 16 / 10)).toEqual({ cols: 10, rows: 6 });
     expect(dims(6, 10 / 16)).toEqual({ cols: 6, rows: 10 });
   });

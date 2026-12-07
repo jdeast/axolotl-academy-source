@@ -9,6 +9,14 @@
   "dollars",
   "change"
  ],
+ "groupAges": {
+  "pennies": 5,
+  "nickels": 6,
+  "dimes": 6,
+  "quarters": 7,
+  "dollars": 8,
+  "change": 8
+ },
  "items": [
   {
    "id": "pennies-2",

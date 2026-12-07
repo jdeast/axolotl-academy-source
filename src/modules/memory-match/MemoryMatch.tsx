@@ -1,13 +1,15 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { shownRungs, showsEasy, useLadderWins } from '../../platform/levels';
 import { mulberry32 } from '../../platform/rng';
 import type { ModuleProps } from '../../platform/types';
 import data from '../../../content/memory-match/pictures.json';
-import { flip, gridFor, isDone, MAX_PLAYERS, needsSettle, newGame, pairsForAge, settle, winners, type Game } from './logic';
+import { flip, gridFor, isDone, isGoodGame, MAX_PLAYERS, needsSettle, newGame, PAIRS_LADDER, settle, winners, type Game } from './logic';
 import './memory-match.css';
 
 // Memory Match: pick how many cards (shown as a little card grid) and 👤 or 👥, then find the pairs. A miss turns
 // back after a pause, or at once on the next tap. One player keeps a 🏆 for the fewest flips per size; two to four
-// players pass the tablet, each with a color and a count. No timer.
+// players pass the tablet, each with a color and a count. No timer. Bigger games open by age, or after three good solo
+// games at the biggest open size (✨); sizes far below her age are hidden (platform/levels.ts).
 
 const PICTURES: string[] = data.pictures;
 const PLAYERS_KEY = 'players';
@@ -24,7 +26,8 @@ function playerColors(game: string[]): string[] {
 
 export default function MemoryMatch({ ctx }: ModuleProps) {
   const age = new Date().getFullYear() - ctx.profile.birthYear;
-  const options = pairsForAge(age);
+  const { wins, win } = useLadderWins(ctx.store);
+  const options = shownRungs(PAIRS_LADDER, age, wins ?? {}, showsEasy(ctx.settings)).filter((r) => r.value <= PICTURES.length);
   const [players, setPlayers] = useState(1);
   const colors = playerColors(ctx.skin.gameColors);
   const [lastPairs, setLastPairs] = useState<number | null>(null);
@@ -37,7 +40,8 @@ export default function MemoryMatch({ ctx }: ModuleProps) {
     });
   }, [ctx.store]);
 
-  if (pairs) return <Play ctx={ctx} pairs={pairs} players={players} onBack={() => setPairs(null)} />;
+  if (pairs) return <Play ctx={ctx} pairs={pairs} players={players} onGood={() => win(pairs)} onBack={() => setPairs(null)} />;
+  if (!wins) return <main className="screen mm" />;
 
   return (
     <main className="screen mm">
@@ -67,14 +71,14 @@ export default function MemoryMatch({ ctx }: ModuleProps) {
         </div>
       </header>
       <div className="mm-sizes">
-        {options.map((n) => {
+        {options.map(({ value: n, earned }) => {
           const { cols, rows } = gridFor(n * 2, 4 / 3);
           return (
             <button
               key={n}
               type="button"
               className={`tile mm-size${n === lastPairs ? ' mm-last' : ''}`}
-              aria-label={`${n * 2} cards`}
+              aria-label={`${n * 2} cards${earned ? ', new' : ''}`}
               onClick={() => {
                 ctx.audio.play('tap');
                 setLastPairs(n);
@@ -87,6 +91,7 @@ export default function MemoryMatch({ ctx }: ModuleProps) {
                   <span key={i} />
                 ))}
               </span>
+              {earned && <span className="earned" aria-hidden>✨</span>}
             </button>
           );
         })}
@@ -95,7 +100,7 @@ export default function MemoryMatch({ ctx }: ModuleProps) {
   );
 }
 
-function Play({ ctx, pairs, players, onBack }: { ctx: ModuleProps['ctx']; pairs: number; players: number; onBack: () => void }) {
+function Play({ ctx, pairs, players, onGood, onBack }: { ctx: ModuleProps['ctx']; pairs: number; players: number; onGood: () => void; onBack: () => void }) {
   const colors = playerColors(ctx.skin.gameColors);
   const deal = () => newGame(PICTURES, pairs, players, mulberry32(Date.now() % 2147483647));
   const [game, setGame] = useState<Game>(deal);
@@ -140,6 +145,7 @@ function Play({ ctx, pairs, players, onBack }: { ctx: ModuleProps['ctx']; pairs:
       return;
     }
     ctx.audio.play('done');
+    if (isGoodGame(g)) onGood();
     if (players === 1 && (best === null || g.flips < best)) {
       setNewBest(best !== null);
       setBest(g.flips);

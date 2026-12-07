@@ -9,11 +9,14 @@ import {
   nextCount,
   parentOf,
   parse,
+  levelView,
   readLevel,
   removeCard,
   run,
   setCount,
+  tierOf,
   toolsUsed,
+  type Tier,
   type LevelData,
 } from './logic';
 
@@ -102,5 +105,28 @@ describe('editing', () => {
     expect(b.full).toBe(true);
     expect(isComplete(b.prog)).toBe(true);
     expect(find(b.prog, 1)).toMatchObject({ d: 'R', alt: 'D' });
+  });
+});
+
+describe('which levels she sees', () => {
+  const tiers: Tier[] = ['move', 'move', 'loop', 'loop', 'try', 'try'];
+  const open = (age: number, solved: number[], easy = false) => levelView(tiers, age, solved, easy).filter((l) => l.open).map((l) => l.index);
+  const shown = (age: number, easy = false) => levelView(tiers, age, [], easy).map((l) => l.index);
+
+  it('opens the next level when one is solved', () => {
+    expect(open(5, [])).toEqual([0, 1]);
+    expect(open(5, [1])).toEqual([0, 1, 2]);
+  });
+
+  it('opens tiers that suit her age', () => {
+    expect(open(7, [])).toEqual([0, 1, 2, 3]);
+    expect(open(8, [], true)).toEqual([0, 1, 2, 3, 4, 5]);
+  });
+
+  it('hides tiers far below her age, never the last', () => {
+    expect(shown(8)).toEqual([2, 3, 4, 5]);
+    expect(shown(8, true)).toEqual([0, 1, 2, 3, 4, 5]);
+    expect(shown(15)).toEqual([4, 5]);
+    expect(tierOf(['move', 'loop'])).toBe('loop');
   });
 });

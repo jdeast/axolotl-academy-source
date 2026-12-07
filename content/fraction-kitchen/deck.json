@@ -8,6 +8,13 @@
   "eighths",
   "equivalent"
  ],
+ "groupAges": {
+  "halves-quarters": 7,
+  "thirds-sixths": 8,
+  "fifths-tenths": 9,
+  "eighths": 9,
+  "equivalent": 9
+ },
  "items": [
   {
    "id": "f-1-2",

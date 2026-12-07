@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { showsEasy } from '../../platform/levels';
 import type { ModuleProps } from '../../platform/types';
 import data from '../../../content/code-path/levels.json';
 import {
@@ -7,10 +8,12 @@ import {
   fillTry,
   isComplete,
   nextCount,
+  levelView,
   readLevel,
   removeCard,
   run,
   setCount,
+  tierOf,
   type Dir,
   type LevelData,
   type Node,
@@ -57,7 +60,12 @@ export default function CodePath({ ctx }: ModuleProps) {
       />
     );
 
-  const open = (i: number) => i === 0 || solved.includes(i) || solved.includes(i - 1);
+  const view = levelView(
+    LEVELS.map((l) => tierOf(l.lv.tools)),
+    new Date().getFullYear() - ctx.profile.birthYear,
+    solved,
+    showsEasy(ctx.settings),
+  );
   return (
     <main className="screen cp">
       <header className="bar">
@@ -69,12 +77,12 @@ export default function CodePath({ ctx }: ModuleProps) {
         </span>
       </header>
       <div className="cp-levels">
-        {LEVELS.map((_, i) => (
+        {view.map(({ index: i, open }) => (
           <button
             key={i}
             type="button"
             className={`tile cp-level${solved.includes(i) ? ' done' : ''}`}
-            disabled={!open(i)}
+            disabled={!open}
             aria-label={`Level ${i + 1}${solved.includes(i) ? ', solved' : ''}`}
             onClick={() => {
               ctx.audio.play('tap');
@@ -82,7 +90,7 @@ export default function CodePath({ ctx }: ModuleProps) {
             }}
           >
             <span className="cp-num">{i + 1}</span>
-            <span aria-hidden>{solved.includes(i) ? '⭐' : open(i) ? TIER(i) : '🔒'}</span>
+            <span aria-hidden>{solved.includes(i) ? '⭐' : open ? TIER(i) : '🔒'}</span>
           </button>
         ))}
       </div>

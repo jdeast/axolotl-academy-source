@@ -14,6 +14,19 @@
   "silent-letters",
   "longer-words"
  ],
+ "groupAges": {
+  "short-vowels": 6,
+  "digraphs": 6,
+  "magic-e": 7,
+  "vowel-teams": 7,
+  "oo-ew-ou-ow": 7,
+  "r-controlled": 8,
+  "endings": 8,
+  "tricky-words": 8,
+  "homophones": 9,
+  "silent-letters": 9,
+  "longer-words": 10
+ },
  "items": [
   {
    "id": "s-stamp",

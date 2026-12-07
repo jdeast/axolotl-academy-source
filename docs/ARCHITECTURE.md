@@ -146,6 +146,24 @@ dashboard, and backup export/import. This keeps kids out of settings; it is not 
 Device level (documented in the parent screen, not implemented by us): Android app pinning or Google Family Link
 keeps the child inside the app; the Capacitor build can later act as a kiosk launcher.
 
+## Level ladders
+
+Difficulty follows age and mastery together (`src/platform/levels.ts`, `src/learning/placement.ts`):
+
+- A ladder lists a module's levels easiest first, each with the youngest age it suits. A level is open when she is
+  old enough, or when she has won the hardest open level `WINS_TO_OPEN` (3) times; mastery opens levels past her
+  age one at a time, marked ✨. Wins per level live in the module's store (`ladder-wins`, via `useLadderWins`).
+  What counts as a win is the module's call (a maze solved without 💡, a memory game in at most 4 turns per pair).
+- Levels `EASY_YEARS` (3) or more below her age are hidden as too easy, keeping at least `MIN_SHOWN` (3).
+- Learn decks give each group an age (`Deck.groupAges`). Groups far below her age are left out; groups at or below it
+  are asked cold first (`Deck.checkGroups`: right and fast skips the lessons, a miss is taught); groups above it are
+  introduced in order as before. `Practice.tsx` and Spelling Bee apply this; Number Reef hides its too-easy sets.
+- A whole module can be outgrown (`ModuleManifest.outgrownAt`): hidden from the home screen at that age.
+- A grown-up undoes any of this per child and module in Grown-ups → child → 🙈 Too-easy things, which sets
+  `moduleSettings[id].showEasy` (modules read it as `ctx.settings.showEasy`). The manifest's `easyLevels`
+  (`{ what, from }`) lists what a module hides and from what age; `src/platform/easyLevels.test.ts` keeps `from`
+  in step with each ladder.
+
 ## Growing with the kids and with AI
 
 1. **Content is data.** New fact decks (fractions, spelling, typing, vocabulary), outlines, tutorials, and books drop into

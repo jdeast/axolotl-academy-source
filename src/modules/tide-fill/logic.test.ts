@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { mulberry32 } from '../../platform/rng';
-import { SIZES, allowance, bestKey, flood, greedyMoves, isSolved, moveLimit, newGrid, optionsForAge, recordBest, regionSize } from './logic';
+import { SIZES, allowance, bestKey, flood, greedyMoves, isSolved, moveLimit, newGrid, startFor, recordBest, regionSize } from './logic';
 
 describe('tide-fill logic', () => {
   it('floods only the region connected to the top-left', () => {
@@ -41,15 +41,9 @@ describe('tide-fill logic', () => {
 
 describe('options and best scores', () => {
   it('gives younger players smaller boards and fewer colors', () => {
-    const five = optionsForAge(5);
-    const nine = optionsForAge(9);
-    expect(Math.max(...five.sizes)).toBeLessThan(Math.max(...nine.sizes));
-    expect(Math.max(...five.colors)).toBeLessThan(Math.max(...nine.colors));
-    for (const a of [4, 6, 9]) {
-      const o = optionsForAge(a);
-      expect(o.sizes).toContain(o.start.size);
-      expect(o.colors).toContain(o.start.colors);
-    }
+    expect(startFor(5).size).toBeLessThan(startFor(9).size);
+    expect(startFor(5).colors).toBeLessThan(startFor(9).colors);
+    expect(startFor(9)).toEqual({ size: 18, colors: 6 });
   });
 
   it('keeps the fewest winning moves', () => {

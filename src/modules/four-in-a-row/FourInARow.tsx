@@ -1,11 +1,13 @@
 import { useEffect, useRef, useState } from 'react';
+import { shownRungs, showsEasy, useLadderWins } from '../../platform/levels';
 import { mulberry32 } from '../../platform/rng';
 import type { ModuleProps } from '../../platform/types';
-import { aiMove, COLS, drop, emptyBoard, isFull, other, ROWS, winLine, type Ai, type Board } from './logic';
+import { AI_LADDER, aiMove, COLS, drop, emptyBoard, isFull, other, ROWS, winLine, type Ai, type Board } from './logic';
 import './four-in-a-row.css';
 
 // Four in a Row (original take on the genre): tap a column to drop a piece. Pick 👥 (two players on one tablet) or
-// 🤖 with one, two, or three ⭐ for the computer's strength. Wins are tallied for this sitting only.
+// 🤖 with one to four ⭐ for the computer's strength. Wins are tallied for this sitting only. Stronger computers open by
+// age, or after beating the strongest open one three times (✨); ones far below her age are hidden (platform/levels.ts).
 
 type Mode = 'two' | Ai;
 const MODE_KEY = 'mode';
@@ -14,17 +16,27 @@ const MODES: { mode: Mode; icon: string; stars: string; label: string }[] = [
   { mode: 'easy', icon: '🤖', stars: '⭐', label: 'Computer, easy' },
   { mode: 'medium', icon: '🤖', stars: '⭐⭐', label: 'Computer, medium' },
   { mode: 'hard', icon: '🤖', stars: '⭐⭐⭐', label: 'Computer, hard' },
+  { mode: 'expert', icon: '🤖', stars: '⭐⭐⭐⭐', label: 'Computer, expert' },
 ];
 
 export default function FourInARow({ ctx }: ModuleProps) {
   const [mode, setMode] = useState<Mode | null>(null);
   const [last, setLast] = useState<Mode>('easy');
+  const age = new Date().getFullYear() - ctx.profile.birthYear;
+  const { wins, win } = useLadderWins(ctx.store);
+  const shown = shownRungs(AI_LADDER, age, wins ?? {}, showsEasy(ctx.settings));
+  const modes = MODES.flatMap((m) => {
+    if (m.mode === 'two') return [{ ...m, earned: false }];
+    const r = shown.find((x) => x.value === m.mode);
+    return r ? [{ ...m, earned: r.earned }] : [];
+  });
 
   useEffect(() => {
     void ctx.store.get<Mode>(MODE_KEY, 'easy').then(setLast);
   }, [ctx.store]);
 
-  if (mode) return <Game ctx={ctx} mode={mode} onBack={() => setMode(null)} />;
+  if (mode) return <Game ctx={ctx} mode={mode} onBeatComputer={() => win(mode)} onBack={() => setMode(null)} />;
+  if (!wins) return <main className="screen fr" />;
 
   return (
     <main className="screen fr">
@@ -34,12 +46,12 @@ export default function FourInARow({ ctx }: ModuleProps) {
         </button>
       </header>
       <div className="fr-modes">
-        {MODES.map((m) => (
+        {modes.map((m) => (
           <button
             key={m.mode}
             type="button"
             className={`tile${m.mode === last ? ' fr-last' : ''}`}
-            aria-label={m.label}
+            aria-label={`${m.label}${m.earned ? ', new' : ''}`}
             onClick={() => {
               ctx.audio.play('tap');
               setLast(m.mode);
@@ -49,6 +61,7 @@ export default function FourInARow({ ctx }: ModuleProps) {
           >
             <span className="tile-icon">{m.icon}</span>
             <span className="fr-stars">{m.stars || '🙂 🙂'}</span>
+            {m.earned && <span className="earned" aria-hidden>✨</span>}
           </button>
         ))}
       </div>
@@ -56,7 +69,7 @@ export default function FourInARow({ ctx }: ModuleProps) {
   );
 }
 
-function Game({ ctx, mode, onBack }: { ctx: ModuleProps['ctx']; mode: Mode; onBack: () => void }) {
+function Game({ ctx, mode, onBeatComputer, onBack }: { ctx: ModuleProps['ctx']; mode: Mode; onBeatComputer: () => void; onBack: () => void }) {
   const colors = [ctx.skin.gameColors[0] ?? '#e53935', ctx.skin.gameColors[2] ?? '#fdd835'];
   const vsAi = mode !== 'two';
   const [board, setBoard] = useState<Board>(emptyBoard);
@@ -81,6 +94,7 @@ function Game({ ctx, mode, onBack }: { ctx: ModuleProps['ctx']; mode: Mode; onBa
     if (w) {
       setLine(w);
       setWins((s) => (turn === 1 ? [s[0] + 1, s[1]] : [s[0], s[1] + 1]));
+      if (vsAi && turn === 1) onBeatComputer();
       ctx.audio.play(vsAi && turn === 2 ? 'pop' : 'done');
     } else if (isFull(d.board)) {
       setDraw(true);

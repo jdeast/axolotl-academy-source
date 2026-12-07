@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { statesKey } from '../../learning/dashboard';
 import { assertDeck } from '../../learning/deck';
 import type { Deck, InputMode, Item, ItemState } from '../../learning/types';
+import { showsEasy } from '../../platform/levels';
 import { mulberry32 } from '../../platform/rng';
 import type { ModuleProps } from '../../platform/types';
 import { Keypad } from './Keypad';
@@ -15,6 +16,7 @@ import {
   openedByProgress,
   formatEntry,
   isWellBelow,
+  shownDecks,
   itemOf,
   maxDigitsFor,
   modelIsQuestion,
@@ -188,8 +190,8 @@ export default function NumberReef({ ctx }: ModuleProps) {
     );
   }
 
-  // Sets at her level first; the ones well below her come last, marked as earning no pearls.
-  const decks = [...open].sort((a, b) => Number(isWellBelow(a.id, age)) - Number(isWellBelow(b.id, age)));
+  // Sets at her level first; the ones well below her are hidden, or last and marked as earning no pearls.
+  const decks = shownDecks(open, age, showsEasy(ctx.settings));
   return (
     <main className="screen nr">
       <header className="bar">

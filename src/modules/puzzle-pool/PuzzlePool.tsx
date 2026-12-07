@@ -1,13 +1,15 @@
 import { useEffect, useRef, useState } from 'react';
+import { shownRungs, showsEasy, useLadderWins, type ShownRung } from '../../platform/levels';
 import type { ModuleProps } from '../../platform/types';
-import { countsForAge, fitsBoard, ghostByDefault, gridFor, isSaved, layout, type Saved } from './logic';
+import { COUNT_LADDER, fitsBoard, ghostByDefault, gridFor, isSaved, layout, type Saved } from './logic';
 import { addPhoto, BOOK_PICTURES, loadImage, PHOTOS_KEY, pictureUrl } from './pictures';
 import { Table } from './Table';
 import './puzzle-pool.css';
 
 // Puzzle Pool (G-05): jigsaw puzzles from the Pip book pictures or the child's own photos. Pick a picture, pick how
 // many pieces (shown as a little grid, no reading needed), and drag pieces to the board; each snaps in when it is
-// close to its spot. No timer, no score. The puzzle in progress is saved after every move.
+// close to its spot. No timer, no score. The puzzle in progress is saved after every move. Bigger counts open by age,
+// or after finishing three puzzles at the biggest open count (✨); counts far below her age are hidden.
 
 const CURRENT = 'current';
 const DONE = 'done';
@@ -22,6 +24,7 @@ export default function PuzzlePool({ ctx }: ModuleProps) {
   const [done, setDone] = useState<string[]>([]);
   const [photos, setPhotos] = useState<string[]>([]);
   const [lastCount, setLastCount] = useState<number | null>(null);
+  const { wins, win } = useLadderWins(ctx.store);
 
   useEffect(() => {
     let live = true;
@@ -54,6 +57,7 @@ export default function PuzzlePool({ ctx }: ModuleProps) {
           void ctx.store.set(CURRENT, s);
         }}
         onFinished={(s) => {
+          win(s.count);
           setCurrent(null);
           void ctx.store.remove(CURRENT);
           if (!done.includes(s.picture)) {
@@ -72,7 +76,7 @@ export default function PuzzlePool({ ctx }: ModuleProps) {
     return (
       <SizePick
         ctx={ctx}
-        age={age}
+        counts={shownRungs(COUNT_LADDER, age, wins ?? {}, showsEasy(ctx.settings))}
         picture={view.picture}
         last={lastCount}
         onBack={() => setView({ kind: 'pick' })}
@@ -251,14 +255,14 @@ function usePicture(ctx: ModuleProps['ctx'], picture: string) {
 
 function SizePick({
   ctx,
-  age,
+  counts: offered,
   picture,
   last,
   onBack,
   onPick,
 }: {
   ctx: ModuleProps['ctx'];
-  age: number;
+  counts: ShownRung<number>[];
   picture: string;
   last: number | null;
   onBack: () => void;
@@ -271,7 +275,7 @@ function SizePick({
   if (!pic || pic === 'gone') return <main className="screen center">⏳</main>;
   const aspect = pic.img.naturalWidth / pic.img.naturalHeight;
   // The table is about the screen minus the header; each count gets the board size it would really have.
-  const counts = countsForAge(age).filter((n, k) => {
+  const counts = offered.filter(({ value: n }, k) => {
     const { board } = layout(window.innerWidth - 32, window.innerHeight - 110, aspect, n);
     return k === 0 || fitsBoard(n, aspect, board.w, board.h);
   });
@@ -285,10 +289,11 @@ function SizePick({
       </header>
       <img className="pp-preview" src={pic.url} alt="" draggable={false} />
       <div className="pp-counts">
-        {counts.map((n) => {
+        {counts.map(({ value: n, earned }) => {
           const { cols, rows } = gridFor(n, aspect);
           return (
-            <button key={n} type="button" className="pp-count" aria-pressed={n === last} aria-label={`${cols * rows} pieces`} onClick={() => onPick(n, aspect)}>
+            <button key={n} type="button" className="pp-count" aria-pressed={n === last} aria-label={`${cols * rows} pieces${earned ? ', new' : ''}`} onClick={() => onPick(n, aspect)}>
+              {earned && <span className="earned" aria-hidden>✨</span>}
               <span
                 className="pp-mini"
                 style={{ aspectRatio: String(aspect), backgroundSize: `${100 / cols}% ${100 / rows}%` }}

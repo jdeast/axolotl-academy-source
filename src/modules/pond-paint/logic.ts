@@ -1,3 +1,4 @@
+import { ageRung, type Rung } from '../../platform/levels';
 import type { Rng } from '../../platform/rng';
 
 // Pond Paint rules (G-06): an original take on the territory-claiming genre. Swimmers glide continuously with a
@@ -73,12 +74,28 @@ export interface Level {
 /** Cells per unit of size: the grid is this much finer than a swimmer's width, so territory edges look smooth. */
 export const RES = 4;
 
-export function levelFor(age: number): Level {
-  const r = (n: number) => n * RES;
-  if (age < 6) return { size: r(40), bots: 3, speed: r(5), botSpeed: 0.6, loop: [r(3), r(6)], hunts: false };
-  if (age < 8) return { size: r(56), bots: 4, speed: r(6), botSpeed: 0.72, loop: [r(4), r(8)], hunts: false };
-  return { size: r(72), bots: 5, speed: r(7), botSpeed: 0.85, loop: [r(4), r(11)], hunts: true };
-}
+const r = (n: number) => n * RES;
+/** Ponds, easiest first: bigger, more fish, faster, and fish that hunt trails. */
+export const LEVELS: Level[] = [
+  { size: r(40), bots: 3, speed: r(5), botSpeed: 0.6, loop: [r(3), r(6)], hunts: false },
+  { size: r(56), bots: 4, speed: r(6), botSpeed: 0.72, loop: [r(4), r(8)], hunts: false },
+  { size: r(72), bots: 5, speed: r(7), botSpeed: 0.85, loop: [r(4), r(11)], hunts: true },
+  { size: r(84), bots: 5, speed: r(7.5), botSpeed: 0.95, loop: [r(4), r(13)], hunts: true },
+];
+
+/**
+ * The youngest age each pond suits (platform/levels.ts). She plays the hardest open one: a harder pond opens by age,
+ * or after winning the hardest open one WINS_TO_OPEN times.
+ */
+export const LEVEL_LADDER: Rung<number>[] = [
+  { value: 0, minAge: 3 },
+  { value: 1, minAge: 6 },
+  { value: 2, minAge: 8 },
+  { value: 3, minAge: 11 },
+];
+
+/** The pond for an age alone. */
+export const levelFor = (age: number): Level => LEVELS[ageRung(LEVEL_LADDER, age).value];
 
 export interface Game {
   w: number;

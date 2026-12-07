@@ -72,6 +72,7 @@
 }
 
 .pp-count {
+  position: relative;
   min-width: 88px;
   min-height: 56px;
   padding: 10px;

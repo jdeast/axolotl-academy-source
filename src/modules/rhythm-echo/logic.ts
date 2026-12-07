@@ -10,6 +10,11 @@ export const PADS = 4;
 export const startLength = (age: number) => (age < 6 ? 2 : 3);
 export const MAX_LENGTH = 20;
 
+/** Below her best by this much is where a game starts once she has a best: no need to climb from the bottom again. */
+export const BEST_HEADROOM = 2;
+/** Where a game starts: by age, or just under her best (mastery), whichever is longer. Never at `max` itself. */
+export const openingLength = (floor: number, best: number, max: number) => Math.max(floor, Math.min(best - BEST_HEADROOM, max - 1));
+
 /** Milliseconds per note when the tune is played, a little slower for young players and longer tunes stay steady. */
 export const noteMs = (age: number) => (age < 6 ? 700 : age < 9 ? 600 : 500);
 

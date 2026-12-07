@@ -35,6 +35,13 @@ export function validateDeck(raw: unknown): string[] {
     }
   });
   for (const g of d.groups!) if (!used.has(g)) errs.push(`group "${g}" has no items`);
+  const ages = (d as { groupAges?: unknown }).groupAges;
+  if (ages !== undefined) {
+    if (typeof ages !== 'object' || ages === null) errs.push('groupAges must be an object');
+    else
+      for (const [g, a] of Object.entries(ages))
+        if (!groups.has(g) || typeof a !== 'number') errs.push(`groupAges: "${g}" must be a group with a numeric age`);
+  }
   return errs;
 }
 

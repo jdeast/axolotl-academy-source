@@ -9,6 +9,7 @@ export const modules: ModuleManifest[] = [
     icon: '🔢',
     category: 'learn',
     minAge: 5,
+    easyLevels: { what: 'Number sets', from: 7 },
     load: () => import('../modules/number-reef/NumberReef'),
   },
   {
@@ -25,6 +26,7 @@ export const modules: ModuleManifest[] = [
     icon: '🔤',
     category: 'learn',
     minAge: 4,
+    outgrownAt: 10,
     load: () => import('../modules/sound-shore/SoundShore'),
   },
   {
@@ -33,6 +35,7 @@ export const modules: ModuleManifest[] = [
     icon: '🐝',
     category: 'learn',
     minAge: 7,
+    easyLevels: { what: 'Early spelling patterns', from: 9 },
     load: () => import('../modules/spelling-bee/SpellingBee'),
   },
   {
@@ -41,6 +44,7 @@ export const modules: ModuleManifest[] = [
     icon: '✍️',
     category: 'learn',
     minAge: 3,
+    outgrownAt: 8,
     load: () => import('../modules/letter-tracing/LetterTracing'),
   },
   {
@@ -49,6 +53,8 @@ export const modules: ModuleManifest[] = [
     icon: '🕰️',
     category: 'learn',
     minAge: 5,
+    easyLevels: { what: "O'clock and half past", from: 8 },
+    outgrownAt: 11,
     load: () => import('../modules/clock-shop/ClockShop'),
   },
   {
@@ -57,6 +63,8 @@ export const modules: ModuleManifest[] = [
     icon: '🪙',
     category: 'learn',
     minAge: 5,
+    easyLevels: { what: 'Pennies, nickels, and dimes', from: 8 },
+    outgrownAt: 11,
     load: () => import('../modules/coin-counter/CoinCounter'),
   },
   {
@@ -65,6 +73,7 @@ export const modules: ModuleManifest[] = [
     icon: '🍕',
     category: 'learn',
     minAge: 7,
+    easyLevels: { what: 'Halves, quarters, thirds', from: 10 },
     load: () => import('../modules/fraction-kitchen/FractionKitchen'),
   },
   {
@@ -73,6 +82,7 @@ export const modules: ModuleManifest[] = [
     icon: '🗺️',
     category: 'learn',
     minAge: 6,
+    easyLevels: { what: 'Continents and oceans', from: 9 },
     load: () => import('../modules/map-explorer/MapExplorer'),
   },
   {
@@ -81,6 +91,7 @@ export const modules: ModuleManifest[] = [
     icon: '🧭',
     category: 'learn',
     minAge: 5,
+    easyLevels: { what: 'Arrow-only levels', from: 8 },
     load: () => import('../modules/code-path/CodePath'),
   },
   {
@@ -122,6 +133,7 @@ export const modules: ModuleManifest[] = [
     icon: '🌊',
     category: 'play',
     minAge: 5,
+    easyLevels: { what: 'Small boards, few colors', from: 6 },
     load: () => import('../modules/tide-fill/TideFill'),
   },
   {
@@ -149,6 +161,7 @@ export const modules: ModuleManifest[] = [
     icon: '🧩',
     category: 'play',
     minAge: 3,
+    easyLevels: { what: 'Puzzles with few pieces', from: 6 },
     load: () => import('../modules/puzzle-pool/PuzzlePool'),
   },
   {
@@ -183,6 +196,7 @@ export const modules: ModuleManifest[] = [
     icon: '🃏',
     category: 'play',
     minAge: 3,
+    easyLevels: { what: 'Small games', from: 6 },
     load: () => import('../modules/memory-match/MemoryMatch'),
   },
   {
@@ -192,6 +206,7 @@ export const modules: ModuleManifest[] = [
     icon: '🌀',
     category: 'play',
     minAge: 3,
+    easyLevels: { what: 'Small mazes', from: 6 },
     load: () => import('../modules/finger-maze/FingerMaze'),
   },
   {
@@ -201,6 +216,7 @@ export const modules: ModuleManifest[] = [
     icon: '🔴',
     category: 'play',
     minAge: 4,
+    easyLevels: { what: 'The easiest computer', from: 7 },
     load: () => import('../modules/four-in-a-row/FourInARow'),
   },
 ];

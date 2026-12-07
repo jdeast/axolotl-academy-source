@@ -27,6 +27,7 @@ import { VoiceSettings } from './VoiceSettings';
 import { SharedCheckIn } from './SharedCheckIn';
 import { SharedWorries } from './SharedWorries';
 import { Dashboard } from './Dashboard';
+import { EasyThings, easyThings } from './EasyThings';
 import { PinSetup } from './ParentGate';
 import './parent-area.css';
 import { Avatar } from '../Avatar';
@@ -309,11 +310,16 @@ function ProfileEditor({
   onBack: () => void;
 }) {
   const [editingDetails, setEditingDetails] = useState(false);
+  const [showEasyThings, setShowEasyThings] = useState(false);
   const [confirmRemove, setConfirmRemove] = useState(false);
   const age = ageOf(profile, new Date().getFullYear());
   const ids = modules.map((m) => m.id);
   const arcade = profile.arcade;
   const setArcade = (patch: Partial<typeof arcade>) => onChange({ ...profile, arcade: { ...arcade, ...patch } });
+
+  if (showEasyThings) return <EasyThings profile={profile} modules={modules} onChange={onChange} onBack={() => setShowEasyThings(false)} />;
+  const hidden = easyThings(modules, age);
+  const hiddenCount = hidden.outgrown.length + hidden.levels.length;
 
   if (editingDetails) {
     return (
@@ -357,6 +363,14 @@ function ProfileEditor({
             📈 Learning report
           </button>
         </div>
+        <div className="parent-row">
+          <span>
+            Levels open by age or by mastery. {hiddenCount ? `${hiddenCount} activities hide things too easy for ${profile.name}.` : 'Nothing is hidden as too easy yet.'}
+          </span>
+          <button type="button" className="pill dark" onClick={() => setShowEasyThings(true)}>
+            🙈 Too-easy things
+          </button>
+        </div>
         <SharedCheckIn profileId={profile.id} name={profile.name} />
         <SharedWorries profileId={profile.id} name={profile.name} age={age} />
       </section>
@@ -388,6 +402,7 @@ function ProfileEditor({
         {modules.map((m) => {
           const on = isModuleEnabled(profile, m.id);
           const tooYoung = m.minAge > age;
+          const outgrown = m.outgrownAt !== undefined && age >= m.outgrownAt && !profile.moduleSettings[m.id]?.showEasy;
           return (
             <label key={m.id} className="parent-toggle">
               <span className="parent-toggle-icon" aria-hidden>
@@ -396,7 +411,13 @@ function ProfileEditor({
               <span className="parent-toggle-text">
                 {m.title}
                 <small>
-                  {tooYoung ? `Hidden until age ${m.minAge}` : m.load ? `Age ${m.minAge}+` : 'Coming later'}
+                  {tooYoung
+                    ? `Hidden until age ${m.minAge}`
+                    : outgrown
+                      ? `Outgrown: hidden from age ${m.outgrownAt} (see Too-easy things)`
+                      : m.load
+                        ? `Age ${m.minAge}+`
+                        : 'Coming later'}
                 </small>
               </span>
               <input

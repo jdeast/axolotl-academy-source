@@ -8,6 +8,13 @@
   "quarter-to",
   "five-minutes"
  ],
+ "groupAges": {
+  "oclock": 5,
+  "half": 6,
+  "quarter-past": 7,
+  "quarter-to": 7,
+  "five-minutes": 8
+ },
  "items": [
   {
    "id": "c-1-0",

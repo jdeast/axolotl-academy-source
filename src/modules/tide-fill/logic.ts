@@ -1,4 +1,5 @@
 // Pure rules for Tide Fill. No DOM, no Math.random: the reference pattern for every module's logic.ts.
+import { ageRung, type Rung } from '../../platform/levels';
 import type { Rng } from '../../platform/rng';
 
 export type Grid = number[][];
@@ -81,19 +82,29 @@ export function allowance(grid: Grid, colors: number, age: number): number {
 
 // ---- options and best scores (G-01) ---------------------------------------------------------------------------
 
-export const SIZES = [6, 10, 14] as const;
+/** Board sizes and color counts, easiest first, with the youngest age each suits (platform/levels.ts). */
+export const SIZE_LADDER: Rung<number>[] = [
+  { value: 6, minAge: 3 },
+  { value: 10, minAge: 5 },
+  { value: 14, minAge: 6 },
+  { value: 18, minAge: 9 },
+  { value: 22, minAge: 11 },
+];
+export const COLOR_LADDER: Rung<number>[] = [
+  { value: 3, minAge: 3 },
+  { value: 4, minAge: 5 },
+  { value: 5, minAge: 6 },
+  { value: 6, minAge: 8 },
+];
+export const SIZES = SIZE_LADDER.map((r) => r.value);
 
 export interface Options {
   size: number;
   colors: number;
 }
 
-/** Younger players get smaller boards and fewer colors (MODULES.md: fewer colors for younger players). */
-export function optionsForAge(age: number): { sizes: number[]; colors: number[]; start: Options } {
-  if (age < 6) return { sizes: [6, 10], colors: [3, 4], start: { size: 6, colors: 4 } };
-  if (age < 8) return { sizes: [6, 10, 14], colors: [4, 5], start: { size: 10, colors: 5 } };
-  return { sizes: [6, 10, 14], colors: [4, 5, 6], start: { size: 14, colors: 6 } };
-}
+/** The first board for a child: the biggest size and most colors her age suits. */
+export const startFor = (age: number): Options => ({ size: ageRung(SIZE_LADDER, age).value, colors: ageRung(COLOR_LADDER, age).value });
 
 export const bestKey = (o: Options) => `best:${o.size}x${o.colors}`;
 

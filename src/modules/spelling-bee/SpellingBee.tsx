@@ -1,6 +1,8 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { statesKey } from '../../learning/dashboard';
 import { assertDeck } from '../../learning/deck';
+import { deckForAge } from '../../learning/placement';
+import { showsEasy } from '../../platform/levels';
 import type { ItemState } from '../../learning/types';
 import { mulberry32 } from '../../platform/rng';
 import { ageOf } from '../../platform/profiles';
@@ -24,16 +26,19 @@ type Screen = { kind: 'start'; known: number } | { kind: 'run'; run: Run } | { k
 export default function SpellingBee({ ctx }: ModuleProps) {
   const [screen, setScreen] = useState<Screen | null>(null);
   const rng = useRef(mulberry32(Date.now() >>> 0));
+  // Placed by age: word groups far below it are left out, ones at it are checked before they are taught.
+  const age = ageOf(ctx.profile, new Date().getFullYear());
+  const placed = useMemo(() => deckForAge(deck, age, showsEasy(ctx.settings)), [age, ctx.settings]);
 
   const loadStart = async () => {
     const states = await ctx.store.get<Record<string, ItemState>>(statesKey(deck.id), {});
-    setScreen({ kind: 'start', known: Object.values(states).filter((s) => s.stage >= 3).length });
+    setScreen({ kind: 'start', known: placed.items.filter((it) => (states[it.id]?.stage ?? 0) >= 3).length });
   };
   useEffect(() => void loadStart(), []); // eslint-disable-line react-hooks/exhaustive-deps
 
   const begin = async () => {
     const states = await ctx.store.get<Record<string, ItemState>>(statesKey(deck.id), {});
-    setScreen({ kind: 'run', run: startRun(deck, states, Date.now(), rng.current) });
+    setScreen({ kind: 'run', run: startRun(placed, states, Date.now(), rng.current) });
   };
 
   const finish = (run: Run) => {
@@ -56,7 +61,7 @@ export default function SpellingBee({ ctx }: ModuleProps) {
           🐝
         </div>
         <p className="sb-known">
-          <strong>{screen.known}</strong> of {deck.items.length} words you can spell
+          <strong>{screen.known}</strong> of {placed.items.length} words you can spell
         </p>
         <button type="button" className="pill big sb-go" onClick={() => void begin()}>
           ▶ Start

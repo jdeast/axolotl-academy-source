@@ -1,3 +1,4 @@
+import type { Rung } from '../../platform/levels';
 import type { Rng } from '../../platform/rng';
 
 // Memory Match: cards lie face down in pairs; turn two over, keep them if they match. One player (fewest flips is
@@ -24,13 +25,26 @@ export interface Game {
   flips: number;
 }
 
-/** Pair counts offered for an age; the bigger ones need a longer attention span. */
-export function pairsForAge(age: number): number[] {
-  if (age < 5) return [3, 4, 6];
-  if (age < 7) return [4, 6, 8, 10];
-  if (age < 9) return [6, 8, 10, 12, 15];
-  return [8, 10, 12, 15, 18];
-}
+/**
+ * Pair counts, easiest first, with the youngest age each suits (platform/levels.ts); the bigger ones need a longer
+ * attention span. Bigger ones also open by winning the biggest open game WINS_TO_OPEN times (see isGoodGame).
+ */
+export const PAIRS_LADDER: Rung<number>[] = [
+  { value: 3, minAge: 3 },
+  { value: 4, minAge: 3 },
+  { value: 6, minAge: 3 },
+  { value: 8, minAge: 5 },
+  { value: 10, minAge: 5 },
+  { value: 12, minAge: 7 },
+  { value: 15, minAge: 7 },
+  { value: 18, minAge: 9 },
+  { value: 21, minAge: 11 },
+  { value: 24, minAge: 12 },
+];
+
+/** A solo game counts toward bigger ones when she remembered well: at most this many cards turned per pair. */
+export const GOOD_FLIPS_PER_PAIR = 4;
+export const isGoodGame = (g: Game) => g.players === 1 && isDone(g) && g.flips <= g.cards.length / 2 * GOOD_FLIPS_PER_PAIR;
 
 export function shuffle<T>(items: readonly T[], rng: Rng): T[] {
   const a = items.slice();

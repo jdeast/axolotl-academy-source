@@ -1,7 +1,9 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { statesKey } from '../../learning/dashboard';
+import { deckForAge } from '../../learning/placement';
 import { answer, currentItem, knownCount, showing, startRun, stopRun, summarize, type Run, type RunRules, type RunSummary } from '../../learning/run';
 import type { Deck, Item, ItemState } from '../../learning/types';
+import { showsEasy } from '../levels';
 import { mulberry32 } from '../rng';
 import type { ModuleContext } from '../types';
 import './practice.css';
@@ -26,7 +28,7 @@ export interface TrialView {
 
 export function Practice({
   ctx,
-  deck,
+  deck: fullDeck,
   hero,
   unit,
   rules,
@@ -44,6 +46,9 @@ export function Practice({
   say: (item: Item) => string;
   renderTrial: (t: TrialView) => ReactNode;
 }) {
+  // Placed by age: groups far below it are left out, groups at it are checked rather than taught (placement.ts).
+  const age = new Date().getFullYear() - ctx.profile.birthYear;
+  const deck = useMemo(() => deckForAge(fullDeck, age, showsEasy(ctx.settings)), [fullDeck, age, ctx.settings]);
   type Screen = { kind: 'start'; known: number } | { kind: 'run'; run: Run } | { kind: 'summary'; s: RunSummary };
   const [screen, setScreen] = useState<Screen | null>(null);
   const rng = useRef(mulberry32(Date.now() >>> 0));

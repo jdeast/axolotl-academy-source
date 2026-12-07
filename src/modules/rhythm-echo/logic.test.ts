@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { mulberry32 } from '../../platform/rng';
-import { extend, hear, MAX_LENGTH, newRhythm, newTune, nextRound, PADS, rhythmMatches, startLength } from './logic';
+import { extend, hear, MAX_LENGTH, newRhythm, newTune, nextRound, PADS, openingLength, rhythmMatches, startLength } from './logic';
 
 describe('tunes', () => {
   it('grow by one note and keep the notes they had', () => {
@@ -67,5 +67,15 @@ describe('rhythm', () => {
     expect(rhythmMatches(gaps, [0, 500, 1000, 1500, 2000])).toBe(false);
     // A missing hit is not it either.
     expect(rhythmMatches(gaps, at(500).slice(0, 4))).toBe(false);
+  });
+});
+
+describe('starting length', () => {
+  it('starts by age, or just under her best', () => {
+    expect(openingLength(3, 0, 20)).toBe(3);
+    expect(openingLength(3, 4, 20)).toBe(3);
+    expect(openingLength(3, 9, 20)).toBe(7);
+    expect(openingLength(3, 20, 20)).toBe(18);
+    expect(openingLength(3, 8, 8)).toBe(6);
   });
 });
