@@ -1,0 +1,1555 @@
+{
+ "id": "coin-counter",
+ "title": "Coin Counter",
+ "groups": [
+  "pennies",
+  "nickels",
+  "dimes",
+  "quarters",
+  "dollars",
+  "change"
+ ],
+ "items": [
+  {
+   "id": "pennies-2",
+   "prompt": "🍎 2¢",
+   "answer": "2",
+   "group": "pennies",
+   "hint": "Start with the biggest coins: 2 pennies.",
+   "model": {
+    "kind": "coins",
+    "cents": 2,
+    "allowed": [
+     1
+    ],
+    "best": [
+     1,
+     1
+    ],
+    "thing": "🍎",
+    "say": "Pay two cents."
+   }
+  },
+  {
+   "id": "pennies-3",
+   "prompt": "🍪 3¢",
+   "answer": "3",
+   "group": "pennies",
+   "hint": "Start with the biggest coins: 3 pennies.",
+   "model": {
+    "kind": "coins",
+    "cents": 3,
+    "allowed": [
+     1
+    ],
+    "best": [
+     1,
+     1,
+     1
+    ],
+    "thing": "🍪",
+    "say": "Pay three cents."
+   }
+  },
+  {
+   "id": "pennies-4",
+   "prompt": "🧃 4¢",
+   "answer": "4",
+   "group": "pennies",
+   "hint": "Start with the biggest coins: 4 pennies.",
+   "model": {
+    "kind": "coins",
+    "cents": 4,
+    "allowed": [
+     1
+    ],
+    "best": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "thing": "🧃",
+    "say": "Pay four cents."
+   }
+  },
+  {
+   "id": "pennies-5",
+   "prompt": "🎈 5¢",
+   "answer": "5",
+   "group": "pennies",
+   "hint": "Start with the biggest coins: 5 pennies.",
+   "model": {
+    "kind": "coins",
+    "cents": 5,
+    "allowed": [
+     1
+    ],
+    "best": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "thing": "🎈",
+    "say": "Pay five cents."
+   }
+  },
+  {
+   "id": "pennies-6",
+   "prompt": "🖍️ 6¢",
+   "answer": "6",
+   "group": "pennies",
+   "hint": "Start with the biggest coins: 6 pennies.",
+   "model": {
+    "kind": "coins",
+    "cents": 6,
+    "allowed": [
+     1
+    ],
+    "best": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "thing": "🖍️",
+    "say": "Pay six cents."
+   }
+  },
+  {
+   "id": "pennies-7",
+   "prompt": "🍌 7¢",
+   "answer": "7",
+   "group": "pennies",
+   "hint": "Start with the biggest coins: 7 pennies.",
+   "model": {
+    "kind": "coins",
+    "cents": 7,
+    "allowed": [
+     1
+    ],
+    "best": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "thing": "🍌",
+    "say": "Pay seven cents."
+   }
+  },
+  {
+   "id": "pennies-8",
+   "prompt": "🧸 8¢",
+   "answer": "8",
+   "group": "pennies",
+   "hint": "Start with the biggest coins: 8 pennies.",
+   "model": {
+    "kind": "coins",
+    "cents": 8,
+    "allowed": [
+     1
+    ],
+    "best": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "thing": "🧸",
+    "say": "Pay eight cents."
+   }
+  },
+  {
+   "id": "pennies-9",
+   "prompt": "🍭 9¢",
+   "answer": "9",
+   "group": "pennies",
+   "hint": "Start with the biggest coins: 9 pennies.",
+   "model": {
+    "kind": "coins",
+    "cents": 9,
+    "allowed": [
+     1
+    ],
+    "best": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "thing": "🍭",
+    "say": "Pay nine cents."
+   }
+  },
+  {
+   "id": "nickels-5",
+   "prompt": "📒 5¢",
+   "answer": "5",
+   "group": "nickels",
+   "hint": "Start with the biggest coins: 1 nickel.",
+   "model": {
+    "kind": "coins",
+    "cents": 5,
+    "allowed": [
+     5,
+     1
+    ],
+    "best": [
+     5
+    ],
+    "thing": "📒",
+    "say": "Pay five cents."
+   }
+  },
+  {
+   "id": "nickels-7",
+   "prompt": "🪀 7¢",
+   "answer": "7",
+   "group": "nickels",
+   "hint": "Start with the biggest coins: 1 nickel, 2 pennies.",
+   "model": {
+    "kind": "coins",
+    "cents": 7,
+    "allowed": [
+     5,
+     1
+    ],
+    "best": [
+     5,
+     1,
+     1
+    ],
+    "thing": "🪀",
+    "say": "Pay seven cents."
+   }
+  },
+  {
+   "id": "nickels-10",
+   "prompt": "🍩 10¢",
+   "answer": "10",
+   "group": "nickels",
+   "hint": "Start with the biggest coins: 2 nickels.",
+   "model": {
+    "kind": "coins",
+    "cents": 10,
+    "allowed": [
+     5,
+     1
+    ],
+    "best": [
+     5,
+     5
+    ],
+    "thing": "🍩",
+    "say": "Pay ten cents."
+   }
+  },
+  {
+   "id": "nickels-11",
+   "prompt": "⚽ 11¢",
+   "answer": "11",
+   "group": "nickels",
+   "hint": "Start with the biggest coins: 2 nickels, 1 penny.",
+   "model": {
+    "kind": "coins",
+    "cents": 11,
+    "allowed": [
+     5,
+     1
+    ],
+    "best": [
+     5,
+     5,
+     1
+    ],
+    "thing": "⚽",
+    "say": "Pay eleven cents."
+   }
+  },
+  {
+   "id": "nickels-12",
+   "prompt": "🦆 12¢",
+   "answer": "12",
+   "group": "nickels",
+   "hint": "Start with the biggest coins: 2 nickels, 2 pennies.",
+   "model": {
+    "kind": "coins",
+    "cents": 12,
+    "allowed": [
+     5,
+     1
+    ],
+    "best": [
+     5,
+     5,
+     1,
+     1
+    ],
+    "thing": "🦆",
+    "say": "Pay twelve cents."
+   }
+  },
+  {
+   "id": "nickels-15",
+   "prompt": "🧁 15¢",
+   "answer": "15",
+   "group": "nickels",
+   "hint": "Start with the biggest coins: 3 nickels.",
+   "model": {
+    "kind": "coins",
+    "cents": 15,
+    "allowed": [
+     5,
+     1
+    ],
+    "best": [
+     5,
+     5,
+     5
+    ],
+    "thing": "🧁",
+    "say": "Pay fifteen cents."
+   }
+  },
+  {
+   "id": "nickels-16",
+   "prompt": "🎲 16¢",
+   "answer": "16",
+   "group": "nickels",
+   "hint": "Start with the biggest coins: 3 nickels, 1 penny.",
+   "model": {
+    "kind": "coins",
+    "cents": 16,
+    "allowed": [
+     5,
+     1
+    ],
+    "best": [
+     5,
+     5,
+     5,
+     1
+    ],
+    "thing": "🎲",
+    "say": "Pay sixteen cents."
+   }
+  },
+  {
+   "id": "nickels-19",
+   "prompt": "🍐 19¢",
+   "answer": "19",
+   "group": "nickels",
+   "hint": "Start with the biggest coins: 3 nickels, 4 pennies.",
+   "model": {
+    "kind": "coins",
+    "cents": 19,
+    "allowed": [
+     5,
+     1
+    ],
+    "best": [
+     5,
+     5,
+     5,
+     1,
+     1,
+     1,
+     1
+    ],
+    "thing": "🍐",
+    "say": "Pay nineteen cents."
+   }
+  },
+  {
+   "id": "nickels-20",
+   "prompt": "🍎 20¢",
+   "answer": "20",
+   "group": "nickels",
+   "hint": "Start with the biggest coins: 4 nickels.",
+   "model": {
+    "kind": "coins",
+    "cents": 20,
+    "allowed": [
+     5,
+     1
+    ],
+    "best": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "thing": "🍎",
+    "say": "Pay twenty cents."
+   }
+  },
+  {
+   "id": "dimes-10",
+   "prompt": "🍪 10¢",
+   "answer": "10",
+   "group": "dimes",
+   "hint": "Start with the biggest coins: 1 dime.",
+   "model": {
+    "kind": "coins",
+    "cents": 10,
+    "allowed": [
+     10,
+     5,
+     1
+    ],
+    "best": [
+     10
+    ],
+    "thing": "🍪",
+    "say": "Pay ten cents."
+   }
+  },
+  {
+   "id": "dimes-14",
+   "prompt": "🧃 14¢",
+   "answer": "14",
+   "group": "dimes",
+   "hint": "Start with the biggest coins: 1 dime, 4 pennies.",
+   "model": {
+    "kind": "coins",
+    "cents": 14,
+    "allowed": [
+     10,
+     5,
+     1
+    ],
+    "best": [
+     10,
+     1,
+     1,
+     1,
+     1
+    ],
+    "thing": "🧃",
+    "say": "Pay fourteen cents."
+   }
+  },
+  {
+   "id": "dimes-18",
+   "prompt": "🎈 18¢",
+   "answer": "18",
+   "group": "dimes",
+   "hint": "Start with the biggest coins: 1 dime, 1 nickel, 3 pennies.",
+   "model": {
+    "kind": "coins",
+    "cents": 18,
+    "allowed": [
+     10,
+     5,
+     1
+    ],
+    "best": [
+     10,
+     5,
+     1,
+     1,
+     1
+    ],
+    "thing": "🎈",
+    "say": "Pay eighteen cents."
+   }
+  },
+  {
+   "id": "dimes-20",
+   "prompt": "🖍️ 20¢",
+   "answer": "20",
+   "group": "dimes",
+   "hint": "Start with the biggest coins: 2 dimes.",
+   "model": {
+    "kind": "coins",
+    "cents": 20,
+    "allowed": [
+     10,
+     5,
+     1
+    ],
+    "best": [
+     10,
+     10
+    ],
+    "thing": "🖍️",
+    "say": "Pay twenty cents."
+   }
+  },
+  {
+   "id": "dimes-23",
+   "prompt": "🍌 23¢",
+   "answer": "23",
+   "group": "dimes",
+   "hint": "Start with the biggest coins: 2 dimes, 3 pennies.",
+   "model": {
+    "kind": "coins",
+    "cents": 23,
+    "allowed": [
+     10,
+     5,
+     1
+    ],
+    "best": [
+     10,
+     10,
+     1,
+     1,
+     1
+    ],
+    "thing": "🍌",
+    "say": "Pay twenty-three cents."
+   }
+  },
+  {
+   "id": "dimes-25",
+   "prompt": "🧸 25¢",
+   "answer": "25",
+   "group": "dimes",
+   "hint": "Start with the biggest coins: 2 dimes, 1 nickel.",
+   "model": {
+    "kind": "coins",
+    "cents": 25,
+    "allowed": [
+     10,
+     5,
+     1
+    ],
+    "best": [
+     10,
+     10,
+     5
+    ],
+    "thing": "🧸",
+    "say": "Pay twenty-five cents."
+   }
+  },
+  {
+   "id": "dimes-30",
+   "prompt": "🍭 30¢",
+   "answer": "30",
+   "group": "dimes",
+   "hint": "Start with the biggest coins: 3 dimes.",
+   "model": {
+    "kind": "coins",
+    "cents": 30,
+    "allowed": [
+     10,
+     5,
+     1
+    ],
+    "best": [
+     10,
+     10,
+     10
+    ],
+    "thing": "🍭",
+    "say": "Pay thirty cents."
+   }
+  },
+  {
+   "id": "dimes-32",
+   "prompt": "📒 32¢",
+   "answer": "32",
+   "group": "dimes",
+   "hint": "Start with the biggest coins: 3 dimes, 2 pennies.",
+   "model": {
+    "kind": "coins",
+    "cents": 32,
+    "allowed": [
+     10,
+     5,
+     1
+    ],
+    "best": [
+     10,
+     10,
+     10,
+     1,
+     1
+    ],
+    "thing": "📒",
+    "say": "Pay thirty-two cents."
+   }
+  },
+  {
+   "id": "dimes-36",
+   "prompt": "🪀 36¢",
+   "answer": "36",
+   "group": "dimes",
+   "hint": "Start with the biggest coins: 3 dimes, 1 nickel, 1 penny.",
+   "model": {
+    "kind": "coins",
+    "cents": 36,
+    "allowed": [
+     10,
+     5,
+     1
+    ],
+    "best": [
+     10,
+     10,
+     10,
+     5,
+     1
+    ],
+    "thing": "🪀",
+    "say": "Pay thirty-six cents."
+   }
+  },
+  {
+   "id": "dimes-41",
+   "prompt": "🍩 41¢",
+   "answer": "41",
+   "group": "dimes",
+   "hint": "Start with the biggest coins: 4 dimes, 1 penny.",
+   "model": {
+    "kind": "coins",
+    "cents": 41,
+    "allowed": [
+     10,
+     5,
+     1
+    ],
+    "best": [
+     10,
+     10,
+     10,
+     10,
+     1
+    ],
+    "thing": "🍩",
+    "say": "Pay forty-one cents."
+   }
+  },
+  {
+   "id": "dimes-45",
+   "prompt": "⚽ 45¢",
+   "answer": "45",
+   "group": "dimes",
+   "hint": "Start with the biggest coins: 4 dimes, 1 nickel.",
+   "model": {
+    "kind": "coins",
+    "cents": 45,
+    "allowed": [
+     10,
+     5,
+     1
+    ],
+    "best": [
+     10,
+     10,
+     10,
+     10,
+     5
+    ],
+    "thing": "⚽",
+    "say": "Pay forty-five cents."
+   }
+  },
+  {
+   "id": "dimes-50",
+   "prompt": "🦆 50¢",
+   "answer": "50",
+   "group": "dimes",
+   "hint": "Start with the biggest coins: 5 dimes.",
+   "model": {
+    "kind": "coins",
+    "cents": 50,
+    "allowed": [
+     10,
+     5,
+     1
+    ],
+    "best": [
+     10,
+     10,
+     10,
+     10,
+     10
+    ],
+    "thing": "🦆",
+    "say": "Pay fifty cents."
+   }
+  },
+  {
+   "id": "quarters-25",
+   "prompt": "🧁 25¢",
+   "answer": "25",
+   "group": "quarters",
+   "hint": "Start with the biggest coins: 1 quarter.",
+   "model": {
+    "kind": "coins",
+    "cents": 25,
+    "allowed": [
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     25
+    ],
+    "thing": "🧁",
+    "say": "Pay twenty-five cents."
+   }
+  },
+  {
+   "id": "quarters-26",
+   "prompt": "🎲 26¢",
+   "answer": "26",
+   "group": "quarters",
+   "hint": "Start with the biggest coins: 1 quarter, 1 penny.",
+   "model": {
+    "kind": "coins",
+    "cents": 26,
+    "allowed": [
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     25,
+     1
+    ],
+    "thing": "🎲",
+    "say": "Pay twenty-six cents."
+   }
+  },
+  {
+   "id": "quarters-30",
+   "prompt": "🍐 30¢",
+   "answer": "30",
+   "group": "quarters",
+   "hint": "Start with the biggest coins: 1 quarter, 1 nickel.",
+   "model": {
+    "kind": "coins",
+    "cents": 30,
+    "allowed": [
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     25,
+     5
+    ],
+    "thing": "🍐",
+    "say": "Pay thirty cents."
+   }
+  },
+  {
+   "id": "quarters-35",
+   "prompt": "🍎 35¢",
+   "answer": "35",
+   "group": "quarters",
+   "hint": "Start with the biggest coins: 1 quarter, 1 dime.",
+   "model": {
+    "kind": "coins",
+    "cents": 35,
+    "allowed": [
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     25,
+     10
+    ],
+    "thing": "🍎",
+    "say": "Pay thirty-five cents."
+   }
+  },
+  {
+   "id": "quarters-40",
+   "prompt": "🍪 40¢",
+   "answer": "40",
+   "group": "quarters",
+   "hint": "Start with the biggest coins: 1 quarter, 1 dime, 1 nickel.",
+   "model": {
+    "kind": "coins",
+    "cents": 40,
+    "allowed": [
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     25,
+     10,
+     5
+    ],
+    "thing": "🍪",
+    "say": "Pay forty cents."
+   }
+  },
+  {
+   "id": "quarters-47",
+   "prompt": "🧃 47¢",
+   "answer": "47",
+   "group": "quarters",
+   "hint": "Start with the biggest coins: 1 quarter, 2 dimes, 2 pennies.",
+   "model": {
+    "kind": "coins",
+    "cents": 47,
+    "allowed": [
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     25,
+     10,
+     10,
+     1,
+     1
+    ],
+    "thing": "🧃",
+    "say": "Pay forty-seven cents."
+   }
+  },
+  {
+   "id": "quarters-50",
+   "prompt": "🎈 50¢",
+   "answer": "50",
+   "group": "quarters",
+   "hint": "Start with the biggest coins: 2 quarters.",
+   "model": {
+    "kind": "coins",
+    "cents": 50,
+    "allowed": [
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     25,
+     25
+    ],
+    "thing": "🎈",
+    "say": "Pay fifty cents."
+   }
+  },
+  {
+   "id": "quarters-55",
+   "prompt": "🖍️ 55¢",
+   "answer": "55",
+   "group": "quarters",
+   "hint": "Start with the biggest coins: 2 quarters, 1 nickel.",
+   "model": {
+    "kind": "coins",
+    "cents": 55,
+    "allowed": [
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     25,
+     25,
+     5
+    ],
+    "thing": "🖍️",
+    "say": "Pay fifty-five cents."
+   }
+  },
+  {
+   "id": "quarters-63",
+   "prompt": "🍌 63¢",
+   "answer": "63",
+   "group": "quarters",
+   "hint": "Start with the biggest coins: 2 quarters, 1 dime, 3 pennies.",
+   "model": {
+    "kind": "coins",
+    "cents": 63,
+    "allowed": [
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     25,
+     25,
+     10,
+     1,
+     1,
+     1
+    ],
+    "thing": "🍌",
+    "say": "Pay sixty-three cents."
+   }
+  },
+  {
+   "id": "quarters-68",
+   "prompt": "🧸 68¢",
+   "answer": "68",
+   "group": "quarters",
+   "hint": "Start with the biggest coins: 2 quarters, 1 dime, 1 nickel, 3 pennies.",
+   "model": {
+    "kind": "coins",
+    "cents": 68,
+    "allowed": [
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     25,
+     25,
+     10,
+     5,
+     1,
+     1,
+     1
+    ],
+    "thing": "🧸",
+    "say": "Pay sixty-eight cents."
+   }
+  },
+  {
+   "id": "quarters-75",
+   "prompt": "🍭 75¢",
+   "answer": "75",
+   "group": "quarters",
+   "hint": "Start with the biggest coins: 3 quarters.",
+   "model": {
+    "kind": "coins",
+    "cents": 75,
+    "allowed": [
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     25,
+     25,
+     25
+    ],
+    "thing": "🍭",
+    "say": "Pay seventy-five cents."
+   }
+  },
+  {
+   "id": "quarters-81",
+   "prompt": "📒 81¢",
+   "answer": "81",
+   "group": "quarters",
+   "hint": "Start with the biggest coins: 3 quarters, 1 nickel, 1 penny.",
+   "model": {
+    "kind": "coins",
+    "cents": 81,
+    "allowed": [
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     25,
+     25,
+     25,
+     5,
+     1
+    ],
+    "thing": "📒",
+    "say": "Pay eighty-one cents."
+   }
+  },
+  {
+   "id": "quarters-99",
+   "prompt": "🪀 99¢",
+   "answer": "99",
+   "group": "quarters",
+   "hint": "Start with the biggest coins: 3 quarters, 2 dimes, 4 pennies.",
+   "model": {
+    "kind": "coins",
+    "cents": 99,
+    "allowed": [
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     25,
+     25,
+     25,
+     10,
+     10,
+     1,
+     1,
+     1,
+     1
+    ],
+    "thing": "🪀",
+    "say": "Pay ninety-nine cents."
+   }
+  },
+  {
+   "id": "dollars-100",
+   "prompt": "🍩 $1.00",
+   "answer": "100",
+   "group": "dollars",
+   "hint": "Start with the biggest coins: 1 dollar.",
+   "model": {
+    "kind": "coins",
+    "cents": 100,
+    "allowed": [
+     100,
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     100
+    ],
+    "thing": "🍩",
+    "say": "Pay one dollar."
+   }
+  },
+  {
+   "id": "dollars-105",
+   "prompt": "⚽ $1.05",
+   "answer": "105",
+   "group": "dollars",
+   "hint": "Start with the biggest coins: 1 dollar, 1 nickel.",
+   "model": {
+    "kind": "coins",
+    "cents": 105,
+    "allowed": [
+     100,
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     100,
+     5
+    ],
+    "thing": "⚽",
+    "say": "Pay one dollar and five cents."
+   }
+  },
+  {
+   "id": "dollars-110",
+   "prompt": "🦆 $1.10",
+   "answer": "110",
+   "group": "dollars",
+   "hint": "Start with the biggest coins: 1 dollar, 1 dime.",
+   "model": {
+    "kind": "coins",
+    "cents": 110,
+    "allowed": [
+     100,
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     100,
+     10
+    ],
+    "thing": "🦆",
+    "say": "Pay one dollar and ten cents."
+   }
+  },
+  {
+   "id": "dollars-125",
+   "prompt": "🧁 $1.25",
+   "answer": "125",
+   "group": "dollars",
+   "hint": "Start with the biggest coins: 1 dollar, 1 quarter.",
+   "model": {
+    "kind": "coins",
+    "cents": 125,
+    "allowed": [
+     100,
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     100,
+     25
+    ],
+    "thing": "🧁",
+    "say": "Pay one dollar and twenty-five cents."
+   }
+  },
+  {
+   "id": "dollars-150",
+   "prompt": "🎲 $1.50",
+   "answer": "150",
+   "group": "dollars",
+   "hint": "Start with the biggest coins: 1 dollar, 2 quarters.",
+   "model": {
+    "kind": "coins",
+    "cents": 150,
+    "allowed": [
+     100,
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     100,
+     25,
+     25
+    ],
+    "thing": "🎲",
+    "say": "Pay one dollar and fifty cents."
+   }
+  },
+  {
+   "id": "dollars-175",
+   "prompt": "🍐 $1.75",
+   "answer": "175",
+   "group": "dollars",
+   "hint": "Start with the biggest coins: 1 dollar, 3 quarters.",
+   "model": {
+    "kind": "coins",
+    "cents": 175,
+    "allowed": [
+     100,
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     100,
+     25,
+     25,
+     25
+    ],
+    "thing": "🍐",
+    "say": "Pay one dollar and seventy-five cents."
+   }
+  },
+  {
+   "id": "dollars-199",
+   "prompt": "🍎 $1.99",
+   "answer": "199",
+   "group": "dollars",
+   "hint": "Start with the biggest coins: 1 dollar, 3 quarters, 2 dimes, 4 pennies.",
+   "model": {
+    "kind": "coins",
+    "cents": 199,
+    "allowed": [
+     100,
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     100,
+     25,
+     25,
+     25,
+     10,
+     10,
+     1,
+     1,
+     1,
+     1
+    ],
+    "thing": "🍎",
+    "say": "Pay one dollar and ninety-nine cents."
+   }
+  },
+  {
+   "id": "dollars-210",
+   "prompt": "🍪 $2.10",
+   "answer": "210",
+   "group": "dollars",
+   "hint": "Start with the biggest coins: 2 dollars, 1 dime.",
+   "model": {
+    "kind": "coins",
+    "cents": 210,
+    "allowed": [
+     100,
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     100,
+     100,
+     10
+    ],
+    "thing": "🍪",
+    "say": "Pay two dollars and ten cents."
+   }
+  },
+  {
+   "id": "dollars-240",
+   "prompt": "🧃 $2.40",
+   "answer": "240",
+   "group": "dollars",
+   "hint": "Start with the biggest coins: 2 dollars, 1 quarter, 1 dime, 1 nickel.",
+   "model": {
+    "kind": "coins",
+    "cents": 240,
+    "allowed": [
+     100,
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     100,
+     100,
+     25,
+     10,
+     5
+    ],
+    "thing": "🧃",
+    "say": "Pay two dollars and forty cents."
+   }
+  },
+  {
+   "id": "change-90",
+   "prompt": "🎈 90¢ · 💵 $1",
+   "answer": "10",
+   "group": "change",
+   "hint": "Count up from 90¢ to $1. That is 10¢.",
+   "model": {
+    "kind": "coins",
+    "cents": 10,
+    "allowed": [
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     10
+    ],
+    "thing": "🎈",
+    "price": 90,
+    "paid": 100,
+    "say": "It costs ninety cents. You pay one dollar. Give the change."
+   }
+  },
+  {
+   "id": "change-75",
+   "prompt": "🖍️ 75¢ · 💵 $1",
+   "answer": "25",
+   "group": "change",
+   "hint": "Count up from 75¢ to $1. That is 25¢.",
+   "model": {
+    "kind": "coins",
+    "cents": 25,
+    "allowed": [
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     25
+    ],
+    "thing": "🖍️",
+    "price": 75,
+    "paid": 100,
+    "say": "It costs seventy-five cents. You pay one dollar. Give the change."
+   }
+  },
+  {
+   "id": "change-50",
+   "prompt": "🍌 50¢ · 💵 $1",
+   "answer": "50",
+   "group": "change",
+   "hint": "Count up from 50¢ to $1. That is 50¢.",
+   "model": {
+    "kind": "coins",
+    "cents": 50,
+    "allowed": [
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     25,
+     25
+    ],
+    "thing": "🍌",
+    "price": 50,
+    "paid": 100,
+    "say": "It costs fifty cents. You pay one dollar. Give the change."
+   }
+  },
+  {
+   "id": "change-95",
+   "prompt": "🧸 95¢ · 💵 $1",
+   "answer": "5",
+   "group": "change",
+   "hint": "Count up from 95¢ to $1. That is 5¢.",
+   "model": {
+    "kind": "coins",
+    "cents": 5,
+    "allowed": [
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     5
+    ],
+    "thing": "🧸",
+    "price": 95,
+    "paid": 100,
+    "say": "It costs ninety-five cents. You pay one dollar. Give the change."
+   }
+  },
+  {
+   "id": "change-85",
+   "prompt": "🍭 85¢ · 💵 $1",
+   "answer": "15",
+   "group": "change",
+   "hint": "Count up from 85¢ to $1. That is 15¢.",
+   "model": {
+    "kind": "coins",
+    "cents": 15,
+    "allowed": [
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     10,
+     5
+    ],
+    "thing": "🍭",
+    "price": 85,
+    "paid": 100,
+    "say": "It costs eighty-five cents. You pay one dollar. Give the change."
+   }
+  },
+  {
+   "id": "change-60",
+   "prompt": "📒 60¢ · 💵 $1",
+   "answer": "40",
+   "group": "change",
+   "hint": "Count up from 60¢ to $1. That is 40¢.",
+   "model": {
+    "kind": "coins",
+    "cents": 40,
+    "allowed": [
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     25,
+     10,
+     5
+    ],
+    "thing": "📒",
+    "price": 60,
+    "paid": 100,
+    "say": "It costs sixty cents. You pay one dollar. Give the change."
+   }
+  },
+  {
+   "id": "change-45",
+   "prompt": "🪀 45¢ · 💵 $1",
+   "answer": "55",
+   "group": "change",
+   "hint": "Count up from 45¢ to $1. That is 55¢.",
+   "model": {
+    "kind": "coins",
+    "cents": 55,
+    "allowed": [
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     25,
+     25,
+     5
+    ],
+    "thing": "🪀",
+    "price": 45,
+    "paid": 100,
+    "say": "It costs forty-five cents. You pay one dollar. Give the change."
+   }
+  },
+  {
+   "id": "change-30",
+   "prompt": "🍩 30¢ · 💵 $1",
+   "answer": "70",
+   "group": "change",
+   "hint": "Count up from 30¢ to $1. That is 70¢.",
+   "model": {
+    "kind": "coins",
+    "cents": 70,
+    "allowed": [
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     25,
+     25,
+     10,
+     10
+    ],
+    "thing": "🍩",
+    "price": 30,
+    "paid": 100,
+    "say": "It costs thirty cents. You pay one dollar. Give the change."
+   }
+  },
+  {
+   "id": "change-65",
+   "prompt": "⚽ 65¢ · 💵 $1",
+   "answer": "35",
+   "group": "change",
+   "hint": "Count up from 65¢ to $1. That is 35¢.",
+   "model": {
+    "kind": "coins",
+    "cents": 35,
+    "allowed": [
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     25,
+     10
+    ],
+    "thing": "⚽",
+    "price": 65,
+    "paid": 100,
+    "say": "It costs sixty-five cents. You pay one dollar. Give the change."
+   }
+  },
+  {
+   "id": "change-99",
+   "prompt": "🦆 99¢ · 💵 $1",
+   "answer": "1",
+   "group": "change",
+   "hint": "Count up from 99¢ to $1. That is 1¢.",
+   "model": {
+    "kind": "coins",
+    "cents": 1,
+    "allowed": [
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     1
+    ],
+    "thing": "🦆",
+    "price": 99,
+    "paid": 100,
+    "say": "It costs ninety-nine cents. You pay one dollar. Give the change."
+   }
+  },
+  {
+   "id": "change-12",
+   "prompt": "🧁 12¢ · 💵 $1",
+   "answer": "88",
+   "group": "change",
+   "hint": "Count up from 12¢ to $1. That is 88¢.",
+   "model": {
+    "kind": "coins",
+    "cents": 88,
+    "allowed": [
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     25,
+     25,
+     25,
+     10,
+     1,
+     1,
+     1
+    ],
+    "thing": "🧁",
+    "price": 12,
+    "paid": 100,
+    "say": "It costs twelve cents. You pay one dollar. Give the change."
+   }
+  },
+  {
+   "id": "change-38",
+   "prompt": "🎲 38¢ · 💵 $1",
+   "answer": "62",
+   "group": "change",
+   "hint": "Count up from 38¢ to $1. That is 62¢.",
+   "model": {
+    "kind": "coins",
+    "cents": 62,
+    "allowed": [
+     25,
+     10,
+     5,
+     1
+    ],
+    "best": [
+     25,
+     25,
+     10,
+     1,
+     1
+    ],
+    "thing": "🎲",
+    "price": 38,
+    "paid": 100,
+    "say": "It costs thirty-eight cents. You pay one dollar. Give the change."
+   }
+  }
+ ],
+ "recallMs": 8000
+}

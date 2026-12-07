@@ -1,0 +1,301 @@
+.cp {
+  height: 100%;
+  min-height: 0;
+}
+
+.cp-levels {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+  gap: 12px;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  overflow: auto;
+  padding-bottom: 12px;
+}
+
+.cp-level {
+  min-width: 0;
+  gap: 2px;
+  font-size: 1.4rem;
+}
+
+.cp-num {
+  font-size: 1.8rem;
+  font-weight: 800;
+}
+
+.cp-level.done {
+  outline: 4px solid #ffd54f;
+}
+
+.cp-used.full {
+  background: #ffd54f;
+  color: var(--ink);
+}
+
+.cp-main {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  gap: 16px;
+}
+
+.cp-board-wrap {
+  container-type: size;
+  position: relative;
+  flex: 1.2;
+  min-width: 0;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+}
+
+.cp-board {
+  position: relative;
+  display: grid;
+  width: min(100cqw, calc(100cqh * var(--ar)));
+  background: #4fa3d9;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 4px solid #2c6e9b;
+}
+
+.cp-cell {
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  font-size: clamp(1.2rem, 4vw, 2.6rem);
+  background: #8fd0f5;
+  border: 1px solid rgba(44, 110, 155, 0.35);
+  line-height: 1;
+}
+
+.cp-cell.rock {
+  background: #6d7f8c;
+}
+
+.cp-me {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: grid;
+  place-items: center;
+  font-size: clamp(1.4rem, 4.6vw, 3rem);
+  transition: transform 0.3s ease-in-out;
+  pointer-events: none;
+}
+
+.cp-me.bump {
+  animation: cp-bump 0.4s ease-in-out 2;
+}
+
+.cp-me.win {
+  animation: cp-win 0.6s ease-in-out 2;
+}
+
+@keyframes cp-bump {
+  25% {
+    translate: -6px 0;
+  }
+  75% {
+    translate: 6px 0;
+  }
+}
+
+@keyframes cp-win {
+  50% {
+    scale: 1.3;
+  }
+}
+
+.cp-done,
+.cp-think {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+}
+
+.cp-done {
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.cp-think {
+  font-size: 4rem;
+  pointer-events: none;
+}
+
+.cp-cheer {
+  font-size: 4.5rem;
+}
+
+.cp-row {
+  display: flex;
+  gap: 14px;
+}
+
+.cp-side {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cp-program {
+  flex: 1;
+  min-height: 80px;
+  overflow: auto;
+  background: var(--surface);
+  border-radius: 16px;
+  padding: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  gap: 8px;
+  border: 4px solid transparent;
+}
+
+.cp-program.target,
+.cp-loop.target {
+  border-color: var(--accent);
+}
+
+.cp-empty {
+  font-size: 2rem;
+  opacity: 0.5;
+  padding: 4px 8px;
+}
+
+.cp-card {
+  min-width: 56px;
+  min-height: 56px;
+  border-radius: 12px;
+  border: none;
+  background: #e8f1fa;
+  font-size: 1.8rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.18);
+}
+
+.cp-card.now {
+  background: #ffd54f;
+}
+
+.cp-card.big {
+  min-width: 72px;
+  min-height: 72px;
+  font-size: 2.2rem;
+}
+
+.cp-card.tool {
+  background: #fde2ec;
+}
+
+.cp-card:disabled {
+  opacity: 0.4;
+}
+
+.cp-try {
+  padding: 0 8px;
+  background: #fde2ec;
+}
+
+.cp-try.filling {
+  outline: 4px solid var(--accent);
+}
+
+.cp-else {
+  font-size: 1rem;
+}
+
+.cp-loop {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 6px;
+  border-radius: 14px;
+  background: #fff3c4;
+  border: 4px solid #e5c35a;
+}
+
+.cp-loop-head {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.cp-count {
+  min-height: 48px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: none;
+  background: #ffe082;
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+
+.cp-x {
+  min-width: 48px;
+  min-height: 48px;
+  border-radius: 10px;
+  border: none;
+  background: transparent;
+  font-size: 1.2rem;
+}
+
+.cp-loop-body {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  min-height: 56px;
+  align-items: center;
+}
+
+.cp-palette {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.cp-controls {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.cp-go {
+  min-width: 120px;
+  font-size: 1.8rem;
+}
+
+@media (orientation: portrait) {
+  .cp-main {
+    flex-direction: column;
+  }
+
+  .cp-board-wrap {
+    flex: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cp-me {
+    transition: none;
+  }
+
+  .cp-me.bump,
+  .cp-me.win {
+    animation: none;
+  }
+}

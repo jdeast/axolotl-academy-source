@@ -24,6 +24,10 @@ const SOURCES = [
   { module: 'number-reef', files: import.meta.glob('../../../content/facts/*.json', { import: 'default' }) },
   { module: 'sound-shore', files: import.meta.glob('../../../content/phonics/{letters,words,tricky}.json', { import: 'default' }) },
   { module: 'spelling-bee', files: import.meta.glob('../../../content/spelling/words.json', { import: 'default' }) },
+  { module: 'clock-shop', files: import.meta.glob('../../../content/clock-shop/deck.json', { import: 'default' }) },
+  { module: 'coin-counter', files: import.meta.glob('../../../content/coin-counter/deck.json', { import: 'default' }) },
+  { module: 'fraction-kitchen', files: import.meta.glob('../../../content/fraction-kitchen/deck.json', { import: 'default' }) },
+  { module: 'map-explorer', files: import.meta.glob('../../../content/map-explorer/deck.json', { import: 'default' }) },
 ];
 /** Ordinal stage ramp: "not yet" is neutral, then one blue hue light to dark (validated with the dataviz checker). */
 export const STAGE_COLORS = ['#e6eaee', '#86b6ef', '#3987e5', '#1c5cab', '#0d366b'];

@@ -1,9 +1,10 @@
 # Third-party art
 
-## Fluent Emoji (src/assets/emoji.ttf, content/paint-by-number/reef-turtle.json)
+## Fluent Emoji (src/assets/emoji.ttf, content/paint-by-number/reef-turtle.json and the emoji pictures)
 
-The emoji font is built by `tools/make-emoji-font.py`, and the "Reef Turtle" paint-by-numbers picture by
-`tools/make-reef-scene.py` (turtle and tropical fish), from the 3D images in Microsoft's Fluent Emoji,
+The emoji font is built by `tools/make-emoji-font.py`, the "Reef Turtle" paint-by-numbers picture by
+`tools/make-reef-scene.py` (turtle and tropical fish), and the paint-by-numbers pictures listed in
+`tools/make-pbn-emoji.ts` (strawberry, frog, cat, unicorn, dinosaur and so on) by that tool, from the 3D images in Microsoft's Fluent Emoji,
 https://github.com/microsoft/fluentui-emoji, used under the MIT License:
 
 > MIT License
@@ -62,3 +63,21 @@ source is in the public domain. Several sources are also offered under the GFDL;
 | y | [Palatal approximant.ogg](https://commons.wikimedia.org/wiki/File:Palatal_approximant.ogg) | uploaded by Karmosin | CC BY-SA 3.0 |
 | j | [Voiced palato-alveolar affricate.ogg](https://commons.wikimedia.org/wiki/File:Voiced_palato-alveolar_affricate.ogg) | Octane (English Wikipedia) | Public domain |
 | ch | [Voiceless palato-alveolar affricate.ogg](https://commons.wikimedia.org/wiki/File:Voiceless_palato-alveolar_affricate.ogg) | Peter Isotalo | CC BY-SA 3.0 |
+
+## Natural Earth via world-atlas (content/map-explorer/world.json)
+
+Map Explorer's country shapes are Natural Earth 1:50m Admin 0 countries (public domain, https://www.naturalearthdata.com),
+as packaged in world-atlas 2.0.2 (https://github.com/topojson/world-atlas), projected and simplified by
+`tools/make-world-map.ts`. world-atlas is used under the ISC License:
+
+> Copyright 2013-2019 Michael Bostock
+>
+> Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby
+> granted, provided that the above copyright notice and this permission notice appear in all copies.
+>
+> THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL
+> IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+> INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN
+> AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
+> PERFORMANCE OF THIS SOFTWARE.
+

@@ -109,6 +109,18 @@ from the app alone (T1); it is worth building because it reuses the Phase 1 engi
 - [x] **X-05 Tutor seam.** `platform/tutor.ts` interface with the scripted default; optional proxy-backed implementation (A, Growing).
 - [ ] **X-06 Art pass.** Replace emoji and placeholder art with a consistent illustrated set.
 
+## Phase 8: More learning (parent request, December 2026)
+
+- [x] **S-07 Paint by numbers: start over + more pictures.** 🔄 in the painter (two taps) clears a picture; 25 stock pictures from Fluent Emoji 3D (`tools/make-pbn-emoji.ts`). Spec: M, studio.
+- [x] **K-00 Practice frame.** `src/learning/run.ts` (a session over a deck, module decides what is right) and `src/platform/practice/Practice.tsx` for learn modules answered by hand. *Accept:* `run.test.ts` covers copies, misses, custom checks, and pearls for finishing.
+- [x] **K-01 Letter Tracing.** Spec: M, letter-tracing. *Accept:* every letter's strokes parse inside the box; a trace cannot go backwards round a loop.
+- [x] **K-02 Clock Shop.** Spec: M, clock-shop. *Accept:* geared hands tested; deck of 144 times.
+- [x] **K-03 Coin Counter.** Spec: M, coin-counter. *Accept:* every price can be paid with the coins offered.
+- [x] **K-04 Fraction Kitchen.** Spec: M, fraction-kitchen. *Accept:* every fraction can be made on the board.
+- [x] **K-05 Map Explorer.** Spec: M, map-explorer. *Accept:* each ocean label sits in its own ocean; every question can be answered on the map.
+- [x] **K-06 Code Path.** Spec: M, code-path. *Accept:* every level is solved by its solution within its card limit.
+- [x] **K-07 Rhythm Echo.** Spec: M, rhythm-echo. *Accept:* rhythms judged at any speed; a slip never ends the game.
+
 ## Deviation log
 
 Add one line per task when the implementation differs from the spec.
@@ -199,3 +211,5 @@ Add one line per task when the implementation differs from the spec.
 - N-01: the times deck now asks unseen facts cold, at random across 0 to 10 (`Deck.checkUnseen`, MODULES.md "Checks"); known ones skip the lessons, missed ones are taught as before. Facts she was already learning keep their place.
 - N-01: five age 8+ decks (`tools/decks-advanced.ts`): times to 12, 2-digit × 1-digit, place value and rounding, money, equivalent fractions, with new models (split, place, round, coins, steps, bars) and a per-deck `recallMs`. Rewards now need real work, and decks 3+ years below the child's age earn nothing (MODULES.md "Rewards without farming"). Reason: an older child had outgrown every deck and could farm pearls and arcade time on easy ones.
 - N-01: decks also open by progress, not only age: every deck in a deck's `after` list 80% fluent opens it (MODULES.md "Opening decks"). The picker now loads every deck's states to decide.
+- K-00 to K-07: Letter Tracing and Code Path are learn tiles but not on the planner (letters and levels progress by stars, not spaced facts) and pay no pearls; Letter Tracing logs each finished letter. Rhythm Echo is a play tile and not arcade, like Doodle Guess. Clock Shop, Coin Counter, and Fraction Kitchen overlap Number Reef's clock, money, and fractions decks on purpose: those ask her to read and type; these ask her to make the answer with her hands. New sounds `pad1` to `pad4` and `drum` in `sfx.ts`.
+

@@ -1,0 +1,122 @@
+.fk-ask {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.fk-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: clamp(1.8rem, 6vw, 2.8rem);
+  font-weight: 800;
+  line-height: 1.05;
+}
+
+.fk-bar {
+  width: 1.3em;
+  height: 5px;
+  border-radius: 3px;
+  background: currentColor;
+}
+
+.fk-eq {
+  font-size: 2.4rem;
+  font-weight: 800;
+}
+
+.fk-model {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 2rem;
+}
+
+.fk-play {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+.fk-pizza.big {
+  height: 100%;
+  max-height: 460px;
+  min-height: 200px;
+  aspect-ratio: 1;
+  max-width: 100%;
+  touch-action: manipulation;
+}
+
+.fk-crust {
+  fill: #d9a066;
+}
+
+.fk-slice {
+  fill: #ffe7a3;
+  stroke: #b77b3c;
+  stroke-width: 3;
+  stroke-linejoin: round;
+}
+
+.fk-slice.on {
+  fill: #f46a4e;
+}
+
+.fk-pep circle {
+  fill: #a8261b;
+  pointer-events: none;
+}
+
+.fk-side {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.fk-cut {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.fk-cut .pill {
+  font-size: 1.8rem;
+  min-width: 64px;
+}
+
+.fk-count {
+  font-size: 1.7rem;
+  font-weight: 800;
+  min-width: 3.2em;
+  text-align: center;
+}
+
+.fk-miss {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #b3261e;
+}
+
+@media (orientation: portrait) {
+  .fk-play {
+    flex-direction: column;
+  }
+
+  .fk-pizza.big {
+    height: auto;
+    width: min(100%, 460px);
+  }
+
+  .fk-side {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

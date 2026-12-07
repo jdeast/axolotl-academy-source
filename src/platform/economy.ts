@@ -174,7 +174,7 @@ export const shouldWarn = (remainingMs: number, alreadyWarned: boolean) =>
 
 export const POWER_UPS_KEY = 'power-ups';
 /** Learn modules whose finished sessions earn power-ups: math practice. */
-export const POWER_UP_SOURCES: readonly string[] = ['number-reef', 'long-division'];
+export const POWER_UP_SOURCES: readonly string[] = ['number-reef', 'long-division', 'clock-shop', 'coin-counter', 'fraction-kitchen'];
 export const POWER_UPS_PER_SESSION = 2;
 /** Most power-ups saved up; more are not banked (the tray says it is full). */
 export const MAX_POWER_UPS = 10;

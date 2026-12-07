@@ -1,0 +1,94 @@
+.pr {
+  height: 100%;
+  color: var(--ink-on-bg);
+  min-height: 0;
+}
+
+.pr-start {
+  align-items: center;
+  gap: 18px;
+}
+
+.pr-hero {
+  font-size: 7rem;
+  line-height: 1;
+  margin-top: 4vh;
+}
+
+.pr-known {
+  font-size: 1.3rem;
+}
+
+.pr-go {
+  font-size: 1.8rem;
+  padding: 0 48px;
+}
+
+.pr-summary {
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+.pr-row {
+  display: flex;
+  gap: 12px;
+}
+
+.pr-run {
+  gap: 12px;
+}
+
+.pr-count {
+  margin-left: auto;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.pr-ok .pr-count {
+  color: #8ff0a4;
+}
+
+/* A card that holds a module's question and input. */
+.pr-card {
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: var(--radius);
+  padding: 14px 18px;
+  width: min(100%, 1000px);
+  margin: 0 auto;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.pr-prompt {
+  font-size: clamp(1.6rem, 5vw, 2.6rem);
+  font-weight: 800;
+  line-height: 1.1;
+  text-align: center;
+}
+
+.pr-hint {
+  font-size: 1.05rem;
+  text-align: center;
+  max-width: 40em;
+  opacity: 0.85;
+}
+
+.pr-done {
+  min-width: 120px;
+  font-size: 1.6rem;
+}
+
+.pr-done:disabled {
+  opacity: 0.4;
+}
+
+/* Small pills inside the white card need their own background. */
+.pr-card .pill:not(.big) {
+  background: #e8f1fa;
+  color: var(--ink);
+}

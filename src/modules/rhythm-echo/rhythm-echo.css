@@ -1,0 +1,157 @@
+.re {
+  height: 100%;
+  min-height: 0;
+}
+
+.re-modes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 760px;
+  margin: auto;
+}
+
+.re-mode {
+  min-height: 200px;
+  gap: 8px;
+}
+
+.re-mode-icon {
+  font-size: 4rem;
+  line-height: 1;
+}
+
+.re-best {
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.re-play {
+  gap: 12px;
+}
+
+.re-stage {
+  container-type: size;
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+}
+
+.re-pads {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  width: min(92cqw, 92cqh);
+  aspect-ratio: 1;
+}
+
+.re-pad {
+  border: none;
+  border-radius: 28px;
+  opacity: 0.55;
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.25);
+  transition: opacity 0.08s, scale 0.08s;
+  touch-action: manipulation;
+}
+
+.re-pad:disabled {
+  cursor: default;
+}
+
+.re-pad.lit {
+  opacity: 1;
+  scale: 1.04;
+  filter: brightness(1.25);
+}
+
+.re-pads.turn .re-pad {
+  opacity: 0.8;
+}
+
+.re-pads.turn .re-pad.lit {
+  opacity: 1;
+}
+
+.re-center {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+  width: 28%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--surface);
+  display: grid;
+  place-items: center;
+  font-size: clamp(2rem, 7cqmin, 4rem);
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.2);
+}
+
+.re-start {
+  font-size: 2rem;
+}
+
+.re-rhythm {
+  grid-template-rows: auto 1fr;
+  gap: 20px;
+}
+
+.re-dots {
+  position: relative;
+  width: min(80cqw, 700px);
+  height: 40px;
+}
+
+.re-dot,
+.re-tally {
+  position: absolute;
+  top: 50%;
+  width: 26px;
+  height: 26px;
+  translate: -50% -50%;
+  border-radius: 50%;
+  background: var(--surface);
+  border: 4px solid var(--accent);
+}
+
+.re-tally {
+  background: var(--accent);
+}
+
+.re-drum {
+  width: min(70cqw, 60cqh);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 14px solid #8d4a2c;
+  background: radial-gradient(circle at 50% 45%, #fff8e7 0 55%, #f1dfb8 75%);
+  font-size: clamp(3rem, 14cqmin, 7rem);
+  box-shadow: 0 10px 0 #5d2f1b;
+  touch-action: manipulation;
+}
+
+.re-drum.turn {
+  border-color: #c0392b;
+}
+
+.re-drum.pulse {
+  animation: re-pulse 0.18s ease-out;
+}
+
+@keyframes re-pulse {
+  40% {
+    scale: 0.94;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .re-drum.pulse {
+    animation: none;
+  }
+
+  .re-pad {
+    transition: none;
+  }
+}

@@ -1,0 +1,127 @@
+.cs-prompt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.cs-digital {
+  font-variant-numeric: tabular-nums;
+  font-size: clamp(2rem, 7vw, 3.2rem);
+}
+
+.cs-say {
+  font-size: 1.1rem;
+  font-weight: 600;
+  opacity: 0.75;
+}
+
+.cs-play {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+.cs-clock {
+  height: 100%;
+  max-height: 520px;
+  max-width: 100%;
+  aspect-ratio: 1;
+  touch-action: none;
+  min-height: 220px;
+}
+
+.cs-face {
+  fill: #fffdf6;
+  stroke: #e0b25c;
+  stroke-width: 6;
+}
+
+.cs-tick {
+  stroke: #9aa5b1;
+  stroke-width: 1.5;
+}
+
+.cs-tick.big {
+  stroke: #1d2b3a;
+  stroke-width: 3;
+}
+
+.cs-num {
+  font-size: 17px;
+  font-weight: 800;
+  text-anchor: middle;
+  dominant-baseline: central;
+  fill: #1d2b3a;
+  user-select: none;
+}
+
+.cs-hour line {
+  stroke: #1e63c4;
+}
+
+.cs-minute line {
+  stroke: #e53935;
+}
+
+.cs-ghost line {
+  opacity: 0.28;
+}
+
+.cs-ghost line:first-child {
+  stroke: #1e63c4;
+}
+
+.cs-ghost line:last-child {
+  stroke: #e53935;
+}
+
+.cs-pin {
+  fill: #1d2b3a;
+}
+
+.cs-side {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.cs-nudge {
+  display: flex;
+  gap: 10px;
+}
+
+.cs-nudge .pill {
+  font-size: 1.6rem;
+}
+
+.cs-miss {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.cs-miss s {
+  color: #b3261e;
+}
+
+@media (orientation: portrait) {
+  .cs-play {
+    flex-direction: column;
+  }
+
+  .cs-clock {
+    height: auto;
+    width: min(100%, 520px);
+  }
+
+  .cs-side {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

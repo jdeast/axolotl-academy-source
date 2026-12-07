@@ -1,0 +1,531 @@
+{
+ "id": "fraction-kitchen",
+ "title": "Fraction Kitchen",
+ "groups": [
+  "halves-quarters",
+  "thirds-sixths",
+  "fifths-tenths",
+  "eighths",
+  "equivalent"
+ ],
+ "items": [
+  {
+   "id": "f-1-2",
+   "prompt": "1/2",
+   "answer": "1/2",
+   "group": "halves-quarters",
+   "hint": "Cut 2 equal slices. Color 1.",
+   "model": {
+    "kind": "pizza",
+    "k": 1,
+    "n": 2,
+    "say": "Show one half."
+   }
+  },
+  {
+   "id": "f-1-4",
+   "prompt": "1/4",
+   "answer": "1/4",
+   "group": "halves-quarters",
+   "hint": "Cut 4 equal slices. Color 1.",
+   "model": {
+    "kind": "pizza",
+    "k": 1,
+    "n": 4,
+    "say": "Show one quarter."
+   }
+  },
+  {
+   "id": "f-3-4",
+   "prompt": "3/4",
+   "answer": "3/4",
+   "group": "halves-quarters",
+   "hint": "Cut 4 equal slices. Color 3.",
+   "model": {
+    "kind": "pizza",
+    "k": 3,
+    "n": 4,
+    "say": "Show three quarters."
+   }
+  },
+  {
+   "id": "f-2-4",
+   "prompt": "2/4",
+   "answer": "2/4",
+   "group": "halves-quarters",
+   "hint": "Cut 4 equal slices. Color 2.",
+   "model": {
+    "kind": "pizza",
+    "k": 2,
+    "n": 4,
+    "say": "Show two quarters."
+   }
+  },
+  {
+   "id": "f-1-3",
+   "prompt": "1/3",
+   "answer": "1/3",
+   "group": "thirds-sixths",
+   "hint": "Cut 3 equal slices. Color 1.",
+   "model": {
+    "kind": "pizza",
+    "k": 1,
+    "n": 3,
+    "say": "Show one third."
+   }
+  },
+  {
+   "id": "f-2-3",
+   "prompt": "2/3",
+   "answer": "2/3",
+   "group": "thirds-sixths",
+   "hint": "Cut 3 equal slices. Color 2.",
+   "model": {
+    "kind": "pizza",
+    "k": 2,
+    "n": 3,
+    "say": "Show two thirds."
+   }
+  },
+  {
+   "id": "f-1-6",
+   "prompt": "1/6",
+   "answer": "1/6",
+   "group": "thirds-sixths",
+   "hint": "Cut 6 equal slices. Color 1.",
+   "model": {
+    "kind": "pizza",
+    "k": 1,
+    "n": 6,
+    "say": "Show one sixth."
+   }
+  },
+  {
+   "id": "f-5-6",
+   "prompt": "5/6",
+   "answer": "5/6",
+   "group": "thirds-sixths",
+   "hint": "Cut 6 equal slices. Color 5.",
+   "model": {
+    "kind": "pizza",
+    "k": 5,
+    "n": 6,
+    "say": "Show five sixths."
+   }
+  },
+  {
+   "id": "f-2-6",
+   "prompt": "2/6",
+   "answer": "2/6",
+   "group": "thirds-sixths",
+   "hint": "Cut 6 equal slices. Color 2.",
+   "model": {
+    "kind": "pizza",
+    "k": 2,
+    "n": 6,
+    "say": "Show two sixths."
+   }
+  },
+  {
+   "id": "f-4-6",
+   "prompt": "4/6",
+   "answer": "4/6",
+   "group": "thirds-sixths",
+   "hint": "Cut 6 equal slices. Color 4.",
+   "model": {
+    "kind": "pizza",
+    "k": 4,
+    "n": 6,
+    "say": "Show four sixths."
+   }
+  },
+  {
+   "id": "f-3-6",
+   "prompt": "3/6",
+   "answer": "3/6",
+   "group": "thirds-sixths",
+   "hint": "Cut 6 equal slices. Color 3.",
+   "model": {
+    "kind": "pizza",
+    "k": 3,
+    "n": 6,
+    "say": "Show three sixths."
+   }
+  },
+  {
+   "id": "f-1-5",
+   "prompt": "1/5",
+   "answer": "1/5",
+   "group": "fifths-tenths",
+   "hint": "Cut 5 equal slices. Color 1.",
+   "model": {
+    "kind": "pizza",
+    "k": 1,
+    "n": 5,
+    "say": "Show one fifth."
+   }
+  },
+  {
+   "id": "f-2-5",
+   "prompt": "2/5",
+   "answer": "2/5",
+   "group": "fifths-tenths",
+   "hint": "Cut 5 equal slices. Color 2.",
+   "model": {
+    "kind": "pizza",
+    "k": 2,
+    "n": 5,
+    "say": "Show two fifths."
+   }
+  },
+  {
+   "id": "f-3-5",
+   "prompt": "3/5",
+   "answer": "3/5",
+   "group": "fifths-tenths",
+   "hint": "Cut 5 equal slices. Color 3.",
+   "model": {
+    "kind": "pizza",
+    "k": 3,
+    "n": 5,
+    "say": "Show three fifths."
+   }
+  },
+  {
+   "id": "f-4-5",
+   "prompt": "4/5",
+   "answer": "4/5",
+   "group": "fifths-tenths",
+   "hint": "Cut 5 equal slices. Color 4.",
+   "model": {
+    "kind": "pizza",
+    "k": 4,
+    "n": 5,
+    "say": "Show four fifths."
+   }
+  },
+  {
+   "id": "f-1-10",
+   "prompt": "1/10",
+   "answer": "1/10",
+   "group": "fifths-tenths",
+   "hint": "Cut 10 equal slices. Color 1.",
+   "model": {
+    "kind": "pizza",
+    "k": 1,
+    "n": 10,
+    "say": "Show one tenth."
+   }
+  },
+  {
+   "id": "f-3-10",
+   "prompt": "3/10",
+   "answer": "3/10",
+   "group": "fifths-tenths",
+   "hint": "Cut 10 equal slices. Color 3.",
+   "model": {
+    "kind": "pizza",
+    "k": 3,
+    "n": 10,
+    "say": "Show three tenths."
+   }
+  },
+  {
+   "id": "f-7-10",
+   "prompt": "7/10",
+   "answer": "7/10",
+   "group": "fifths-tenths",
+   "hint": "Cut 10 equal slices. Color 7.",
+   "model": {
+    "kind": "pizza",
+    "k": 7,
+    "n": 10,
+    "say": "Show seven tenths."
+   }
+  },
+  {
+   "id": "f-9-10",
+   "prompt": "9/10",
+   "answer": "9/10",
+   "group": "fifths-tenths",
+   "hint": "Cut 10 equal slices. Color 9.",
+   "model": {
+    "kind": "pizza",
+    "k": 9,
+    "n": 10,
+    "say": "Show nine tenths."
+   }
+  },
+  {
+   "id": "f-1-8",
+   "prompt": "1/8",
+   "answer": "1/8",
+   "group": "eighths",
+   "hint": "Cut 8 equal slices. Color 1.",
+   "model": {
+    "kind": "pizza",
+    "k": 1,
+    "n": 8,
+    "say": "Show one eighth."
+   }
+  },
+  {
+   "id": "f-3-8",
+   "prompt": "3/8",
+   "answer": "3/8",
+   "group": "eighths",
+   "hint": "Cut 8 equal slices. Color 3.",
+   "model": {
+    "kind": "pizza",
+    "k": 3,
+    "n": 8,
+    "say": "Show three eighths."
+   }
+  },
+  {
+   "id": "f-5-8",
+   "prompt": "5/8",
+   "answer": "5/8",
+   "group": "eighths",
+   "hint": "Cut 8 equal slices. Color 5.",
+   "model": {
+    "kind": "pizza",
+    "k": 5,
+    "n": 8,
+    "say": "Show five eighths."
+   }
+  },
+  {
+   "id": "f-7-8",
+   "prompt": "7/8",
+   "answer": "7/8",
+   "group": "eighths",
+   "hint": "Cut 8 equal slices. Color 7.",
+   "model": {
+    "kind": "pizza",
+    "k": 7,
+    "n": 8,
+    "say": "Show seven eighths."
+   }
+  },
+  {
+   "id": "f-2-8",
+   "prompt": "2/8",
+   "answer": "2/8",
+   "group": "eighths",
+   "hint": "Cut 8 equal slices. Color 2.",
+   "model": {
+    "kind": "pizza",
+    "k": 2,
+    "n": 8,
+    "say": "Show two eighths."
+   }
+  },
+  {
+   "id": "f-6-8",
+   "prompt": "6/8",
+   "answer": "6/8",
+   "group": "eighths",
+   "hint": "Cut 8 equal slices. Color 6.",
+   "model": {
+    "kind": "pizza",
+    "k": 6,
+    "n": 8,
+    "say": "Show six eighths."
+   }
+  },
+  {
+   "id": "eq-1-2-4",
+   "prompt": "1/2 = ?/4",
+   "answer": "2/4",
+   "group": "equivalent",
+   "hint": "4 slices. Every half is 2 slices, so one half is 2.",
+   "model": {
+    "kind": "pizza",
+    "k": 2,
+    "n": 4,
+    "fixedN": 4,
+    "a": 1,
+    "b": 2,
+    "say": "one half is how many quarters? Show it."
+   }
+  },
+  {
+   "id": "eq-1-2-6",
+   "prompt": "1/2 = ?/6",
+   "answer": "3/6",
+   "group": "equivalent",
+   "hint": "6 slices. Every half is 3 slices, so one half is 3.",
+   "model": {
+    "kind": "pizza",
+    "k": 3,
+    "n": 6,
+    "fixedN": 6,
+    "a": 1,
+    "b": 2,
+    "say": "one half is how many sixths? Show it."
+   }
+  },
+  {
+   "id": "eq-1-2-8",
+   "prompt": "1/2 = ?/8",
+   "answer": "4/8",
+   "group": "equivalent",
+   "hint": "8 slices. Every half is 4 slices, so one half is 4.",
+   "model": {
+    "kind": "pizza",
+    "k": 4,
+    "n": 8,
+    "fixedN": 8,
+    "a": 1,
+    "b": 2,
+    "say": "one half is how many eighths? Show it."
+   }
+  },
+  {
+   "id": "eq-1-2-10",
+   "prompt": "1/2 = ?/10",
+   "answer": "5/10",
+   "group": "equivalent",
+   "hint": "10 slices. Every half is 5 slices, so one half is 5.",
+   "model": {
+    "kind": "pizza",
+    "k": 5,
+    "n": 10,
+    "fixedN": 10,
+    "a": 1,
+    "b": 2,
+    "say": "one half is how many tenths? Show it."
+   }
+  },
+  {
+   "id": "eq-1-3-6",
+   "prompt": "1/3 = ?/6",
+   "answer": "2/6",
+   "group": "equivalent",
+   "hint": "6 slices. Every third is 2 slices, so one third is 2.",
+   "model": {
+    "kind": "pizza",
+    "k": 2,
+    "n": 6,
+    "fixedN": 6,
+    "a": 1,
+    "b": 3,
+    "say": "one third is how many sixths? Show it."
+   }
+  },
+  {
+   "id": "eq-2-3-6",
+   "prompt": "2/3 = ?/6",
+   "answer": "4/6",
+   "group": "equivalent",
+   "hint": "6 slices. Every third is 2 slices, so two thirds is 4.",
+   "model": {
+    "kind": "pizza",
+    "k": 4,
+    "n": 6,
+    "fixedN": 6,
+    "a": 2,
+    "b": 3,
+    "say": "two thirds is how many sixths? Show it."
+   }
+  },
+  {
+   "id": "eq-1-4-8",
+   "prompt": "1/4 = ?/8",
+   "answer": "2/8",
+   "group": "equivalent",
+   "hint": "8 slices. Every quarter is 2 slices, so one quarter is 2.",
+   "model": {
+    "kind": "pizza",
+    "k": 2,
+    "n": 8,
+    "fixedN": 8,
+    "a": 1,
+    "b": 4,
+    "say": "one quarter is how many eighths? Show it."
+   }
+  },
+  {
+   "id": "eq-3-4-8",
+   "prompt": "3/4 = ?/8",
+   "answer": "6/8",
+   "group": "equivalent",
+   "hint": "8 slices. Every quarter is 2 slices, so three quarters is 6.",
+   "model": {
+    "kind": "pizza",
+    "k": 6,
+    "n": 8,
+    "fixedN": 8,
+    "a": 3,
+    "b": 4,
+    "say": "three quarters is how many eighths? Show it."
+   }
+  },
+  {
+   "id": "eq-1-5-10",
+   "prompt": "1/5 = ?/10",
+   "answer": "2/10",
+   "group": "equivalent",
+   "hint": "10 slices. Every fifth is 2 slices, so one fifth is 2.",
+   "model": {
+    "kind": "pizza",
+    "k": 2,
+    "n": 10,
+    "fixedN": 10,
+    "a": 1,
+    "b": 5,
+    "say": "one fifth is how many tenths? Show it."
+   }
+  },
+  {
+   "id": "eq-2-5-10",
+   "prompt": "2/5 = ?/10",
+   "answer": "4/10",
+   "group": "equivalent",
+   "hint": "10 slices. Every fifth is 2 slices, so two fifths is 4.",
+   "model": {
+    "kind": "pizza",
+    "k": 4,
+    "n": 10,
+    "fixedN": 10,
+    "a": 2,
+    "b": 5,
+    "say": "two fifths is how many tenths? Show it."
+   }
+  },
+  {
+   "id": "eq-3-4-12",
+   "prompt": "3/4 = ?/12",
+   "answer": "9/12",
+   "group": "equivalent",
+   "hint": "12 slices. Every quarter is 3 slices, so three quarters is 9.",
+   "model": {
+    "kind": "pizza",
+    "k": 9,
+    "n": 12,
+    "fixedN": 12,
+    "a": 3,
+    "b": 4,
+    "say": "three quarters is how many twelfths? Show it."
+   }
+  },
+  {
+   "id": "eq-2-3-12",
+   "prompt": "2/3 = ?/12",
+   "answer": "8/12",
+   "group": "equivalent",
+   "hint": "12 slices. Every third is 4 slices, so two thirds is 8.",
+   "model": {
+    "kind": "pizza",
+    "k": 8,
+    "n": 12,
+    "fixedN": 12,
+    "a": 2,
+    "b": 3,
+    "say": "two thirds is how many twelfths? Show it."
+   }
+  }
+ ],
+ "recallMs": 6000
+}

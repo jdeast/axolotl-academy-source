@@ -1,0 +1,1886 @@
+{
+ "id": "clock-shop",
+ "title": "Clock Shop",
+ "groups": [
+  "oclock",
+  "half",
+  "quarter-past",
+  "quarter-to",
+  "five-minutes"
+ ],
+ "items": [
+  {
+   "id": "c-1-0",
+   "prompt": "1:00",
+   "answer": "1:00",
+   "group": "oclock",
+   "hint": "The long hand points up at 12. The short hand points at 1.",
+   "model": {
+    "kind": "clock",
+    "h": 1,
+    "m": 0,
+    "say": "one o'clock"
+   }
+  },
+  {
+   "id": "c-2-0",
+   "prompt": "2:00",
+   "answer": "2:00",
+   "group": "oclock",
+   "hint": "The long hand points up at 12. The short hand points at 2.",
+   "model": {
+    "kind": "clock",
+    "h": 2,
+    "m": 0,
+    "say": "two o'clock"
+   }
+  },
+  {
+   "id": "c-3-0",
+   "prompt": "3:00",
+   "answer": "3:00",
+   "group": "oclock",
+   "hint": "The long hand points up at 12. The short hand points at 3.",
+   "model": {
+    "kind": "clock",
+    "h": 3,
+    "m": 0,
+    "say": "three o'clock"
+   }
+  },
+  {
+   "id": "c-4-0",
+   "prompt": "4:00",
+   "answer": "4:00",
+   "group": "oclock",
+   "hint": "The long hand points up at 12. The short hand points at 4.",
+   "model": {
+    "kind": "clock",
+    "h": 4,
+    "m": 0,
+    "say": "four o'clock"
+   }
+  },
+  {
+   "id": "c-5-0",
+   "prompt": "5:00",
+   "answer": "5:00",
+   "group": "oclock",
+   "hint": "The long hand points up at 12. The short hand points at 5.",
+   "model": {
+    "kind": "clock",
+    "h": 5,
+    "m": 0,
+    "say": "five o'clock"
+   }
+  },
+  {
+   "id": "c-6-0",
+   "prompt": "6:00",
+   "answer": "6:00",
+   "group": "oclock",
+   "hint": "The long hand points up at 12. The short hand points at 6.",
+   "model": {
+    "kind": "clock",
+    "h": 6,
+    "m": 0,
+    "say": "six o'clock"
+   }
+  },
+  {
+   "id": "c-7-0",
+   "prompt": "7:00",
+   "answer": "7:00",
+   "group": "oclock",
+   "hint": "The long hand points up at 12. The short hand points at 7.",
+   "model": {
+    "kind": "clock",
+    "h": 7,
+    "m": 0,
+    "say": "seven o'clock"
+   }
+  },
+  {
+   "id": "c-8-0",
+   "prompt": "8:00",
+   "answer": "8:00",
+   "group": "oclock",
+   "hint": "The long hand points up at 12. The short hand points at 8.",
+   "model": {
+    "kind": "clock",
+    "h": 8,
+    "m": 0,
+    "say": "eight o'clock"
+   }
+  },
+  {
+   "id": "c-9-0",
+   "prompt": "9:00",
+   "answer": "9:00",
+   "group": "oclock",
+   "hint": "The long hand points up at 12. The short hand points at 9.",
+   "model": {
+    "kind": "clock",
+    "h": 9,
+    "m": 0,
+    "say": "nine o'clock"
+   }
+  },
+  {
+   "id": "c-10-0",
+   "prompt": "10:00",
+   "answer": "10:00",
+   "group": "oclock",
+   "hint": "The long hand points up at 12. The short hand points at 10.",
+   "model": {
+    "kind": "clock",
+    "h": 10,
+    "m": 0,
+    "say": "ten o'clock"
+   }
+  },
+  {
+   "id": "c-11-0",
+   "prompt": "11:00",
+   "answer": "11:00",
+   "group": "oclock",
+   "hint": "The long hand points up at 12. The short hand points at 11.",
+   "model": {
+    "kind": "clock",
+    "h": 11,
+    "m": 0,
+    "say": "eleven o'clock"
+   }
+  },
+  {
+   "id": "c-12-0",
+   "prompt": "12:00",
+   "answer": "12:00",
+   "group": "oclock",
+   "hint": "The long hand points up at 12. The short hand points at 12.",
+   "model": {
+    "kind": "clock",
+    "h": 12,
+    "m": 0,
+    "say": "twelve o'clock"
+   }
+  },
+  {
+   "id": "c-1-30",
+   "prompt": "1:30",
+   "answer": "1:30",
+   "group": "half",
+   "hint": "The long hand points down at 6. The short hand is halfway from 1 to 2.",
+   "model": {
+    "kind": "clock",
+    "h": 1,
+    "m": 30,
+    "say": "half past one"
+   }
+  },
+  {
+   "id": "c-2-30",
+   "prompt": "2:30",
+   "answer": "2:30",
+   "group": "half",
+   "hint": "The long hand points down at 6. The short hand is halfway from 2 to 3.",
+   "model": {
+    "kind": "clock",
+    "h": 2,
+    "m": 30,
+    "say": "half past two"
+   }
+  },
+  {
+   "id": "c-3-30",
+   "prompt": "3:30",
+   "answer": "3:30",
+   "group": "half",
+   "hint": "The long hand points down at 6. The short hand is halfway from 3 to 4.",
+   "model": {
+    "kind": "clock",
+    "h": 3,
+    "m": 30,
+    "say": "half past three"
+   }
+  },
+  {
+   "id": "c-4-30",
+   "prompt": "4:30",
+   "answer": "4:30",
+   "group": "half",
+   "hint": "The long hand points down at 6. The short hand is halfway from 4 to 5.",
+   "model": {
+    "kind": "clock",
+    "h": 4,
+    "m": 30,
+    "say": "half past four"
+   }
+  },
+  {
+   "id": "c-5-30",
+   "prompt": "5:30",
+   "answer": "5:30",
+   "group": "half",
+   "hint": "The long hand points down at 6. The short hand is halfway from 5 to 6.",
+   "model": {
+    "kind": "clock",
+    "h": 5,
+    "m": 30,
+    "say": "half past five"
+   }
+  },
+  {
+   "id": "c-6-30",
+   "prompt": "6:30",
+   "answer": "6:30",
+   "group": "half",
+   "hint": "The long hand points down at 6. The short hand is halfway from 6 to 7.",
+   "model": {
+    "kind": "clock",
+    "h": 6,
+    "m": 30,
+    "say": "half past six"
+   }
+  },
+  {
+   "id": "c-7-30",
+   "prompt": "7:30",
+   "answer": "7:30",
+   "group": "half",
+   "hint": "The long hand points down at 6. The short hand is halfway from 7 to 8.",
+   "model": {
+    "kind": "clock",
+    "h": 7,
+    "m": 30,
+    "say": "half past seven"
+   }
+  },
+  {
+   "id": "c-8-30",
+   "prompt": "8:30",
+   "answer": "8:30",
+   "group": "half",
+   "hint": "The long hand points down at 6. The short hand is halfway from 8 to 9.",
+   "model": {
+    "kind": "clock",
+    "h": 8,
+    "m": 30,
+    "say": "half past eight"
+   }
+  },
+  {
+   "id": "c-9-30",
+   "prompt": "9:30",
+   "answer": "9:30",
+   "group": "half",
+   "hint": "The long hand points down at 6. The short hand is halfway from 9 to 10.",
+   "model": {
+    "kind": "clock",
+    "h": 9,
+    "m": 30,
+    "say": "half past nine"
+   }
+  },
+  {
+   "id": "c-10-30",
+   "prompt": "10:30",
+   "answer": "10:30",
+   "group": "half",
+   "hint": "The long hand points down at 6. The short hand is halfway from 10 to 11.",
+   "model": {
+    "kind": "clock",
+    "h": 10,
+    "m": 30,
+    "say": "half past ten"
+   }
+  },
+  {
+   "id": "c-11-30",
+   "prompt": "11:30",
+   "answer": "11:30",
+   "group": "half",
+   "hint": "The long hand points down at 6. The short hand is halfway from 11 to 12.",
+   "model": {
+    "kind": "clock",
+    "h": 11,
+    "m": 30,
+    "say": "half past eleven"
+   }
+  },
+  {
+   "id": "c-12-30",
+   "prompt": "12:30",
+   "answer": "12:30",
+   "group": "half",
+   "hint": "The long hand points down at 6. The short hand is halfway from 12 to 1.",
+   "model": {
+    "kind": "clock",
+    "h": 12,
+    "m": 30,
+    "say": "half past twelve"
+   }
+  },
+  {
+   "id": "c-1-15",
+   "prompt": "1:15",
+   "answer": "1:15",
+   "group": "quarter-past",
+   "hint": "The long hand points at 3, a quarter of the way round. The short hand is just past 1.",
+   "model": {
+    "kind": "clock",
+    "h": 1,
+    "m": 15,
+    "say": "quarter past one"
+   }
+  },
+  {
+   "id": "c-2-15",
+   "prompt": "2:15",
+   "answer": "2:15",
+   "group": "quarter-past",
+   "hint": "The long hand points at 3, a quarter of the way round. The short hand is just past 2.",
+   "model": {
+    "kind": "clock",
+    "h": 2,
+    "m": 15,
+    "say": "quarter past two"
+   }
+  },
+  {
+   "id": "c-3-15",
+   "prompt": "3:15",
+   "answer": "3:15",
+   "group": "quarter-past",
+   "hint": "The long hand points at 3, a quarter of the way round. The short hand is just past 3.",
+   "model": {
+    "kind": "clock",
+    "h": 3,
+    "m": 15,
+    "say": "quarter past three"
+   }
+  },
+  {
+   "id": "c-4-15",
+   "prompt": "4:15",
+   "answer": "4:15",
+   "group": "quarter-past",
+   "hint": "The long hand points at 3, a quarter of the way round. The short hand is just past 4.",
+   "model": {
+    "kind": "clock",
+    "h": 4,
+    "m": 15,
+    "say": "quarter past four"
+   }
+  },
+  {
+   "id": "c-5-15",
+   "prompt": "5:15",
+   "answer": "5:15",
+   "group": "quarter-past",
+   "hint": "The long hand points at 3, a quarter of the way round. The short hand is just past 5.",
+   "model": {
+    "kind": "clock",
+    "h": 5,
+    "m": 15,
+    "say": "quarter past five"
+   }
+  },
+  {
+   "id": "c-6-15",
+   "prompt": "6:15",
+   "answer": "6:15",
+   "group": "quarter-past",
+   "hint": "The long hand points at 3, a quarter of the way round. The short hand is just past 6.",
+   "model": {
+    "kind": "clock",
+    "h": 6,
+    "m": 15,
+    "say": "quarter past six"
+   }
+  },
+  {
+   "id": "c-7-15",
+   "prompt": "7:15",
+   "answer": "7:15",
+   "group": "quarter-past",
+   "hint": "The long hand points at 3, a quarter of the way round. The short hand is just past 7.",
+   "model": {
+    "kind": "clock",
+    "h": 7,
+    "m": 15,
+    "say": "quarter past seven"
+   }
+  },
+  {
+   "id": "c-8-15",
+   "prompt": "8:15",
+   "answer": "8:15",
+   "group": "quarter-past",
+   "hint": "The long hand points at 3, a quarter of the way round. The short hand is just past 8.",
+   "model": {
+    "kind": "clock",
+    "h": 8,
+    "m": 15,
+    "say": "quarter past eight"
+   }
+  },
+  {
+   "id": "c-9-15",
+   "prompt": "9:15",
+   "answer": "9:15",
+   "group": "quarter-past",
+   "hint": "The long hand points at 3, a quarter of the way round. The short hand is just past 9.",
+   "model": {
+    "kind": "clock",
+    "h": 9,
+    "m": 15,
+    "say": "quarter past nine"
+   }
+  },
+  {
+   "id": "c-10-15",
+   "prompt": "10:15",
+   "answer": "10:15",
+   "group": "quarter-past",
+   "hint": "The long hand points at 3, a quarter of the way round. The short hand is just past 10.",
+   "model": {
+    "kind": "clock",
+    "h": 10,
+    "m": 15,
+    "say": "quarter past ten"
+   }
+  },
+  {
+   "id": "c-11-15",
+   "prompt": "11:15",
+   "answer": "11:15",
+   "group": "quarter-past",
+   "hint": "The long hand points at 3, a quarter of the way round. The short hand is just past 11.",
+   "model": {
+    "kind": "clock",
+    "h": 11,
+    "m": 15,
+    "say": "quarter past eleven"
+   }
+  },
+  {
+   "id": "c-12-15",
+   "prompt": "12:15",
+   "answer": "12:15",
+   "group": "quarter-past",
+   "hint": "The long hand points at 3, a quarter of the way round. The short hand is just past 12.",
+   "model": {
+    "kind": "clock",
+    "h": 12,
+    "m": 15,
+    "say": "quarter past twelve"
+   }
+  },
+  {
+   "id": "c-1-45",
+   "prompt": "1:45",
+   "answer": "1:45",
+   "group": "quarter-to",
+   "hint": "The long hand points at 9, three quarters round. The short hand is nearly at 2.",
+   "model": {
+    "kind": "clock",
+    "h": 1,
+    "m": 45,
+    "say": "quarter to two"
+   }
+  },
+  {
+   "id": "c-2-45",
+   "prompt": "2:45",
+   "answer": "2:45",
+   "group": "quarter-to",
+   "hint": "The long hand points at 9, three quarters round. The short hand is nearly at 3.",
+   "model": {
+    "kind": "clock",
+    "h": 2,
+    "m": 45,
+    "say": "quarter to three"
+   }
+  },
+  {
+   "id": "c-3-45",
+   "prompt": "3:45",
+   "answer": "3:45",
+   "group": "quarter-to",
+   "hint": "The long hand points at 9, three quarters round. The short hand is nearly at 4.",
+   "model": {
+    "kind": "clock",
+    "h": 3,
+    "m": 45,
+    "say": "quarter to four"
+   }
+  },
+  {
+   "id": "c-4-45",
+   "prompt": "4:45",
+   "answer": "4:45",
+   "group": "quarter-to",
+   "hint": "The long hand points at 9, three quarters round. The short hand is nearly at 5.",
+   "model": {
+    "kind": "clock",
+    "h": 4,
+    "m": 45,
+    "say": "quarter to five"
+   }
+  },
+  {
+   "id": "c-5-45",
+   "prompt": "5:45",
+   "answer": "5:45",
+   "group": "quarter-to",
+   "hint": "The long hand points at 9, three quarters round. The short hand is nearly at 6.",
+   "model": {
+    "kind": "clock",
+    "h": 5,
+    "m": 45,
+    "say": "quarter to six"
+   }
+  },
+  {
+   "id": "c-6-45",
+   "prompt": "6:45",
+   "answer": "6:45",
+   "group": "quarter-to",
+   "hint": "The long hand points at 9, three quarters round. The short hand is nearly at 7.",
+   "model": {
+    "kind": "clock",
+    "h": 6,
+    "m": 45,
+    "say": "quarter to seven"
+   }
+  },
+  {
+   "id": "c-7-45",
+   "prompt": "7:45",
+   "answer": "7:45",
+   "group": "quarter-to",
+   "hint": "The long hand points at 9, three quarters round. The short hand is nearly at 8.",
+   "model": {
+    "kind": "clock",
+    "h": 7,
+    "m": 45,
+    "say": "quarter to eight"
+   }
+  },
+  {
+   "id": "c-8-45",
+   "prompt": "8:45",
+   "answer": "8:45",
+   "group": "quarter-to",
+   "hint": "The long hand points at 9, three quarters round. The short hand is nearly at 9.",
+   "model": {
+    "kind": "clock",
+    "h": 8,
+    "m": 45,
+    "say": "quarter to nine"
+   }
+  },
+  {
+   "id": "c-9-45",
+   "prompt": "9:45",
+   "answer": "9:45",
+   "group": "quarter-to",
+   "hint": "The long hand points at 9, three quarters round. The short hand is nearly at 10.",
+   "model": {
+    "kind": "clock",
+    "h": 9,
+    "m": 45,
+    "say": "quarter to ten"
+   }
+  },
+  {
+   "id": "c-10-45",
+   "prompt": "10:45",
+   "answer": "10:45",
+   "group": "quarter-to",
+   "hint": "The long hand points at 9, three quarters round. The short hand is nearly at 11.",
+   "model": {
+    "kind": "clock",
+    "h": 10,
+    "m": 45,
+    "say": "quarter to eleven"
+   }
+  },
+  {
+   "id": "c-11-45",
+   "prompt": "11:45",
+   "answer": "11:45",
+   "group": "quarter-to",
+   "hint": "The long hand points at 9, three quarters round. The short hand is nearly at 12.",
+   "model": {
+    "kind": "clock",
+    "h": 11,
+    "m": 45,
+    "say": "quarter to twelve"
+   }
+  },
+  {
+   "id": "c-12-45",
+   "prompt": "12:45",
+   "answer": "12:45",
+   "group": "quarter-to",
+   "hint": "The long hand points at 9, three quarters round. The short hand is nearly at 1.",
+   "model": {
+    "kind": "clock",
+    "h": 12,
+    "m": 45,
+    "say": "quarter to one"
+   }
+  },
+  {
+   "id": "c-1-5",
+   "prompt": "1:05",
+   "answer": "1:05",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5. The short hand is past 1.",
+   "model": {
+    "kind": "clock",
+    "h": 1,
+    "m": 5,
+    "say": "one oh five"
+   }
+  },
+  {
+   "id": "c-2-5",
+   "prompt": "2:05",
+   "answer": "2:05",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5. The short hand is past 2.",
+   "model": {
+    "kind": "clock",
+    "h": 2,
+    "m": 5,
+    "say": "two oh five"
+   }
+  },
+  {
+   "id": "c-3-5",
+   "prompt": "3:05",
+   "answer": "3:05",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5. The short hand is past 3.",
+   "model": {
+    "kind": "clock",
+    "h": 3,
+    "m": 5,
+    "say": "three oh five"
+   }
+  },
+  {
+   "id": "c-4-5",
+   "prompt": "4:05",
+   "answer": "4:05",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5. The short hand is past 4.",
+   "model": {
+    "kind": "clock",
+    "h": 4,
+    "m": 5,
+    "say": "four oh five"
+   }
+  },
+  {
+   "id": "c-5-5",
+   "prompt": "5:05",
+   "answer": "5:05",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5. The short hand is past 5.",
+   "model": {
+    "kind": "clock",
+    "h": 5,
+    "m": 5,
+    "say": "five oh five"
+   }
+  },
+  {
+   "id": "c-6-5",
+   "prompt": "6:05",
+   "answer": "6:05",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5. The short hand is past 6.",
+   "model": {
+    "kind": "clock",
+    "h": 6,
+    "m": 5,
+    "say": "six oh five"
+   }
+  },
+  {
+   "id": "c-7-5",
+   "prompt": "7:05",
+   "answer": "7:05",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5. The short hand is past 7.",
+   "model": {
+    "kind": "clock",
+    "h": 7,
+    "m": 5,
+    "say": "seven oh five"
+   }
+  },
+  {
+   "id": "c-8-5",
+   "prompt": "8:05",
+   "answer": "8:05",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5. The short hand is past 8.",
+   "model": {
+    "kind": "clock",
+    "h": 8,
+    "m": 5,
+    "say": "eight oh five"
+   }
+  },
+  {
+   "id": "c-9-5",
+   "prompt": "9:05",
+   "answer": "9:05",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5. The short hand is past 9.",
+   "model": {
+    "kind": "clock",
+    "h": 9,
+    "m": 5,
+    "say": "nine oh five"
+   }
+  },
+  {
+   "id": "c-10-5",
+   "prompt": "10:05",
+   "answer": "10:05",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5. The short hand is past 10.",
+   "model": {
+    "kind": "clock",
+    "h": 10,
+    "m": 5,
+    "say": "ten oh five"
+   }
+  },
+  {
+   "id": "c-11-5",
+   "prompt": "11:05",
+   "answer": "11:05",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5. The short hand is past 11.",
+   "model": {
+    "kind": "clock",
+    "h": 11,
+    "m": 5,
+    "say": "eleven oh five"
+   }
+  },
+  {
+   "id": "c-12-5",
+   "prompt": "12:05",
+   "answer": "12:05",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5. The short hand is past 12.",
+   "model": {
+    "kind": "clock",
+    "h": 12,
+    "m": 5,
+    "say": "twelve oh five"
+   }
+  },
+  {
+   "id": "c-1-10",
+   "prompt": "1:10",
+   "answer": "1:10",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10. The short hand is past 1.",
+   "model": {
+    "kind": "clock",
+    "h": 1,
+    "m": 10,
+    "say": "one ten"
+   }
+  },
+  {
+   "id": "c-2-10",
+   "prompt": "2:10",
+   "answer": "2:10",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10. The short hand is past 2.",
+   "model": {
+    "kind": "clock",
+    "h": 2,
+    "m": 10,
+    "say": "two ten"
+   }
+  },
+  {
+   "id": "c-3-10",
+   "prompt": "3:10",
+   "answer": "3:10",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10. The short hand is past 3.",
+   "model": {
+    "kind": "clock",
+    "h": 3,
+    "m": 10,
+    "say": "three ten"
+   }
+  },
+  {
+   "id": "c-4-10",
+   "prompt": "4:10",
+   "answer": "4:10",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10. The short hand is past 4.",
+   "model": {
+    "kind": "clock",
+    "h": 4,
+    "m": 10,
+    "say": "four ten"
+   }
+  },
+  {
+   "id": "c-5-10",
+   "prompt": "5:10",
+   "answer": "5:10",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10. The short hand is past 5.",
+   "model": {
+    "kind": "clock",
+    "h": 5,
+    "m": 10,
+    "say": "five ten"
+   }
+  },
+  {
+   "id": "c-6-10",
+   "prompt": "6:10",
+   "answer": "6:10",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10. The short hand is past 6.",
+   "model": {
+    "kind": "clock",
+    "h": 6,
+    "m": 10,
+    "say": "six ten"
+   }
+  },
+  {
+   "id": "c-7-10",
+   "prompt": "7:10",
+   "answer": "7:10",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10. The short hand is past 7.",
+   "model": {
+    "kind": "clock",
+    "h": 7,
+    "m": 10,
+    "say": "seven ten"
+   }
+  },
+  {
+   "id": "c-8-10",
+   "prompt": "8:10",
+   "answer": "8:10",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10. The short hand is past 8.",
+   "model": {
+    "kind": "clock",
+    "h": 8,
+    "m": 10,
+    "say": "eight ten"
+   }
+  },
+  {
+   "id": "c-9-10",
+   "prompt": "9:10",
+   "answer": "9:10",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10. The short hand is past 9.",
+   "model": {
+    "kind": "clock",
+    "h": 9,
+    "m": 10,
+    "say": "nine ten"
+   }
+  },
+  {
+   "id": "c-10-10",
+   "prompt": "10:10",
+   "answer": "10:10",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10. The short hand is past 10.",
+   "model": {
+    "kind": "clock",
+    "h": 10,
+    "m": 10,
+    "say": "ten ten"
+   }
+  },
+  {
+   "id": "c-11-10",
+   "prompt": "11:10",
+   "answer": "11:10",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10. The short hand is past 11.",
+   "model": {
+    "kind": "clock",
+    "h": 11,
+    "m": 10,
+    "say": "eleven ten"
+   }
+  },
+  {
+   "id": "c-12-10",
+   "prompt": "12:10",
+   "answer": "12:10",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10. The short hand is past 12.",
+   "model": {
+    "kind": "clock",
+    "h": 12,
+    "m": 10,
+    "say": "twelve ten"
+   }
+  },
+  {
+   "id": "c-1-20",
+   "prompt": "1:20",
+   "answer": "1:20",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20. The short hand is past 1.",
+   "model": {
+    "kind": "clock",
+    "h": 1,
+    "m": 20,
+    "say": "one twenty"
+   }
+  },
+  {
+   "id": "c-2-20",
+   "prompt": "2:20",
+   "answer": "2:20",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20. The short hand is past 2.",
+   "model": {
+    "kind": "clock",
+    "h": 2,
+    "m": 20,
+    "say": "two twenty"
+   }
+  },
+  {
+   "id": "c-3-20",
+   "prompt": "3:20",
+   "answer": "3:20",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20. The short hand is past 3.",
+   "model": {
+    "kind": "clock",
+    "h": 3,
+    "m": 20,
+    "say": "three twenty"
+   }
+  },
+  {
+   "id": "c-4-20",
+   "prompt": "4:20",
+   "answer": "4:20",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20. The short hand is past 4.",
+   "model": {
+    "kind": "clock",
+    "h": 4,
+    "m": 20,
+    "say": "four twenty"
+   }
+  },
+  {
+   "id": "c-5-20",
+   "prompt": "5:20",
+   "answer": "5:20",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20. The short hand is past 5.",
+   "model": {
+    "kind": "clock",
+    "h": 5,
+    "m": 20,
+    "say": "five twenty"
+   }
+  },
+  {
+   "id": "c-6-20",
+   "prompt": "6:20",
+   "answer": "6:20",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20. The short hand is past 6.",
+   "model": {
+    "kind": "clock",
+    "h": 6,
+    "m": 20,
+    "say": "six twenty"
+   }
+  },
+  {
+   "id": "c-7-20",
+   "prompt": "7:20",
+   "answer": "7:20",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20. The short hand is past 7.",
+   "model": {
+    "kind": "clock",
+    "h": 7,
+    "m": 20,
+    "say": "seven twenty"
+   }
+  },
+  {
+   "id": "c-8-20",
+   "prompt": "8:20",
+   "answer": "8:20",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20. The short hand is past 8.",
+   "model": {
+    "kind": "clock",
+    "h": 8,
+    "m": 20,
+    "say": "eight twenty"
+   }
+  },
+  {
+   "id": "c-9-20",
+   "prompt": "9:20",
+   "answer": "9:20",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20. The short hand is past 9.",
+   "model": {
+    "kind": "clock",
+    "h": 9,
+    "m": 20,
+    "say": "nine twenty"
+   }
+  },
+  {
+   "id": "c-10-20",
+   "prompt": "10:20",
+   "answer": "10:20",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20. The short hand is past 10.",
+   "model": {
+    "kind": "clock",
+    "h": 10,
+    "m": 20,
+    "say": "ten twenty"
+   }
+  },
+  {
+   "id": "c-11-20",
+   "prompt": "11:20",
+   "answer": "11:20",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20. The short hand is past 11.",
+   "model": {
+    "kind": "clock",
+    "h": 11,
+    "m": 20,
+    "say": "eleven twenty"
+   }
+  },
+  {
+   "id": "c-12-20",
+   "prompt": "12:20",
+   "answer": "12:20",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20. The short hand is past 12.",
+   "model": {
+    "kind": "clock",
+    "h": 12,
+    "m": 20,
+    "say": "twelve twenty"
+   }
+  },
+  {
+   "id": "c-1-25",
+   "prompt": "1:25",
+   "answer": "1:25",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25. The short hand is past 1.",
+   "model": {
+    "kind": "clock",
+    "h": 1,
+    "m": 25,
+    "say": "one twenty-five"
+   }
+  },
+  {
+   "id": "c-2-25",
+   "prompt": "2:25",
+   "answer": "2:25",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25. The short hand is past 2.",
+   "model": {
+    "kind": "clock",
+    "h": 2,
+    "m": 25,
+    "say": "two twenty-five"
+   }
+  },
+  {
+   "id": "c-3-25",
+   "prompt": "3:25",
+   "answer": "3:25",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25. The short hand is past 3.",
+   "model": {
+    "kind": "clock",
+    "h": 3,
+    "m": 25,
+    "say": "three twenty-five"
+   }
+  },
+  {
+   "id": "c-4-25",
+   "prompt": "4:25",
+   "answer": "4:25",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25. The short hand is past 4.",
+   "model": {
+    "kind": "clock",
+    "h": 4,
+    "m": 25,
+    "say": "four twenty-five"
+   }
+  },
+  {
+   "id": "c-5-25",
+   "prompt": "5:25",
+   "answer": "5:25",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25. The short hand is past 5.",
+   "model": {
+    "kind": "clock",
+    "h": 5,
+    "m": 25,
+    "say": "five twenty-five"
+   }
+  },
+  {
+   "id": "c-6-25",
+   "prompt": "6:25",
+   "answer": "6:25",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25. The short hand is past 6.",
+   "model": {
+    "kind": "clock",
+    "h": 6,
+    "m": 25,
+    "say": "six twenty-five"
+   }
+  },
+  {
+   "id": "c-7-25",
+   "prompt": "7:25",
+   "answer": "7:25",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25. The short hand is past 7.",
+   "model": {
+    "kind": "clock",
+    "h": 7,
+    "m": 25,
+    "say": "seven twenty-five"
+   }
+  },
+  {
+   "id": "c-8-25",
+   "prompt": "8:25",
+   "answer": "8:25",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25. The short hand is past 8.",
+   "model": {
+    "kind": "clock",
+    "h": 8,
+    "m": 25,
+    "say": "eight twenty-five"
+   }
+  },
+  {
+   "id": "c-9-25",
+   "prompt": "9:25",
+   "answer": "9:25",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25. The short hand is past 9.",
+   "model": {
+    "kind": "clock",
+    "h": 9,
+    "m": 25,
+    "say": "nine twenty-five"
+   }
+  },
+  {
+   "id": "c-10-25",
+   "prompt": "10:25",
+   "answer": "10:25",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25. The short hand is past 10.",
+   "model": {
+    "kind": "clock",
+    "h": 10,
+    "m": 25,
+    "say": "ten twenty-five"
+   }
+  },
+  {
+   "id": "c-11-25",
+   "prompt": "11:25",
+   "answer": "11:25",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25. The short hand is past 11.",
+   "model": {
+    "kind": "clock",
+    "h": 11,
+    "m": 25,
+    "say": "eleven twenty-five"
+   }
+  },
+  {
+   "id": "c-12-25",
+   "prompt": "12:25",
+   "answer": "12:25",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25. The short hand is past 12.",
+   "model": {
+    "kind": "clock",
+    "h": 12,
+    "m": 25,
+    "say": "twelve twenty-five"
+   }
+  },
+  {
+   "id": "c-1-35",
+   "prompt": "1:35",
+   "answer": "1:35",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35. The short hand is past 1.",
+   "model": {
+    "kind": "clock",
+    "h": 1,
+    "m": 35,
+    "say": "one thirty-five"
+   }
+  },
+  {
+   "id": "c-2-35",
+   "prompt": "2:35",
+   "answer": "2:35",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35. The short hand is past 2.",
+   "model": {
+    "kind": "clock",
+    "h": 2,
+    "m": 35,
+    "say": "two thirty-five"
+   }
+  },
+  {
+   "id": "c-3-35",
+   "prompt": "3:35",
+   "answer": "3:35",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35. The short hand is past 3.",
+   "model": {
+    "kind": "clock",
+    "h": 3,
+    "m": 35,
+    "say": "three thirty-five"
+   }
+  },
+  {
+   "id": "c-4-35",
+   "prompt": "4:35",
+   "answer": "4:35",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35. The short hand is past 4.",
+   "model": {
+    "kind": "clock",
+    "h": 4,
+    "m": 35,
+    "say": "four thirty-five"
+   }
+  },
+  {
+   "id": "c-5-35",
+   "prompt": "5:35",
+   "answer": "5:35",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35. The short hand is past 5.",
+   "model": {
+    "kind": "clock",
+    "h": 5,
+    "m": 35,
+    "say": "five thirty-five"
+   }
+  },
+  {
+   "id": "c-6-35",
+   "prompt": "6:35",
+   "answer": "6:35",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35. The short hand is past 6.",
+   "model": {
+    "kind": "clock",
+    "h": 6,
+    "m": 35,
+    "say": "six thirty-five"
+   }
+  },
+  {
+   "id": "c-7-35",
+   "prompt": "7:35",
+   "answer": "7:35",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35. The short hand is past 7.",
+   "model": {
+    "kind": "clock",
+    "h": 7,
+    "m": 35,
+    "say": "seven thirty-five"
+   }
+  },
+  {
+   "id": "c-8-35",
+   "prompt": "8:35",
+   "answer": "8:35",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35. The short hand is past 8.",
+   "model": {
+    "kind": "clock",
+    "h": 8,
+    "m": 35,
+    "say": "eight thirty-five"
+   }
+  },
+  {
+   "id": "c-9-35",
+   "prompt": "9:35",
+   "answer": "9:35",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35. The short hand is past 9.",
+   "model": {
+    "kind": "clock",
+    "h": 9,
+    "m": 35,
+    "say": "nine thirty-five"
+   }
+  },
+  {
+   "id": "c-10-35",
+   "prompt": "10:35",
+   "answer": "10:35",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35. The short hand is past 10.",
+   "model": {
+    "kind": "clock",
+    "h": 10,
+    "m": 35,
+    "say": "ten thirty-five"
+   }
+  },
+  {
+   "id": "c-11-35",
+   "prompt": "11:35",
+   "answer": "11:35",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35. The short hand is past 11.",
+   "model": {
+    "kind": "clock",
+    "h": 11,
+    "m": 35,
+    "say": "eleven thirty-five"
+   }
+  },
+  {
+   "id": "c-12-35",
+   "prompt": "12:35",
+   "answer": "12:35",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35. The short hand is past 12.",
+   "model": {
+    "kind": "clock",
+    "h": 12,
+    "m": 35,
+    "say": "twelve thirty-five"
+   }
+  },
+  {
+   "id": "c-1-40",
+   "prompt": "1:40",
+   "answer": "1:40",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40. The short hand is past 1.",
+   "model": {
+    "kind": "clock",
+    "h": 1,
+    "m": 40,
+    "say": "one forty"
+   }
+  },
+  {
+   "id": "c-2-40",
+   "prompt": "2:40",
+   "answer": "2:40",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40. The short hand is past 2.",
+   "model": {
+    "kind": "clock",
+    "h": 2,
+    "m": 40,
+    "say": "two forty"
+   }
+  },
+  {
+   "id": "c-3-40",
+   "prompt": "3:40",
+   "answer": "3:40",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40. The short hand is past 3.",
+   "model": {
+    "kind": "clock",
+    "h": 3,
+    "m": 40,
+    "say": "three forty"
+   }
+  },
+  {
+   "id": "c-4-40",
+   "prompt": "4:40",
+   "answer": "4:40",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40. The short hand is past 4.",
+   "model": {
+    "kind": "clock",
+    "h": 4,
+    "m": 40,
+    "say": "four forty"
+   }
+  },
+  {
+   "id": "c-5-40",
+   "prompt": "5:40",
+   "answer": "5:40",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40. The short hand is past 5.",
+   "model": {
+    "kind": "clock",
+    "h": 5,
+    "m": 40,
+    "say": "five forty"
+   }
+  },
+  {
+   "id": "c-6-40",
+   "prompt": "6:40",
+   "answer": "6:40",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40. The short hand is past 6.",
+   "model": {
+    "kind": "clock",
+    "h": 6,
+    "m": 40,
+    "say": "six forty"
+   }
+  },
+  {
+   "id": "c-7-40",
+   "prompt": "7:40",
+   "answer": "7:40",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40. The short hand is past 7.",
+   "model": {
+    "kind": "clock",
+    "h": 7,
+    "m": 40,
+    "say": "seven forty"
+   }
+  },
+  {
+   "id": "c-8-40",
+   "prompt": "8:40",
+   "answer": "8:40",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40. The short hand is past 8.",
+   "model": {
+    "kind": "clock",
+    "h": 8,
+    "m": 40,
+    "say": "eight forty"
+   }
+  },
+  {
+   "id": "c-9-40",
+   "prompt": "9:40",
+   "answer": "9:40",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40. The short hand is past 9.",
+   "model": {
+    "kind": "clock",
+    "h": 9,
+    "m": 40,
+    "say": "nine forty"
+   }
+  },
+  {
+   "id": "c-10-40",
+   "prompt": "10:40",
+   "answer": "10:40",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40. The short hand is past 10.",
+   "model": {
+    "kind": "clock",
+    "h": 10,
+    "m": 40,
+    "say": "ten forty"
+   }
+  },
+  {
+   "id": "c-11-40",
+   "prompt": "11:40",
+   "answer": "11:40",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40. The short hand is past 11.",
+   "model": {
+    "kind": "clock",
+    "h": 11,
+    "m": 40,
+    "say": "eleven forty"
+   }
+  },
+  {
+   "id": "c-12-40",
+   "prompt": "12:40",
+   "answer": "12:40",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40. The short hand is past 12.",
+   "model": {
+    "kind": "clock",
+    "h": 12,
+    "m": 40,
+    "say": "twelve forty"
+   }
+  },
+  {
+   "id": "c-1-50",
+   "prompt": "1:50",
+   "answer": "1:50",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50. The short hand is past 1.",
+   "model": {
+    "kind": "clock",
+    "h": 1,
+    "m": 50,
+    "say": "one fifty"
+   }
+  },
+  {
+   "id": "c-2-50",
+   "prompt": "2:50",
+   "answer": "2:50",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50. The short hand is past 2.",
+   "model": {
+    "kind": "clock",
+    "h": 2,
+    "m": 50,
+    "say": "two fifty"
+   }
+  },
+  {
+   "id": "c-3-50",
+   "prompt": "3:50",
+   "answer": "3:50",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50. The short hand is past 3.",
+   "model": {
+    "kind": "clock",
+    "h": 3,
+    "m": 50,
+    "say": "three fifty"
+   }
+  },
+  {
+   "id": "c-4-50",
+   "prompt": "4:50",
+   "answer": "4:50",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50. The short hand is past 4.",
+   "model": {
+    "kind": "clock",
+    "h": 4,
+    "m": 50,
+    "say": "four fifty"
+   }
+  },
+  {
+   "id": "c-5-50",
+   "prompt": "5:50",
+   "answer": "5:50",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50. The short hand is past 5.",
+   "model": {
+    "kind": "clock",
+    "h": 5,
+    "m": 50,
+    "say": "five fifty"
+   }
+  },
+  {
+   "id": "c-6-50",
+   "prompt": "6:50",
+   "answer": "6:50",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50. The short hand is past 6.",
+   "model": {
+    "kind": "clock",
+    "h": 6,
+    "m": 50,
+    "say": "six fifty"
+   }
+  },
+  {
+   "id": "c-7-50",
+   "prompt": "7:50",
+   "answer": "7:50",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50. The short hand is past 7.",
+   "model": {
+    "kind": "clock",
+    "h": 7,
+    "m": 50,
+    "say": "seven fifty"
+   }
+  },
+  {
+   "id": "c-8-50",
+   "prompt": "8:50",
+   "answer": "8:50",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50. The short hand is past 8.",
+   "model": {
+    "kind": "clock",
+    "h": 8,
+    "m": 50,
+    "say": "eight fifty"
+   }
+  },
+  {
+   "id": "c-9-50",
+   "prompt": "9:50",
+   "answer": "9:50",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50. The short hand is past 9.",
+   "model": {
+    "kind": "clock",
+    "h": 9,
+    "m": 50,
+    "say": "nine fifty"
+   }
+  },
+  {
+   "id": "c-10-50",
+   "prompt": "10:50",
+   "answer": "10:50",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50. The short hand is past 10.",
+   "model": {
+    "kind": "clock",
+    "h": 10,
+    "m": 50,
+    "say": "ten fifty"
+   }
+  },
+  {
+   "id": "c-11-50",
+   "prompt": "11:50",
+   "answer": "11:50",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50. The short hand is past 11.",
+   "model": {
+    "kind": "clock",
+    "h": 11,
+    "m": 50,
+    "say": "eleven fifty"
+   }
+  },
+  {
+   "id": "c-12-50",
+   "prompt": "12:50",
+   "answer": "12:50",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50. The short hand is past 12.",
+   "model": {
+    "kind": "clock",
+    "h": 12,
+    "m": 50,
+    "say": "twelve fifty"
+   }
+  },
+  {
+   "id": "c-1-55",
+   "prompt": "1:55",
+   "answer": "1:55",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55. The short hand is past 1.",
+   "model": {
+    "kind": "clock",
+    "h": 1,
+    "m": 55,
+    "say": "one fifty-five"
+   }
+  },
+  {
+   "id": "c-2-55",
+   "prompt": "2:55",
+   "answer": "2:55",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55. The short hand is past 2.",
+   "model": {
+    "kind": "clock",
+    "h": 2,
+    "m": 55,
+    "say": "two fifty-five"
+   }
+  },
+  {
+   "id": "c-3-55",
+   "prompt": "3:55",
+   "answer": "3:55",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55. The short hand is past 3.",
+   "model": {
+    "kind": "clock",
+    "h": 3,
+    "m": 55,
+    "say": "three fifty-five"
+   }
+  },
+  {
+   "id": "c-4-55",
+   "prompt": "4:55",
+   "answer": "4:55",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55. The short hand is past 4.",
+   "model": {
+    "kind": "clock",
+    "h": 4,
+    "m": 55,
+    "say": "four fifty-five"
+   }
+  },
+  {
+   "id": "c-5-55",
+   "prompt": "5:55",
+   "answer": "5:55",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55. The short hand is past 5.",
+   "model": {
+    "kind": "clock",
+    "h": 5,
+    "m": 55,
+    "say": "five fifty-five"
+   }
+  },
+  {
+   "id": "c-6-55",
+   "prompt": "6:55",
+   "answer": "6:55",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55. The short hand is past 6.",
+   "model": {
+    "kind": "clock",
+    "h": 6,
+    "m": 55,
+    "say": "six fifty-five"
+   }
+  },
+  {
+   "id": "c-7-55",
+   "prompt": "7:55",
+   "answer": "7:55",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55. The short hand is past 7.",
+   "model": {
+    "kind": "clock",
+    "h": 7,
+    "m": 55,
+    "say": "seven fifty-five"
+   }
+  },
+  {
+   "id": "c-8-55",
+   "prompt": "8:55",
+   "answer": "8:55",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55. The short hand is past 8.",
+   "model": {
+    "kind": "clock",
+    "h": 8,
+    "m": 55,
+    "say": "eight fifty-five"
+   }
+  },
+  {
+   "id": "c-9-55",
+   "prompt": "9:55",
+   "answer": "9:55",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55. The short hand is past 9.",
+   "model": {
+    "kind": "clock",
+    "h": 9,
+    "m": 55,
+    "say": "nine fifty-five"
+   }
+  },
+  {
+   "id": "c-10-55",
+   "prompt": "10:55",
+   "answer": "10:55",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55. The short hand is past 10.",
+   "model": {
+    "kind": "clock",
+    "h": 10,
+    "m": 55,
+    "say": "ten fifty-five"
+   }
+  },
+  {
+   "id": "c-11-55",
+   "prompt": "11:55",
+   "answer": "11:55",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55. The short hand is past 11.",
+   "model": {
+    "kind": "clock",
+    "h": 11,
+    "m": 55,
+    "say": "eleven fifty-five"
+   }
+  },
+  {
+   "id": "c-12-55",
+   "prompt": "12:55",
+   "answer": "12:55",
+   "group": "five-minutes",
+   "hint": "Count by fives from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55. The short hand is past 12.",
+   "model": {
+    "kind": "clock",
+    "h": 12,
+    "m": 55,
+    "say": "twelve fifty-five"
+   }
+  }
+ ],
+ "recallMs": 6000
+}

@@ -1,0 +1,1137 @@
+{
+ "id": "map-explorer",
+ "title": "Map Explorer",
+ "groups": [
+  "continents",
+  "oceans",
+  "north-america",
+  "south-america",
+  "europe",
+  "africa",
+  "asia",
+  "oceania"
+ ],
+ "items": [
+  {
+   "id": "continent-north-america",
+   "prompt": "North America",
+   "answer": "north-america",
+   "group": "continents",
+   "hint": "North America is at the top left, with Canada, the United States, and Mexico.",
+   "model": {
+    "kind": "map",
+    "type": "continent",
+    "key": "north-america",
+    "region": "world",
+    "say": "Find North America."
+   }
+  },
+  {
+   "id": "continent-south-america",
+   "prompt": "South America",
+   "answer": "south-america",
+   "group": "continents",
+   "hint": "South America is below North America, joined by a thin strip of land.",
+   "model": {
+    "kind": "map",
+    "type": "continent",
+    "key": "south-america",
+    "region": "world",
+    "say": "Find South America."
+   }
+  },
+  {
+   "id": "continent-europe",
+   "prompt": "Europe",
+   "answer": "europe",
+   "group": "continents",
+   "hint": "Europe is at the top, just above Africa.",
+   "model": {
+    "kind": "map",
+    "type": "continent",
+    "key": "europe",
+    "region": "world",
+    "say": "Find Europe."
+   }
+  },
+  {
+   "id": "continent-asia",
+   "prompt": "Asia",
+   "answer": "asia",
+   "group": "continents",
+   "hint": "Asia is the biggest continent, at the top right.",
+   "model": {
+    "kind": "map",
+    "type": "continent",
+    "key": "asia",
+    "region": "world",
+    "say": "Find Asia."
+   }
+  },
+  {
+   "id": "continent-africa",
+   "prompt": "Africa",
+   "answer": "africa",
+   "group": "continents",
+   "hint": "Africa is in the middle, below Europe.",
+   "model": {
+    "kind": "map",
+    "type": "continent",
+    "key": "africa",
+    "region": "world",
+    "say": "Find Africa."
+   }
+  },
+  {
+   "id": "continent-oceania",
+   "prompt": "Australia and Oceania",
+   "answer": "oceania",
+   "group": "continents",
+   "hint": "Australia is at the bottom right, with the islands around it.",
+   "model": {
+    "kind": "map",
+    "type": "continent",
+    "key": "oceania",
+    "region": "world",
+    "say": "Find Australia and Oceania."
+   }
+  },
+  {
+   "id": "continent-antarctica",
+   "prompt": "Antarctica",
+   "answer": "antarctica",
+   "group": "continents",
+   "hint": "Antarctica is the icy land at the very bottom.",
+   "model": {
+    "kind": "map",
+    "type": "continent",
+    "key": "antarctica",
+    "region": "world",
+    "say": "Find Antarctica."
+   }
+  },
+  {
+   "id": "ocean-pacific",
+   "prompt": "Pacific Ocean",
+   "answer": "ocean:pacific",
+   "group": "oceans",
+   "hint": "The Pacific is the biggest ocean, between Asia and the Americas.",
+   "model": {
+    "kind": "map",
+    "type": "ocean",
+    "key": "pacific",
+    "region": "world",
+    "say": "Find the Pacific Ocean."
+   }
+  },
+  {
+   "id": "ocean-atlantic",
+   "prompt": "Atlantic Ocean",
+   "answer": "ocean:atlantic",
+   "group": "oceans",
+   "hint": "The Atlantic is between the Americas and Europe and Africa.",
+   "model": {
+    "kind": "map",
+    "type": "ocean",
+    "key": "atlantic",
+    "region": "world",
+    "say": "Find the Atlantic Ocean."
+   }
+  },
+  {
+   "id": "ocean-indian",
+   "prompt": "Indian Ocean",
+   "answer": "ocean:indian",
+   "group": "oceans",
+   "hint": "The Indian Ocean is below India, between Africa and Australia.",
+   "model": {
+    "kind": "map",
+    "type": "ocean",
+    "key": "indian",
+    "region": "world",
+    "say": "Find the Indian Ocean."
+   }
+  },
+  {
+   "id": "ocean-arctic",
+   "prompt": "Arctic Ocean",
+   "answer": "ocean:arctic",
+   "group": "oceans",
+   "hint": "The Arctic Ocean is at the very top, around the North Pole.",
+   "model": {
+    "kind": "map",
+    "type": "ocean",
+    "key": "arctic",
+    "region": "world",
+    "say": "Find the Arctic Ocean."
+   }
+  },
+  {
+   "id": "ocean-southern",
+   "prompt": "Southern Ocean",
+   "answer": "ocean:southern",
+   "group": "oceans",
+   "hint": "The Southern Ocean goes all the way round Antarctica.",
+   "model": {
+    "kind": "map",
+    "type": "ocean",
+    "key": "southern",
+    "region": "world",
+    "say": "Find the Southern Ocean."
+   }
+  },
+  {
+   "id": "country-united-states-of-america",
+   "prompt": "United States",
+   "answer": "united-states-of-america",
+   "group": "north-america",
+   "hint": "United States is in North America.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "united-states-of-america",
+    "region": "north-america",
+    "say": "Find the United States."
+   }
+  },
+  {
+   "id": "country-canada",
+   "prompt": "Canada",
+   "answer": "canada",
+   "group": "north-america",
+   "hint": "Canada is in North America.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "canada",
+    "region": "north-america",
+    "say": "Find Canada."
+   }
+  },
+  {
+   "id": "country-mexico",
+   "prompt": "Mexico",
+   "answer": "mexico",
+   "group": "north-america",
+   "hint": "Mexico is in North America.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "mexico",
+    "region": "north-america",
+    "say": "Find Mexico."
+   }
+  },
+  {
+   "id": "country-greenland",
+   "prompt": "Greenland",
+   "answer": "greenland",
+   "group": "north-america",
+   "hint": "Greenland is in North America.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "greenland",
+    "region": "north-america",
+    "say": "Find Greenland."
+   }
+  },
+  {
+   "id": "country-cuba",
+   "prompt": "Cuba",
+   "answer": "cuba",
+   "group": "north-america",
+   "hint": "Cuba is in North America.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "cuba",
+    "region": "north-america",
+    "say": "Find Cuba."
+   }
+  },
+  {
+   "id": "country-panama",
+   "prompt": "Panama",
+   "answer": "panama",
+   "group": "north-america",
+   "hint": "Panama is in North America.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "panama",
+    "region": "north-america",
+    "say": "Find Panama."
+   }
+  },
+  {
+   "id": "country-guatemala",
+   "prompt": "Guatemala",
+   "answer": "guatemala",
+   "group": "north-america",
+   "hint": "Guatemala is in North America.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "guatemala",
+    "region": "north-america",
+    "say": "Find Guatemala."
+   }
+  },
+  {
+   "id": "country-costa-rica",
+   "prompt": "Costa Rica",
+   "answer": "costa-rica",
+   "group": "north-america",
+   "hint": "Costa Rica is in North America.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "costa-rica",
+    "region": "north-america",
+    "say": "Find Costa Rica."
+   }
+  },
+  {
+   "id": "country-jamaica",
+   "prompt": "Jamaica",
+   "answer": "jamaica",
+   "group": "north-america",
+   "hint": "Jamaica is in North America.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "jamaica",
+    "region": "north-america",
+    "say": "Find Jamaica."
+   }
+  },
+  {
+   "id": "country-honduras",
+   "prompt": "Honduras",
+   "answer": "honduras",
+   "group": "north-america",
+   "hint": "Honduras is in North America.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "honduras",
+    "region": "north-america",
+    "say": "Find Honduras."
+   }
+  },
+  {
+   "id": "country-brazil",
+   "prompt": "Brazil",
+   "answer": "brazil",
+   "group": "south-america",
+   "hint": "Brazil is in South America.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "brazil",
+    "region": "south-america",
+    "say": "Find Brazil."
+   }
+  },
+  {
+   "id": "country-argentina",
+   "prompt": "Argentina",
+   "answer": "argentina",
+   "group": "south-america",
+   "hint": "Argentina is in South America.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "argentina",
+    "region": "south-america",
+    "say": "Find Argentina."
+   }
+  },
+  {
+   "id": "country-chile",
+   "prompt": "Chile",
+   "answer": "chile",
+   "group": "south-america",
+   "hint": "Chile is in South America.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "chile",
+    "region": "south-america",
+    "say": "Find Chile."
+   }
+  },
+  {
+   "id": "country-peru",
+   "prompt": "Peru",
+   "answer": "peru",
+   "group": "south-america",
+   "hint": "Peru is in South America.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "peru",
+    "region": "south-america",
+    "say": "Find Peru."
+   }
+  },
+  {
+   "id": "country-colombia",
+   "prompt": "Colombia",
+   "answer": "colombia",
+   "group": "south-america",
+   "hint": "Colombia is in South America.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "colombia",
+    "region": "south-america",
+    "say": "Find Colombia."
+   }
+  },
+  {
+   "id": "country-venezuela",
+   "prompt": "Venezuela",
+   "answer": "venezuela",
+   "group": "south-america",
+   "hint": "Venezuela is in South America.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "venezuela",
+    "region": "south-america",
+    "say": "Find Venezuela."
+   }
+  },
+  {
+   "id": "country-bolivia",
+   "prompt": "Bolivia",
+   "answer": "bolivia",
+   "group": "south-america",
+   "hint": "Bolivia is in South America.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "bolivia",
+    "region": "south-america",
+    "say": "Find Bolivia."
+   }
+  },
+  {
+   "id": "country-ecuador",
+   "prompt": "Ecuador",
+   "answer": "ecuador",
+   "group": "south-america",
+   "hint": "Ecuador is in South America.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "ecuador",
+    "region": "south-america",
+    "say": "Find Ecuador."
+   }
+  },
+  {
+   "id": "country-uruguay",
+   "prompt": "Uruguay",
+   "answer": "uruguay",
+   "group": "south-america",
+   "hint": "Uruguay is in South America.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "uruguay",
+    "region": "south-america",
+    "say": "Find Uruguay."
+   }
+  },
+  {
+   "id": "country-paraguay",
+   "prompt": "Paraguay",
+   "answer": "paraguay",
+   "group": "south-america",
+   "hint": "Paraguay is in South America.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "paraguay",
+    "region": "south-america",
+    "say": "Find Paraguay."
+   }
+  },
+  {
+   "id": "country-united-kingdom",
+   "prompt": "United Kingdom",
+   "answer": "united-kingdom",
+   "group": "europe",
+   "hint": "United Kingdom is in Europe.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "united-kingdom",
+    "region": "europe",
+    "say": "Find the United Kingdom."
+   }
+  },
+  {
+   "id": "country-france",
+   "prompt": "France",
+   "answer": "france",
+   "group": "europe",
+   "hint": "France is in Europe.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "france",
+    "region": "europe",
+    "say": "Find France."
+   }
+  },
+  {
+   "id": "country-spain",
+   "prompt": "Spain",
+   "answer": "spain",
+   "group": "europe",
+   "hint": "Spain is in Europe.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "spain",
+    "region": "europe",
+    "say": "Find Spain."
+   }
+  },
+  {
+   "id": "country-italy",
+   "prompt": "Italy",
+   "answer": "italy",
+   "group": "europe",
+   "hint": "Italy is in Europe.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "italy",
+    "region": "europe",
+    "say": "Find Italy."
+   }
+  },
+  {
+   "id": "country-germany",
+   "prompt": "Germany",
+   "answer": "germany",
+   "group": "europe",
+   "hint": "Germany is in Europe.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "germany",
+    "region": "europe",
+    "say": "Find Germany."
+   }
+  },
+  {
+   "id": "country-ireland",
+   "prompt": "Ireland",
+   "answer": "ireland",
+   "group": "europe",
+   "hint": "Ireland is in Europe.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "ireland",
+    "region": "europe",
+    "say": "Find Ireland."
+   }
+  },
+  {
+   "id": "country-norway",
+   "prompt": "Norway",
+   "answer": "norway",
+   "group": "europe",
+   "hint": "Norway is in Europe.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "norway",
+    "region": "europe",
+    "say": "Find Norway."
+   }
+  },
+  {
+   "id": "country-sweden",
+   "prompt": "Sweden",
+   "answer": "sweden",
+   "group": "europe",
+   "hint": "Sweden is in Europe.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "sweden",
+    "region": "europe",
+    "say": "Find Sweden."
+   }
+  },
+  {
+   "id": "country-iceland",
+   "prompt": "Iceland",
+   "answer": "iceland",
+   "group": "europe",
+   "hint": "Iceland is in Europe.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "iceland",
+    "region": "europe",
+    "say": "Find Iceland."
+   }
+  },
+  {
+   "id": "country-portugal",
+   "prompt": "Portugal",
+   "answer": "portugal",
+   "group": "europe",
+   "hint": "Portugal is in Europe.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "portugal",
+    "region": "europe",
+    "say": "Find Portugal."
+   }
+  },
+  {
+   "id": "country-greece",
+   "prompt": "Greece",
+   "answer": "greece",
+   "group": "europe",
+   "hint": "Greece is in Europe.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "greece",
+    "region": "europe",
+    "say": "Find Greece."
+   }
+  },
+  {
+   "id": "country-poland",
+   "prompt": "Poland",
+   "answer": "poland",
+   "group": "europe",
+   "hint": "Poland is in Europe.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "poland",
+    "region": "europe",
+    "say": "Find Poland."
+   }
+  },
+  {
+   "id": "country-ukraine",
+   "prompt": "Ukraine",
+   "answer": "ukraine",
+   "group": "europe",
+   "hint": "Ukraine is in Europe.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "ukraine",
+    "region": "europe",
+    "say": "Find Ukraine."
+   }
+  },
+  {
+   "id": "country-finland",
+   "prompt": "Finland",
+   "answer": "finland",
+   "group": "europe",
+   "hint": "Finland is in Europe.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "finland",
+    "region": "europe",
+    "say": "Find Finland."
+   }
+  },
+  {
+   "id": "country-netherlands",
+   "prompt": "Netherlands",
+   "answer": "netherlands",
+   "group": "europe",
+   "hint": "Netherlands is in Europe.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "netherlands",
+    "region": "europe",
+    "say": "Find the Netherlands."
+   }
+  },
+  {
+   "id": "country-switzerland",
+   "prompt": "Switzerland",
+   "answer": "switzerland",
+   "group": "europe",
+   "hint": "Switzerland is in Europe.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "switzerland",
+    "region": "europe",
+    "say": "Find Switzerland."
+   }
+  },
+  {
+   "id": "country-egypt",
+   "prompt": "Egypt",
+   "answer": "egypt",
+   "group": "africa",
+   "hint": "Egypt is in Africa.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "egypt",
+    "region": "africa",
+    "say": "Find Egypt."
+   }
+  },
+  {
+   "id": "country-south-africa",
+   "prompt": "South Africa",
+   "answer": "south-africa",
+   "group": "africa",
+   "hint": "South Africa is in Africa.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "south-africa",
+    "region": "africa",
+    "say": "Find South Africa."
+   }
+  },
+  {
+   "id": "country-madagascar",
+   "prompt": "Madagascar",
+   "answer": "madagascar",
+   "group": "africa",
+   "hint": "Madagascar is in Africa.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "madagascar",
+    "region": "africa",
+    "say": "Find Madagascar."
+   }
+  },
+  {
+   "id": "country-kenya",
+   "prompt": "Kenya",
+   "answer": "kenya",
+   "group": "africa",
+   "hint": "Kenya is in Africa.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "kenya",
+    "region": "africa",
+    "say": "Find Kenya."
+   }
+  },
+  {
+   "id": "country-nigeria",
+   "prompt": "Nigeria",
+   "answer": "nigeria",
+   "group": "africa",
+   "hint": "Nigeria is in Africa.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "nigeria",
+    "region": "africa",
+    "say": "Find Nigeria."
+   }
+  },
+  {
+   "id": "country-morocco",
+   "prompt": "Morocco",
+   "answer": "morocco",
+   "group": "africa",
+   "hint": "Morocco is in Africa.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "morocco",
+    "region": "africa",
+    "say": "Find Morocco."
+   }
+  },
+  {
+   "id": "country-ethiopia",
+   "prompt": "Ethiopia",
+   "answer": "ethiopia",
+   "group": "africa",
+   "hint": "Ethiopia is in Africa.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "ethiopia",
+    "region": "africa",
+    "say": "Find Ethiopia."
+   }
+  },
+  {
+   "id": "country-algeria",
+   "prompt": "Algeria",
+   "answer": "algeria",
+   "group": "africa",
+   "hint": "Algeria is in Africa.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "algeria",
+    "region": "africa",
+    "say": "Find Algeria."
+   }
+  },
+  {
+   "id": "country-dem-rep-congo",
+   "prompt": "DR Congo",
+   "answer": "dem-rep-congo",
+   "group": "africa",
+   "hint": "DR Congo is in Africa.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "dem-rep-congo",
+    "region": "africa",
+    "say": "Find the Democratic Republic of the Congo."
+   }
+  },
+  {
+   "id": "country-tanzania",
+   "prompt": "Tanzania",
+   "answer": "tanzania",
+   "group": "africa",
+   "hint": "Tanzania is in Africa.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "tanzania",
+    "region": "africa",
+    "say": "Find Tanzania."
+   }
+  },
+  {
+   "id": "country-ghana",
+   "prompt": "Ghana",
+   "answer": "ghana",
+   "group": "africa",
+   "hint": "Ghana is in Africa.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "ghana",
+    "region": "africa",
+    "say": "Find Ghana."
+   }
+  },
+  {
+   "id": "country-somalia",
+   "prompt": "Somalia",
+   "answer": "somalia",
+   "group": "africa",
+   "hint": "Somalia is in Africa.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "somalia",
+    "region": "africa",
+    "say": "Find Somalia."
+   }
+  },
+  {
+   "id": "country-china",
+   "prompt": "China",
+   "answer": "china",
+   "group": "asia",
+   "hint": "China is in Asia.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "china",
+    "region": "asia",
+    "say": "Find China."
+   }
+  },
+  {
+   "id": "country-india",
+   "prompt": "India",
+   "answer": "india",
+   "group": "asia",
+   "hint": "India is in Asia.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "india",
+    "region": "asia",
+    "say": "Find India."
+   }
+  },
+  {
+   "id": "country-japan",
+   "prompt": "Japan",
+   "answer": "japan",
+   "group": "asia",
+   "hint": "Japan is in Asia.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "japan",
+    "region": "asia",
+    "say": "Find Japan."
+   }
+  },
+  {
+   "id": "country-russia",
+   "prompt": "Russia",
+   "answer": "russia",
+   "group": "asia",
+   "hint": "Russia is in Asia.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "russia",
+    "region": "asia",
+    "say": "Find Russia."
+   }
+  },
+  {
+   "id": "country-saudi-arabia",
+   "prompt": "Saudi Arabia",
+   "answer": "saudi-arabia",
+   "group": "asia",
+   "hint": "Saudi Arabia is in Asia.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "saudi-arabia",
+    "region": "asia",
+    "say": "Find Saudi Arabia."
+   }
+  },
+  {
+   "id": "country-indonesia",
+   "prompt": "Indonesia",
+   "answer": "indonesia",
+   "group": "asia",
+   "hint": "Indonesia is in Asia.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "indonesia",
+    "region": "asia",
+    "say": "Find Indonesia."
+   }
+  },
+  {
+   "id": "country-mongolia",
+   "prompt": "Mongolia",
+   "answer": "mongolia",
+   "group": "asia",
+   "hint": "Mongolia is in Asia.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "mongolia",
+    "region": "asia",
+    "say": "Find Mongolia."
+   }
+  },
+  {
+   "id": "country-thailand",
+   "prompt": "Thailand",
+   "answer": "thailand",
+   "group": "asia",
+   "hint": "Thailand is in Asia.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "thailand",
+    "region": "asia",
+    "say": "Find Thailand."
+   }
+  },
+  {
+   "id": "country-vietnam",
+   "prompt": "Vietnam",
+   "answer": "vietnam",
+   "group": "asia",
+   "hint": "Vietnam is in Asia.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "vietnam",
+    "region": "asia",
+    "say": "Find Vietnam."
+   }
+  },
+  {
+   "id": "country-philippines",
+   "prompt": "Philippines",
+   "answer": "philippines",
+   "group": "asia",
+   "hint": "Philippines is in Asia.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "philippines",
+    "region": "asia",
+    "say": "Find the Philippines."
+   }
+  },
+  {
+   "id": "country-south-korea",
+   "prompt": "South Korea",
+   "answer": "south-korea",
+   "group": "asia",
+   "hint": "South Korea is in Asia.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "south-korea",
+    "region": "asia",
+    "say": "Find South Korea."
+   }
+  },
+  {
+   "id": "country-pakistan",
+   "prompt": "Pakistan",
+   "answer": "pakistan",
+   "group": "asia",
+   "hint": "Pakistan is in Asia.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "pakistan",
+    "region": "asia",
+    "say": "Find Pakistan."
+   }
+  },
+  {
+   "id": "country-iran",
+   "prompt": "Iran",
+   "answer": "iran",
+   "group": "asia",
+   "hint": "Iran is in Asia.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "iran",
+    "region": "asia",
+    "say": "Find Iran."
+   }
+  },
+  {
+   "id": "country-turkey",
+   "prompt": "Turkey",
+   "answer": "turkey",
+   "group": "asia",
+   "hint": "Turkey is in Asia.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "turkey",
+    "region": "asia",
+    "say": "Find Turkey."
+   }
+  },
+  {
+   "id": "country-kazakhstan",
+   "prompt": "Kazakhstan",
+   "answer": "kazakhstan",
+   "group": "asia",
+   "hint": "Kazakhstan is in Asia.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "kazakhstan",
+    "region": "asia",
+    "say": "Find Kazakhstan."
+   }
+  },
+  {
+   "id": "country-nepal",
+   "prompt": "Nepal",
+   "answer": "nepal",
+   "group": "asia",
+   "hint": "Nepal is in Asia.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "nepal",
+    "region": "asia",
+    "say": "Find Nepal."
+   }
+  },
+  {
+   "id": "country-australia",
+   "prompt": "Australia",
+   "answer": "australia",
+   "group": "oceania",
+   "hint": "Australia is in Australia and Oceania.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "australia",
+    "region": "oceania",
+    "say": "Find Australia."
+   }
+  },
+  {
+   "id": "country-new-zealand",
+   "prompt": "New Zealand",
+   "answer": "new-zealand",
+   "group": "oceania",
+   "hint": "New Zealand is in Australia and Oceania.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "new-zealand",
+    "region": "oceania",
+    "say": "Find New Zealand."
+   }
+  },
+  {
+   "id": "country-papua-new-guinea",
+   "prompt": "Papua New Guinea",
+   "answer": "papua-new-guinea",
+   "group": "oceania",
+   "hint": "Papua New Guinea is in Australia and Oceania.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "papua-new-guinea",
+    "region": "oceania",
+    "say": "Find Papua New Guinea."
+   }
+  },
+  {
+   "id": "country-fiji",
+   "prompt": "Fiji",
+   "answer": "fiji",
+   "group": "oceania",
+   "hint": "Fiji is in Australia and Oceania.",
+   "model": {
+    "kind": "map",
+    "type": "country",
+    "key": "fiji",
+    "region": "oceania",
+    "say": "Find Fiji."
+   }
+  }
+ ],
+ "recallMs": 5000
+}

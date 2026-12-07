@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import type { ModuleProps } from '../../platform/types';
 import {
   addCustom,
+  blank,
   cellsAlong,
   CUSTOM_KEY,
   clampView,
@@ -139,6 +140,7 @@ function Painter({ ctx, p, onBack }: { ctx: ModuleProps['ctx']; p: PbnPicture; o
   const [selected, setSelected] = useState(0);
   const [view, setView] = useState<View>({ scale: 1, x: 0, y: 0 });
   const [celebrate, setCelebrate] = useState(false);
+  const [confirmReset, setConfirmReset] = useState(false);
   const pointers = useRef(new Map<number, { x: number; y: number }>());
   const lastCell = useRef<{ x: number; y: number } | null>(null);
   const savedOnce = useRef(false);
@@ -232,6 +234,19 @@ function Painter({ ctx, p, onBack }: { ctx: ModuleProps['ctx']; p: PbnPicture; o
     if (blob) await saveArt(ctx, blob, 'pbn');
   };
 
+  /** Starts the picture over: every cell back to its number. The saved copy in the gallery stays. */
+  const reset = () => {
+    const fresh = blank(p);
+    setPainted(fresh);
+    setConfirmReset(false);
+    setCelebrate(false);
+    savedOnce.current = false;
+    setView({ scale: 1, x: 0, y: 0 });
+    setSelected(0);
+    void ctx.store.set(progressKey(p.id), fresh);
+    ctx.audio.play('pop');
+  };
+
   const down = (e: React.PointerEvent) => {
     try {
       e.currentTarget.setPointerCapture(e.pointerId);
@@ -309,6 +324,21 @@ function Painter({ ctx, p, onBack }: { ctx: ModuleProps['ctx']; p: PbnPicture; o
             </button>
           )}
           {celebrate && <span className="pill big st-saved">✓</span>}
+          {painted.some(Boolean) &&
+            (confirmReset ? (
+              <>
+                <button type="button" className="pill st-danger" onClick={reset} aria-label="Yes, start this picture over">
+                  🔄 ✓
+                </button>
+                <button type="button" className="pill" onClick={() => setConfirmReset(false)} aria-label="No, keep painting">
+                  ✕
+                </button>
+              </>
+            ) : (
+              <button type="button" className="pill" onClick={() => setConfirmReset(true)} aria-label="Start this picture over">
+                🔄
+              </button>
+            ))}
         </div>
         <div ref={numbers} className={`pbn-numbers${p.palette.length > 12 ? ' many' : ''}`} role="radiogroup" aria-label="Number">
           {p.palette.map((c, i) => (

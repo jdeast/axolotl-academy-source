@@ -1,0 +1,137 @@
+.cc-tag {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-weight: 800;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.cc-thing {
+  font-size: clamp(2.6rem, 8vw, 4rem);
+  line-height: 1;
+}
+
+.cc-price {
+  font-size: clamp(2rem, 6vw, 3rem);
+  background: #fff3c4;
+  border: 3px dashed #c9a227;
+  border-radius: 14px;
+  padding: 2px 16px;
+}
+
+.cc-paid {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.8rem;
+}
+
+.cc-show {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.cc-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+  opacity: 0.8;
+}
+
+.cc-play {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.cc-counter {
+  width: 100%;
+  min-height: 96px;
+  flex: 1;
+  max-height: 260px;
+  background: #8d6e63;
+  border-radius: 18px;
+  box-shadow: inset 0 6px 0 rgba(0, 0, 0, 0.15);
+  padding: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  justify-content: center;
+  gap: 6px;
+  overflow: auto;
+}
+
+.cc-empty {
+  font-size: 2.4rem;
+  opacity: 0.6;
+}
+
+.cc-tray {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+}
+
+.cc-coin-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  min-width: 56px;
+  min-height: 56px;
+  display: grid;
+  place-items: center;
+}
+
+.cc-coin-btn.big {
+  min-width: 84px;
+  min-height: 84px;
+  --u: 82px;
+}
+
+.cc-coin {
+  --u: 64px;
+  width: calc(var(--u) * var(--s));
+  height: calc(var(--u) * var(--s));
+  border-radius: 50%;
+  border: 4px solid;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  font-size: calc(var(--u) * var(--s) * 0.3);
+  color: #1d2b3a;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.25);
+}
+
+.cc-coin-btn.big .cc-coin {
+  --u: 82px;
+}
+
+.cc-bill {
+  width: 92px;
+  height: 46px;
+  border-radius: 6px;
+  border: 4px solid;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  font-size: 1.3rem;
+  color: #1d3b22;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.25);
+}
+
+.cc-miss {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #b3261e;
+}

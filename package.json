@@ -12,12 +12,15 @@
     "prepare": "git config core.hooksPath .githooks",
     "decks": "vite-node tools/make-decks.ts",
     "pbn": "vite-node tools/make-pbn.ts --",
+    "pbn-emoji": "vite-node tools/make-pbn-emoji.ts --",
     "ingest": "vite-node tools/ingest-book.ts --",
     "library": "vite-node tools/make-library.ts",
     "deploy": "node tools/deploy.mjs",
     "phonics": "vite-node tools/make-phonics.ts",
     "draft-story": "vite-node tools/ai/draft-story.ts",
     "spelling": "vite-node tools/make-spelling.ts",
+    "skill-decks": "vite-node tools/make-skill-decks.ts",
+    "world-map": "vite-node tools/make-world-map.ts --",
     "decodables": "vite-node tools/make-decodables.ts"
   },
   "dependencies": {

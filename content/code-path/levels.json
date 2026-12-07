@@ -1,0 +1,27 @@
+{
+ "about": "Code Path levels. P start, * goal, # rock, . water. max is the most cards allowed; solution is one way to do it (tested).",
+ "levels": [
+  { "map": ["P...*"], "max": 6, "tools": ["move"], "solution": "R R R R" },
+  { "map": ["P..#", "##.#", "##.*"], "max": 7, "tools": ["move"], "solution": "R R D D R" },
+  { "map": ["#*##", "#.##", "#..P"], "max": 6, "tools": ["move"], "solution": "L L U U" },
+  { "map": ["#..*", "#.##", "P.##"], "max": 7, "tools": ["move"], "solution": "R U U R R" },
+  { "map": ["P#*", ".#.", "..."], "max": 8, "tools": ["move"], "solution": "D D R R U U" },
+  { "map": ["P.#..*", "#...##"], "max": 9, "tools": ["move"], "solution": "R D R R U R R" },
+  { "map": ["P....", "####.", "*...."], "max": 12, "tools": ["move"], "solution": "R R R R D D L L L L" },
+  { "map": ["P.#...", "#.#.#.", "#...#*"], "max": 13, "tools": ["move"], "solution": "R D D R R U U R R D D" },
+  { "map": ["P.......*"], "max": 2, "tools": ["move", "loop"], "solution": "8(R)" },
+  { "map": ["P...", "###.", "###.", "*..."], "max": 6, "tools": ["move", "loop"], "solution": "3(R) 3(D) 3(L)" },
+  { "map": ["P....", ".###.", ".###.", ".###.", "....*"], "max": 4, "tools": ["move", "loop"], "solution": "4(R) 4(D)" },
+  { "map": ["P#####", "..####", "#..###", "##..##", "###..#", "####.*"], "max": 3, "tools": ["move", "loop"], "solution": "5(D R)" },
+  { "map": ["P..####", "##...##", "####..*"], "max": 4, "tools": ["move", "loop"], "solution": "3(R R D)" },
+  { "map": ["P########", ".########", ".########", ".########", "........*"], "max": 4, "tools": ["move", "loop"], "solution": "4(D) 8(R)" },
+  { "map": ["P..####", "##.####", "##...##", "####.##", "####...", "######.", "######*"], "max": 5, "tools": ["move", "loop"], "solution": "3(R R D D)" },
+  { "map": ["P#...#*", ".#.#.#.", "...#..."], "max": 9, "tools": ["move", "loop"], "solution": "2(D D R R U U R R)" },
+  { "map": ["P..####", "##...##", "####..*"], "max": 2, "tools": ["move", "loop", "until", "try"], "solution": "*(R/D)" },
+  { "map": ["####..*", "####.##", "##...##", "##.####", "P..####"], "max": 2, "tools": ["move", "loop", "until", "try"], "solution": "*(U/R)" },
+  { "map": ["######P", "######.", "###....", "*...###"], "max": 2, "tools": ["move", "loop", "until", "try"], "solution": "*(D/L)" },
+  { "map": ["P...####", "###.####", "###....#", "######.#", "######..", "#######*"], "max": 2, "tools": ["move", "loop", "until", "try"], "solution": "*(R/D)" },
+  { "map": ["*..#####", "##.#####", "##....##", "#####..P"], "max": 2, "tools": ["move", "loop", "until", "try"], "solution": "*(L/U)" },
+  { "map": ["P.....#", "#####.#", "##....#", "*..####"], "max": 4, "tools": ["move", "loop", "until", "try"], "solution": "5(R) *(D/L)" }
+ ]
+}

@@ -28,6 +28,15 @@ export const SFX = {
     { at: 0, dur: 0.18, freq: 220, to: 140, wave: 'triangle', gain: 0.35 },
     { at: 0, dur: 0.12, freq: 0, wave: 'noise', gain: 0.05 },
   ],
+  // Rhythm Echo's four pads (a major pentatonic, so any order sounds pleasant) and its drum.
+  pad1: [{ at: 0, dur: 0.32, freq: 523, wave: 'triangle', gain: 0.32 }],
+  pad2: [{ at: 0, dur: 0.32, freq: 659, wave: 'triangle', gain: 0.32 }],
+  pad3: [{ at: 0, dur: 0.32, freq: 784, wave: 'triangle', gain: 0.32 }],
+  pad4: [{ at: 0, dur: 0.32, freq: 1047, wave: 'triangle', gain: 0.28 }],
+  drum: [
+    { at: 0, dur: 0.2, freq: 160, to: 60, wave: 'sine', gain: 0.5 },
+    { at: 0, dur: 0.05, freq: 0, wave: 'noise', gain: 0.08 },
+  ],
   done: [
     { at: 0, dur: 0.14, freq: 523, wave: 'triangle', gain: 0.28 },
     { at: 0.12, dur: 0.14, freq: 659, wave: 'triangle', gain: 0.28 },
