@@ -70,13 +70,20 @@ function TrickyWord({ word, sound }: { word: { text: string; odd: boolean }[]; s
   );
 }
 
-/** Tricky words: meet the word (odd parts marked), then hear it and find it among a few. */
+/**
+ * Tricky words: meet the word (odd parts marked, said aloud) until she taps on, then the word is hidden and only
+ * spoken while she finds it among a few. The word is never on screen beside its own choice, or the pick is a
+ * matching game, not a reading one.
+ */
 export function TrickyPlay(props: Common) {
   const { ctx, deck, rng, sound, onFinish } = props;
   const { run, submit } = useRun(props, 'choice');
   const [ok, setOk] = useState(false);
   const item = run.slot ? itemOf(run, run.slot.itemId) : null;
   const intro = run.slot?.kind === 'intro';
+  /** The trial whose intro card she has tapped past. Derived, so a new intro never flashes its choices. */
+  const [passed, setPassed] = useState(-1);
+  const meeting = intro && passed !== run.session.asked.length;
   const [choices, setChoices] = useState<string[]>([]);
 
   useEffect(() => {
@@ -97,33 +104,44 @@ export function TrickyPlay(props: Common) {
           ✕
         </button>
       </header>
-      {intro ? (
-        <TrickyWord word={parts} sound={sound} />
-      ) : (
-        <button type="button" className="ss-listen" onClick={() => void ctx.audio.speak(item.answer)} aria-label="Hear the word again">
-          🔊
+      {meeting && <TrickyWord word={parts} sound={sound} />}
+      <button type="button" className="ss-listen" onClick={() => void ctx.audio.speak(item.answer)} aria-label="Hear the word again">
+        🔊
+      </button>
+      {meeting ? (
+        <button
+          type="button"
+          className="pill big ss-go"
+          onClick={() => {
+            setPassed(run.session.asked.length);
+            void ctx.audio.speak(`Find ${item.answer}.`);
+          }}
+          aria-label="Next"
+        >
+          ▶
         </button>
+      ) : (
+        <section className={`ss-choices n${choices.length}`}>
+          {choices.map((c) => (
+            <button
+              key={c}
+              type="button"
+              className={`ss-choice ss-choice-word${copying && c === item.answer ? ' show' : ''}${copying && c !== item.answer ? ' dim' : ''}${ok && c === item.answer ? ' ok' : ''}`}
+              onClick={() => {
+                if (ok) return;
+                const f = submit(c, () => setOk(true));
+                if (f === 'wrong' || f === 'copy-again') {
+                  ctx.audio.play('oops');
+                  window.setTimeout(() => void ctx.audio.speak(item.answer), 300);
+                }
+              }}
+              aria-label={c}
+            >
+              {c}
+            </button>
+          ))}
+        </section>
       )}
-      <section className={`ss-choices n${choices.length}`}>
-        {choices.map((c) => (
-          <button
-            key={c}
-            type="button"
-            className={`ss-choice ss-choice-word${copying && c === item.answer ? ' show' : ''}${copying && c !== item.answer ? ' dim' : ''}${ok && c === item.answer ? ' ok' : ''}`}
-            onClick={() => {
-              if (ok) return;
-              const f = submit(c, () => setOk(true));
-              if (f === 'wrong' || f === 'copy-again') {
-                ctx.audio.play('oops');
-                window.setTimeout(() => void ctx.audio.speak(item.answer), 300);
-              }
-            }}
-            aria-label={c}
-          >
-            {c}
-          </button>
-        ))}
-      </section>
     </main>
   );
 }

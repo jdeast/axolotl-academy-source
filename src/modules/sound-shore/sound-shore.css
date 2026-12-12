@@ -382,3 +382,63 @@
   font-size: 0.95rem;
   opacity: 0.8;
 }
+
+/* Sight-word bingo (K-09) */
+.ss-go-bingo {
+  background: #a8d8ff;
+}
+
+.ss-bingo-icon {
+  display: grid;
+  grid-template-columns: repeat(3, 10px);
+  gap: 3px;
+}
+
+.ss-bingo-icon i {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  background: #fff;
+}
+
+.ss-bingo-icon i:nth-child(odd) {
+  background: #2f6fb0;
+}
+
+.ss-bingo {
+  display: grid;
+  gap: 14px;
+  width: min(92vw, 560px);
+}
+
+.ss-bingo.n2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.ss-bingo.n3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.ss-cell {
+  position: relative;
+  min-height: 96px;
+  padding: 0 6px;
+  font-size: clamp(1.4rem, 5vw, 2.4rem);
+  overflow-wrap: anywhere;
+}
+
+.ss-cell.marked {
+  background: #dcf7cf;
+}
+
+.ss-cell.win {
+  background: #ffe08a;
+  outline: 6px solid #ffb703;
+}
+
+.ss-cell-mark {
+  position: absolute;
+  top: -10px;
+  right: -6px;
+  font-size: 1.8rem;
+}

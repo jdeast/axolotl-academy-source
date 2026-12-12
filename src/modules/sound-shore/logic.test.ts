@@ -4,11 +4,14 @@ import sounds from '../../../content/phonics/sounds.json';
 import tricky from '../../../content/phonics/tricky.json';
 import type { PhonicsData } from '../../learning/phonics';
 import type { Deck, ItemState } from '../../learning/types';
+import { newItemState } from '../../learning/scheduler';
 import { mulberry32 } from '../../platform/rng';
 import {
   CHECK_MAX_MISSES,
   answer,
   applyCheck,
+  bingoPool,
+  bingoTap,
   checkAnswer,
   choiceCount,
   choicesFor,
@@ -19,6 +22,7 @@ import {
   playableTricky,
   playableDeck,
   soundOf,
+  startBingo,
   startCheck,
   startRun,
   summarize,
@@ -145,5 +149,42 @@ describe('tricky words and grown-up mode (T-05)', () => {
     const r = answer(run, parentVerdict(item, true), 1200, 1, rng, 'parent');
     expect(r.trial).toMatchObject({ inputMode: 'parent', correct: true });
     expect(answer(r.run, parentVerdict(itemOf(r.run, r.run.slot!.itemId), false), 900, 2, rng, 'parent').trial.correct).toBe(false);
+  });
+});
+
+describe('sight-word bingo (K-09)', () => {
+  const deck = tricky as Deck;
+  const met = (n: number) => Object.fromEntries(deck.items.slice(0, n).map((it) => [it.id, { ...newItemState(it.id), stage: 1 as const }]));
+
+  it('uses only met words, sized by how many', () => {
+    expect(bingoPool(deck, met(3))).toHaveLength(3);
+    expect(startBingo(bingoPool(deck, met(3)), met(3), mulberry32(1))).toBeNull();
+    expect(startBingo(bingoPool(deck, met(5)), met(5), mulberry32(1))!.size).toBe(2);
+    const b = startBingo(bingoPool(deck, met(20)), met(20), mulberry32(1))!;
+    expect(b.size).toBe(3);
+    expect(new Set(b.cells).size).toBe(9);
+    expect([...b.calls].sort()).toEqual([...b.cells].sort());
+  });
+
+  it('a wrong tap changes nothing; right taps mark until a line wins', () => {
+    let b = startBingo(bingoPool(deck, met(12)), met(12), mulberry32(7))!;
+    const wrong = b.cells.findIndex((id) => id !== b.calls[0]);
+    expect(bingoTap(b, wrong)).toEqual({ bingo: b, correct: false });
+    let taps = 0;
+    while (!b.line) {
+      const r = bingoTap(b, b.cells.indexOf(b.calls[0]));
+      expect(r.correct).toBe(true);
+      b = r.bingo;
+      taps++;
+    }
+    expect(taps).toBeGreaterThanOrEqual(3);
+    expect(b.line!.every((i) => b.marked[i])).toBe(true);
+    expect(b.calls).toEqual([]);
+  });
+
+  it('a 2 by 2 card is won by filling it', () => {
+    let b = startBingo(bingoPool(deck, met(4)), met(4), mulberry32(3))!;
+    for (let i = 0; i < 4; i++) b = bingoTap(b, b.cells.indexOf(b.calls[0])).bingo;
+    expect(b.line).toEqual([0, 1, 2, 3]);
   });
 });

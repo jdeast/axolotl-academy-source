@@ -9,6 +9,7 @@ import type { ModuleProps } from '../../platform/types';
 import lettersDeck from '../../../content/phonics/letters.json';
 import trickyDeck from '../../../content/phonics/tricky.json';
 import wordsDeck from '../../../content/phonics/words.json';
+import { BingoPlay } from './Bingo';
 import { GrownUpRead, TrickyPlay } from './ExtraPlay';
 import phonics from '../../../content/phonics/sounds.json';
 import { LetterTrace } from './LetterTrace';
@@ -16,7 +17,10 @@ import { WordPlay } from './WordPlay';
 import { MIN_WORDS, playableWords } from './words';
 import {
   CHECKED_KEY,
+  SESSION_PEARLS,
   answer,
+  bingoPool,
+  bingoSize,
   applyCheck,
   checkAnswer,
   choiceCount,
@@ -57,6 +61,7 @@ type Screen =
       trickyStates: Record<string, ItemState>;
     }
   | { kind: 'tricky'; deck: Deck; states: Record<string, ItemState> }
+  | { kind: 'bingo'; states: Record<string, ItemState> }
   | { kind: 'grown-up'; deck: Deck; states: Record<string, ItemState> }
   | { kind: 'words'; deck: Deck; states: Record<string, ItemState>; letters: Deck; letterStates: Record<string, ItemState> }
   | { kind: 'check'; deck: Deck; states: Record<string, ItemState>; check: Check; choices: string[]; shownAt: number }
@@ -254,6 +259,20 @@ export default function SoundShore({ ctx }: ModuleProps) {
               ♥
             </button>
           )}
+          {bingoSize(bingoPool(trickyDeck as Deck, screen.trickyStates).length) > 0 && (
+            <button
+              type="button"
+              className="pill big ss-go ss-go-bingo"
+              onClick={() => setScreen({ kind: 'bingo', states: screen.trickyStates })}
+              aria-label="Word bingo"
+            >
+              <span className="ss-bingo-icon" aria-hidden>
+                {Array.from({ length: 9 }, (_, i) => (
+                  <i key={i} />
+                ))}
+              </span>
+            </button>
+          )}
           {screen.words.items.length >= MIN_WORDS && (
             <button
               type="button"
@@ -294,6 +313,26 @@ export default function SoundShore({ ctx }: ModuleProps) {
         play={play}
         rng={rng.current}
         onFinish={(run) => setScreen(finish(run))}
+      />
+    );
+  }
+
+  if (screen.kind === 'bingo') {
+    return (
+      <BingoPlay
+        ctx={ctx}
+        deck={trickyDeck as Deck}
+        states={screen.states}
+        rng={rng.current}
+        onFinish={(won) => {
+          if (won) {
+            ctx.award(SESSION_PEARLS, 'sound-shore bingo');
+            setScreen({ kind: 'summary', deck: trickyDeck as Deck, met: 0, known: 0, pearls: SESSION_PEARLS });
+          } else {
+            setScreen({ kind: 'loading' });
+            setReload((n) => n + 1);
+          }
+        }}
       />
     );
   }

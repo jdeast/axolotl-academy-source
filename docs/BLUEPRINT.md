@@ -121,6 +121,7 @@ from the app alone (T1); it is worth building because it reuses the Phase 1 engi
 - [x] **K-06 Code Path.** Spec: M, code-path. *Accept:* every level is solved by its solution within its card limit.
 - [x] **K-07 Rhythm Echo.** Spec: M, rhythm-echo. *Accept:* rhythms judged at any speed; a slip never ends the game.
 - [x] **K-08 Levels by age and mastery.** One ladder rule for games and learn decks: harder levels open by age or by three wins at the hardest open one (✨); levels three years below her age are hidden; outgrown modules hide; a grown-up shows them again per child (🙈 Too-easy things). Spec: A, "Level ladders". *Accept:* `levels.test.ts`, `placement.test.ts`, and the registry's easy ages match each ladder.
+- [x] **K-09 Sight-word bingo + tricky intro fix.** Spec: M, sound-shore (Tricky words, Word bingo). *Accept:* bingo logic tested (met words only, card size, wrong tap changes nothing, line wins); the tricky-word intro no longer shows the word beside its choices.
 
 ## Deviation log
 

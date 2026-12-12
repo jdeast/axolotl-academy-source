@@ -208,3 +208,62 @@ export function playableTricky(tricky: Deck, openGroups: string[]): Deck {
 export const parentVerdict = (item: Item, right: boolean) => (right ? item.answer : '');
 
 export type { PhonicsData };
+
+// ---- sight-word bingo (K-09) -------------------------------------------------------------------------------------
+
+/**
+ * Only words she has met are on the card (a word is introduced with its model before it is asked, principle 6). Nine
+ * or more make a 3 by 3 card won by a line; four to eight make a 2 by 2 card won by filling it.
+ */
+export function bingoSize(metCount: number): 0 | 2 | 3 {
+  return metCount >= 9 ? 3 : metCount >= 4 ? 2 : 0;
+}
+
+export const bingoPool = (tricky: Deck, states: Record<string, ItemState>) => tricky.items.filter((it) => (states[it.id]?.stage ?? 0) > 0);
+
+export interface Bingo {
+  size: 2 | 3;
+  /** Item ids, row by row. */
+  cells: string[];
+  marked: boolean[];
+  /** Words still to call (item ids); the first is the one being called. Every call is on the card. */
+  calls: string[];
+  /** The winning cells, once there are some. */
+  line: number[] | null;
+}
+
+/** A card of the words least known (lowest stage, then fewest seen), placed and called in shuffled order. */
+export function startBingo(pool: Item[], states: Record<string, ItemState>, rng: Rng): Bingo | null {
+  const size = bingoSize(pool.length);
+  if (!size) return null;
+  const rank = (id: string) => (states[id]?.stage ?? 0) * 1000 + (states[id]?.seen ?? 0);
+  const chosen = shuffle(pool, rng)
+    .sort((a, b) => rank(a.id) - rank(b.id))
+    .slice(0, size * size)
+    .map((it) => it.id);
+  const cells = shuffle(chosen, rng);
+  return { size, cells, marked: cells.map(() => false), calls: shuffle(chosen, rng), line: null };
+}
+
+export function bingoLines(size: number): number[][] {
+  const idx = [...Array(size).keys()];
+  if (size === 2) return [[0, 1, 2, 3]];
+  return [
+    ...idx.map((r) => idx.map((c) => r * size + c)),
+    ...idx.map((c) => idx.map((r) => r * size + c)),
+    idx.map((i) => i * size + i),
+    idx.map((i) => i * size + size - 1 - i),
+  ];
+}
+
+/**
+ * She taps a cell for the word being called. Right: it is marked and the next word is called (or the card is won).
+ * Wrong: nothing changes; the screen then shows the right cell for her to copy.
+ */
+export function bingoTap(b: Bingo, cell: number): { bingo: Bingo; correct: boolean } {
+  const called = b.calls[0];
+  if (b.line || called === undefined || b.cells[cell] !== called) return { bingo: b, correct: false };
+  const marked = b.marked.map((m, i) => m || i === cell);
+  const line = bingoLines(b.size).find((l) => l.every((i) => marked[i])) ?? null;
+  return { bingo: { ...b, marked, calls: line ? [] : b.calls.slice(1), line }, correct: true };
+}
