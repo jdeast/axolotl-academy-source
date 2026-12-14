@@ -209,3 +209,69 @@
     animation: none;
   }
 }
+
+/* Against the robot */
+.dg-modes {
+  display: flex;
+  gap: 8px;
+}
+
+.dg-mode {
+  font-size: 1.8rem;
+  min-width: 72px;
+  justify-content: center;
+}
+
+.dg-mode[aria-checked='true'] {
+  box-shadow: 0 0 0 4px var(--accent);
+}
+
+.dg-robot-say {
+  margin: 0;
+  align-self: center;
+  padding: 6px 20px;
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: clamp(1.4rem, 4vw, 2rem);
+  font-weight: 800;
+}
+
+.dg-robot-say.right {
+  background: #dcf7cf;
+}
+
+.dg-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+.dg-choice {
+  flex-direction: column;
+  justify-content: center;
+  min-width: 110px;
+  min-height: 96px;
+  padding: 6px 14px;
+  gap: 0;
+}
+
+.dg-choice.dim {
+  opacity: 0.35;
+}
+
+.dg-choice-pic {
+  font-size: 2.6rem;
+  line-height: 1.1;
+}
+
+.dg-choice-word {
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+
+.dg-choice-word.small {
+  font-size: 1rem;
+}

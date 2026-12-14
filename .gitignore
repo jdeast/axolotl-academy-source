@@ -7,3 +7,6 @@ zz-*
 # API keys for build-time AI tools
 credentials/
 tools/drafts/
+
+# Quick, Draw! download cache for tools/make-robot-doodles.py
+tools/.quickdraw-cache/

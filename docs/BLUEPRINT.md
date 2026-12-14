@@ -122,6 +122,7 @@ from the app alone (T1); it is worth building because it reuses the Phase 1 engi
 - [x] **K-07 Rhythm Echo.** Spec: M, rhythm-echo. *Accept:* rhythms judged at any speed; a slip never ends the game.
 - [x] **K-08 Levels by age and mastery.** One ladder rule for games and learn decks: harder levels open by age or by three wins at the hardest open one (✨); levels three years below her age are hidden; outgrown modules hide; a grown-up shows them again per child (🙈 Too-easy things). Spec: A, "Level ladders". *Accept:* `levels.test.ts`, `placement.test.ts`, and the registry's easy ages match each ladder.
 - [x] **K-09 Sight-word bingo + tricky intro fix.** Spec: M, sound-shore (Tricky words, Word bingo). *Accept:* bingo logic tested (met words only, card size, wrong tap changes nothing, line wins); the tricky-word intro no longer shows the word beside its choices.
+- [x] **G-11 Doodle Guess against a robot.** It draws real doodles for her to guess; it guesses her drawing out loud with an offline recognizer. Spec: M, doodle-guess. *Accept:* `robot.test.ts` (trainer parity, the robot recognizes its own doodles, guesses only allowed words).
 
 ## Deviation log
 
@@ -218,3 +219,4 @@ Add one line per task when the implementation differs from the spec.
 
 - Profiles: an optional "Say it like" spelling (`Profile.sayName`, `spokenName()` in `profiles.ts`) for names the device voice mispronounces; the greeting and the arcade-limit line use it. Set in setup or the grown-up area, with a 🔊 test button. Stored on the device only.
 - Pip's Pond: bought decor goes straight into the pond (`buyDecor`) and the view jumps to it; a bought squishy jumps to the shelf. Reason: bought decor used to wait in the basket strip and looked lost. The shop and shelf stay shut until her saved pond has loaded, so a purchase can never save over it.
+- G-11: the recognizer is a plain 784 → 192 → 121 network (54% first guess, 74% in the top three on held-out doodles across all 121 words; the game only guesses among one level's words, and re-guesses after every line). If it guesses badly in play, a small CNN is the next step. "fire" (easy) and "campfire" (medium) map to the same dataset category, so neither got doodles and the robot skips them, as it does "dragon"; the next run of the tool should drop the duplicate. Raw downloads are not committed (`tools/.quickdraw-cache/`, gitignored).

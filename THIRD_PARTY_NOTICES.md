@@ -81,3 +81,11 @@ as packaged in world-atlas 2.0.2 (https://github.com/topojson/world-atlas), proj
 > AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
 > PERFORMANCE OF THIS SOFTWARE.
 
+
+## Quick, Draw! dataset (content/doodle-guess/robot-doodles.json, content/doodle-guess/robot-model.json)
+
+The Doodle Guess robot's drawings are a selection of player doodles from the Quick, Draw! dataset by Google,
+https://github.com/googlecreativelab/quickdraw-dataset, and its recognizer is a small network trained on that dataset by
+`tools/make-robot-doodles.py`. The doodles are selected and the network is derived from the data; the dataset is made
+available under the Creative Commons Attribution 4.0 International license,
+https://creativecommons.org/licenses/by/4.0/.
