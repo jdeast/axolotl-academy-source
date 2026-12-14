@@ -1,10 +1,11 @@
 import { describe, expect, it } from 'vitest';
+import colors from '../../../content/doodle-guess/robot-colors.json';
 import doodles from '../../../content/doodle-guess/robot-doodles.json';
 import model from '../../../content/doodle-guess/robot-model.json';
 import words from '../../../content/doodle-guess/words.json';
 import { mulberry32 } from '../../platform/rng';
 import type { WordLists } from './logic';
-import { choicesFor, drawDuration, drawnBy, fromLines, guess, loadNet, logits, rasterize, robotSays, simplify, type RobotModel, type Strokes } from './robot';
+import { choicesFor, colorize, drawDuration, drawnBy, fromLines, guess, isClosed, loadNet, logits, rasterize, robotSays, simplify, type RobotModel, type Strokes } from './robot';
 
 const M = model as RobotModel;
 const D = doodles as unknown as Record<string, Strokes[]>;
@@ -95,5 +96,35 @@ describe('drawing helpers', () => {
     expect(c).toHaveLength(4);
     expect(new Set(c).size).toBe(4);
     expect(c).toContain('cat');
+  });
+});
+
+describe('the robot colors in', () => {
+  const ring: [number[], number[]] = [
+    [100, 150, 150, 100, 102],
+    [100, 100, 150, 150, 104],
+  ];
+  const line: [number[], number[]] = [
+    [0, 255],
+    [10, 12],
+  ];
+  const dot: [number[], number[]] = [
+    [5, 6, 7, 5],
+    [5, 6, 5, 5],
+  ];
+  it('fills only shapes whose ends meet and are big enough', () => {
+    expect(isClosed(ring)).toBe(true);
+    expect(isClosed(line)).toBe(false);
+    expect(isClosed(dot)).toBe(false);
+    expect(isClosed([[100, 200, 200, 100], [100, 100, 200, 200]])).toBe(false);
+  });
+  it('gives the biggest stroke the main color and the rest the palette in turn', () => {
+    const c = colorize([line, ring, dot, line], ['red', 'green', 'brown']);
+    expect(c.map((x) => x.color)).toEqual(['green', 'red', 'brown', 'green']);
+    expect(c.map((x) => x.fill)).toEqual([false, true, false, false]);
+    expect(colorize([ring, dot], ['blue']).map((x) => x.color)).toEqual(['blue', 'blue']);
+  });
+  it('has a palette for every word the robot draws', () => {
+    for (const w of Object.keys(doodles)) expect((colors as Record<string, string[]>)[w]?.length, w).toBeGreaterThan(0);
   });
 });

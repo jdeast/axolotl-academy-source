@@ -1,14 +1,16 @@
 import { useEffect, useRef, useState } from 'react';
 import { strokePath } from '../../platform/draw/strokes';
 import type { Rng } from '../../platform/rng';
+import colors from '../../../content/doodle-guess/robot-colors.json';
 import doodles from '../../../content/doodle-guess/robot-doodles.json';
 import model from '../../../content/doodle-guess/robot-model.json';
 import type { Level, Word } from './logic';
-import { choicesFor, drawDuration, drawnBy, fromLines, guess, loadNet, robotSays, type Net, type RobotModel, type Strokes } from './robot';
+import { choicesFor, colorize, drawDuration, drawnBy, fromLines, guess, loadNet, robotSays, type Net, type RobotModel, type Strokes } from './robot';
 
 // Playing against the robot: it draws and she guesses from a few pictures, or she draws and it guesses out loud.
 
 const DOODLES = doodles as unknown as Record<string, Strokes[]>;
+const COLORS = colors as Record<string, string[]>;
 const CLASSES = new Set((model as RobotModel).classes);
 let net: Net | null = null;
 const robotNet = () => (net ??= loadNet(model as RobotModel));
@@ -17,7 +19,6 @@ const robotNet = () => (net ??= loadNet(model as RobotModel));
 export const ROBOT_LEVELS: Level[] = ['easy', 'medium'];
 export const robotWords = (list: Word[]) => list.filter((w) => CLASSES.has(w.word) && DOODLES[w.word]?.length);
 
-const INK = '#212121';
 const CHOICES = 4;
 
 /** Logical canvas size, as in the drawing screen. */
@@ -67,6 +68,7 @@ export function RobotDraw({
     const k = (Math.min(W, H) * 0.8) / 255;
     const ox = (W - 255 * k) / 2;
     const oy = (H - 255 * k) / 2;
+    const look = colorize(drawing, COLORS[word.word] ?? []);
     const total = drawDuration(drawing);
     const start = performance.now() + 1200;
     let frame = 0;
@@ -74,14 +76,19 @@ export function RobotDraw({
       g.setTransform(scale, 0, 0, scale, 0, 0);
       g.fillStyle = '#ffffff';
       g.fillRect(0, 0, W, H);
-      for (const [xs, ys] of drawnBy(drawing, now - start)) {
-        strokePath(
-          g,
-          xs.map((x, i) => ({ x: ox + x * k, y: oy + ys[i] * k })),
-          14,
-          INK,
-        );
-      }
+      const shown = drawnBy(drawing, now - start).map(([xs, ys]) => xs.map((x, i) => ({ x: ox + x * k, y: oy + ys[i] * k })));
+      // A closed shape is colored in once its stroke is finished, under all the lines.
+      shown.forEach((pts, i) => {
+        if (!look[i].fill || pts.length < drawing[i][0].length) return;
+        g.beginPath();
+        pts.forEach((p, j) => (j ? g.lineTo(p.x, p.y) : g.moveTo(p.x, p.y)));
+        g.closePath();
+        g.globalAlpha = 0.45;
+        g.fillStyle = look[i].color;
+        g.fill();
+        g.globalAlpha = 1;
+      });
+      shown.forEach((pts, i) => strokePath(g, pts, 14, look[i].color));
       if (now - start < total) frame = requestAnimationFrame(paint);
     };
     frame = requestAnimationFrame(paint);

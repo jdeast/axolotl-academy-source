@@ -230,3 +230,40 @@ export function choicesFor(answer: string, pool: readonly string[], n: number, r
   }
   return out;
 }
+
+// ---- the robot colors in -----------------------------------------------------------------------------------------
+
+export interface StrokeColor {
+  color: string;
+  /** Closed shapes are colored in. */
+  fill: boolean;
+}
+
+/** Smallest shape worth coloring in, on the 0..255 box. */
+const MIN_FILL = 18;
+
+/** A stroke whose ends meet (or nearly) around a shape big enough to color in. */
+export function isClosed([xs, ys]: [number[], number[]]): boolean {
+  if (xs.length < 4) return false;
+  const w = Math.max(...xs) - Math.min(...xs);
+  const h = Math.max(...ys) - Math.min(...ys);
+  if (w < MIN_FILL || h < MIN_FILL) return false;
+  const gap = Math.hypot(xs[0] - xs[xs.length - 1], ys[0] - ys[xs.length - 1]);
+  return gap <= Math.max(18, 0.35 * Math.max(w, h));
+}
+
+/**
+ * Colors for the robot's doodle from its word's palette: the biggest stroke (usually the body) takes the main color,
+ * the others take the rest of the palette in turn, and closed shapes are colored in.
+ */
+export function colorize(d: Strokes, palette: readonly string[]): StrokeColor[] {
+  const main = palette[0] ?? '#212121';
+  const rest = palette.length > 1 ? palette.slice(1) : [main];
+  const area = ([xs, ys]: [number[], number[]]) => (Math.max(...xs) - Math.min(...xs)) * (Math.max(...ys) - Math.min(...ys));
+  let big = 0;
+  d.forEach((s, i) => {
+    if (area(s) > area(d[big])) big = i;
+  });
+  let k = 0;
+  return d.map((s, i) => ({ color: i === big ? main : rest[k++ % rest.length], fill: isClosed(s) }));
+}
