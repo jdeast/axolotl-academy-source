@@ -130,3 +130,18 @@
   background: var(--bg-2);
   color: var(--ink-on-bg);
 }
+
+.setup-say {
+  display: flex;
+  gap: 8px;
+}
+
+.setup-say input {
+  flex: 1;
+  min-width: 0;
+}
+
+.setup-field small {
+  font-weight: 400;
+  opacity: 0.75;
+}

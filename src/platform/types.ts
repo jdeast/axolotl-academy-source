@@ -12,6 +12,8 @@ export type Category = 'learn' | 'create' | 'play' | 'calm' | 'read';
 export interface Profile {
   id: string;
   name: string;
+  /** How the voice should say the name when it gets it wrong (a sounds-like spelling); `spokenName` falls back to name. */
+  sayName?: string;
   birthYear: number;
   /** Emoji from AVATARS in profiles.ts; skin art replaces it later (X-06). */
   avatar: string;

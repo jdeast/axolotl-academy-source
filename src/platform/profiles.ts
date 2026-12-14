@@ -16,6 +16,8 @@ export const ARCADE_MINUTES = { min: 5, max: 120, step: 5 };
 
 export interface ProfileInput {
   name: string;
+  /** Optional sounds-like spelling for the voice. */
+  sayName?: string;
   birthYear: number;
   avatar: string;
   color: string;
@@ -46,10 +48,17 @@ export function validateProfile(input: ProfileInput, existing: Profile[], year: 
   return errors;
 }
 
+/** The sounds-like spelling, only when one was given. */
+const sayNameOf = (x: { sayName?: string }) => (x.sayName?.trim() ? { sayName: x.sayName.trim() } : {});
+
+/** What the voice says for her name: the sounds-like spelling if the grown-up gave one. */
+export const spokenName = (p: Pick<Profile, 'name' | 'sayName'>) => p.sayName?.trim() || p.name;
+
 export function makeProfile(input: ProfileInput, id: string): Profile {
   return {
     id,
     name: input.name.trim(),
+    ...sayNameOf(input),
     birthYear: input.birthYear,
     avatar: input.avatar,
     color: input.color,
@@ -63,6 +72,8 @@ export function makeProfile(input: ProfileInput, id: string): Profile {
 /** Applies edited details to an existing profile, keeping its id and settings. */
 export const withInput = (p: Profile, input: ProfileInput): Profile => ({
   ...p,
+  sayName: undefined,
+  ...sayNameOf(input),
   name: input.name.trim(),
   birthYear: input.birthYear,
   avatar: input.avatar,
@@ -71,6 +82,7 @@ export const withInput = (p: Profile, input: ProfileInput): Profile => ({
 
 export const inputOf = (p: Profile): ProfileInput => ({
   name: p.name,
+  ...sayNameOf(p),
   birthYear: p.birthYear,
   avatar: p.avatar,
   color: p.color,

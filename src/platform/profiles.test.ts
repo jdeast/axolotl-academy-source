@@ -20,6 +20,7 @@ import {
   visibleModules,
   setShowEasy,
   showsEasyFor,
+  spokenName,
   type ProfileInput,
 } from './profiles';
 import { createStorage, memoryBackend } from './storage';
@@ -183,5 +184,18 @@ describe('editing the list', () => {
     expect(edited).toMatchObject({ id: 'a', name: 'Mia', enabledModules: ['x'] });
     expect(replaceProfile([a, b], edited).map((p) => p.name)).toEqual(['Mia', 'Ada']);
     expect(removeProfile([a, b], 'a').map((p) => p.id)).toEqual(['b']);
+  });
+});
+
+describe('spoken name', () => {
+  it('says the sounds-like spelling when given, else the name', () => {
+    const p = makeProfile(input({ sayName: '  Meera ' }), 'a');
+    expect(p.sayName).toBe('Meera');
+    expect(spokenName(p)).toBe('Meera');
+    expect(inputOf(p).sayName).toBe('Meera');
+    const cleared = withInput(p, input({ sayName: ' ' }));
+    expect(cleared.sayName).toBeUndefined();
+    expect(spokenName(cleared)).toBe('Mira');
+    expect('sayName' in makeProfile(input(), 'b')).toBe(false);
   });
 });

@@ -1,6 +1,7 @@
 import { AVATAR_COLORS, AVATARS, MAX_AGE, MAX_NAME, MIN_AGE, ageOf, type ProfileError, type ProfileInput } from './profiles';
 import './profile-setup.css';
 import { Avatar } from './Avatar';
+import { speak } from './audio';
 
 // Name, birth year, animal, and color. Shared by first-run setup and the parent area.
 
@@ -40,6 +41,30 @@ export function ProfileForm({
           onKeyDown={(e) => e.key === 'Enter' && onSubmit?.()}
         />
       </label>
+
+      <div className="setup-field">
+        <span>Say it like</span>
+        <div className="setup-say">
+          <input
+            value={form.sayName ?? ''}
+            maxLength={40}
+            autoComplete="off"
+            placeholder="Optional"
+            aria-label="Say it like"
+            onChange={(e) => patch({ sayName: e.target.value })}
+          />
+          <button
+            type="button"
+            className="pill"
+            aria-label="Hear the name"
+            disabled={!(form.sayName?.trim() || form.name.trim())}
+            onClick={() => void speak(form.sayName?.trim() || form.name.trim(), undefined, { force: true })}
+          >
+            🔊
+          </button>
+        </div>
+        <small>If the voice says the name wrong, spell it the way it sounds (for example Shawn for Sean). Tap 🔊 to check.</small>
+      </div>
 
       <div className="setup-field">
         <span>Born in</span>

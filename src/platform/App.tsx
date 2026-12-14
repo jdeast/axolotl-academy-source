@@ -11,7 +11,7 @@ import { JOURNEY_KEY, advance, normalizeJourney, type JourneyData, type JourneyS
 import { JourneyView } from './JourneyView';
 import { ArcadeLimit, type LimitReason } from './ArcadeLimit';
 import { TICK_MS, countedPlayMs, shouldWarn } from './economy';
-import { loadProfiles, saveProfiles, visibleModules } from './profiles';
+import { loadProfiles, saveProfiles, spokenName, visibleModules } from './profiles';
 import { setSafeToUpdate } from './pwa';
 import { modules } from './registry';
 import { applySkin, getSkin, skinApi } from './skins';
@@ -227,7 +227,7 @@ export function App() {
           <ArcadeLimit
             overlay
             reason={arcadeBlock}
-            name={profile.name}
+            name={spokenName(profile)}
             audio={audioApi}
             onHome={() => {
               setArcadeBlock(null);
@@ -245,7 +245,7 @@ export function App() {
       <main className="screen center">
         <ArcadeLimit
           reason={arcadeBlock}
-          name={profile.name}
+          name={spokenName(profile)}
           audio={audioApi}
           onHome={() => setArcadeBlock(null)}
           onLearn={
@@ -274,7 +274,7 @@ export function App() {
   const visible = visibleModules(modules, profile, new Date().getFullYear());
   const greet = () => {
     setPipHop((h) => h + 1);
-    void audioApi.speak(`Hi ${profile.name}!`);
+    void audioApi.speak(`Hi ${spokenName(profile)}!`);
   };
 
   return (
