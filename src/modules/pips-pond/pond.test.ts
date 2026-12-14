@@ -5,6 +5,7 @@ import { validateCatalog, type SquishyCatalog } from './logic';
 import {
   BOUNDS,
   addOwned,
+  buyDecor,
   canAfford,
   drawOrder,
   emptyPond,
@@ -43,6 +44,17 @@ describe('buying', () => {
     let s = addOwned(emptyPond(), 'rock');
     s = addOwned(s, 'rock');
     expect(s.owned).toEqual({ rock: 2 });
+  });
+});
+
+describe('buying decor', () => {
+  it('goes straight into the pond, spread out, and stays after a save and load', () => {
+    let s = buyDecor(emptyPond(), 'rock', 'a');
+    s = buyDecor(s, 'rock', 'b');
+    expect(s.owned).toEqual({ rock: 2 });
+    expect(s.layout.map((p) => p.uid)).toEqual(['a', 'b']);
+    expect(s.layout[0].x).not.toBe(s.layout[1].x);
+    expect(normalizePond(JSON.parse(JSON.stringify(s)))).toEqual(s);
   });
 });
 

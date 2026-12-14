@@ -4,7 +4,7 @@ import type { ModuleProps } from '../../platform/types';
 import decorData from '../../../content/pond/decor.json';
 import catalogData from '../../../content/squishies/squishies.json';
 import { ownedSquishies, type SquishyCatalog } from './logic';
-import { POND_KEY, addOwned, emptyPond, normalizePond, type DecorItem, type PondState } from './pond';
+import { POND_KEY, buyDecor, emptyPond, normalizePond, type DecorItem, type PondState } from './pond';
 import { PondScene } from './PondScene';
 import { Shop } from './Shop';
 import { SquishyToy } from './SquishyToy';
@@ -26,6 +26,8 @@ export default function PipsPond({ ctx }: ModuleProps) {
   const [bought, setBought] = useState<string[]>([]);
   const [pond, setPond] = useState<PondState>(emptyPond);
   const [hop, setHop] = useState(0);
+  /** Her saved pond and squishies are in. Until then the shop stays shut, so a purchase never saves over them. */
+  const [loaded, setLoaded] = useState(false);
 
   useEffect(() => {
     let live = true;
@@ -33,6 +35,7 @@ export default function PipsPond({ ctx }: ModuleProps) {
       if (!live) return;
       setBought(Array.isArray(b) ? b : []);
       setPond(normalizePond(p));
+      setLoaded(true);
     });
     return () => {
       live = false;
@@ -47,7 +50,7 @@ export default function PipsPond({ ctx }: ModuleProps) {
   const owned = ownedSquishies(catalog, bought);
 
   const nav = (v: View, icon: string, label: string) => (
-    <button type="button" className={`pill${view === v ? ' on' : ''}`} aria-label={label} aria-pressed={view === v} onClick={() => setView(v)}>
+    <button type="button" className={`pill${view === v ? ' on' : ''}`} aria-label={label} aria-pressed={view === v} disabled={!loaded} onClick={() => setView(v)}>
       {icon}
     </button>
   );
@@ -86,7 +89,7 @@ export default function PipsPond({ ctx }: ModuleProps) {
         </section>
       )}
 
-      {view === 'shop' && (
+      {view === 'shop' && loaded && (
         <Shop
           ctx={ctx}
           decor={decorList}
@@ -94,11 +97,14 @@ export default function PipsPond({ ctx }: ModuleProps) {
           ownedSquishies={new Set(owned.map((s) => s.id))}
           ownedDecor={pond.owned}
           onBuy={(p) => {
-            if (p.type === 'decor') savePond(addOwned(pond, p.item.id));
-            else {
+            if (p.type === 'decor') {
+              savePond(buyDecor(pond, p.item.id, `${p.item.id}-${Date.now().toString(36)}-${pond.layout.length}`));
+              setView('pond');
+            } else {
               const next = [...bought, p.item.id];
               setBought(next);
               void ctx.store.set(BOUGHT_KEY, next);
+              setView('shelf');
             }
           }}
         />

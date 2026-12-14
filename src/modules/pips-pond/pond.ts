@@ -62,6 +62,15 @@ export function addOwned(s: PondState, itemId: string): PondState {
   return { ...s, owned: { ...s.owned, [itemId]: (s.owned[itemId] ?? 0) + 1 } };
 }
 
+/**
+ * Buying decor puts it straight into the pond (spread across the sand), so she sees what she bought. It can still be
+ * dragged to the basket.
+ */
+export function buyDecor(s: PondState, itemId: string, uid: string): PondState {
+  const n = s.layout.length;
+  return place(addOwned(s, itemId), itemId, uid, 0.15 + ((n * 0.17) % 0.7), 0.82);
+}
+
 /** Owned and not yet in the pond, per item. */
 export function inventory(s: PondState): Record<string, number> {
   const left: Record<string, number> = { ...s.owned };
