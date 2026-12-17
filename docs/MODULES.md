@@ -125,6 +125,17 @@ An original draw-and-guess party game for passing the tablet around. Not an arca
 
 ---
 
+## dont-say-it (play, age 5+): family describe-and-guess game
+
+An original pass-the-tablet word game in the describe-it-without-the-obvious-words genre. Played together, so not an arcade game.
+
+- **Levels**: easy, medium, hard tiles (🐱 🟢, 🔤 🟡🟡, 🧠 🔴🔴🔴); the starting choice follows age (under 7 easy, under 10 medium), and the last pick is remembered. Cards are data in `content/dont-say-it/cards.json`: a secret word and 3 (easy), 4 (medium), or 5 (hard) banned words. Easy secret words always have an emoji picture, and their banned words do when one fits, so a describer who cannot read yet still knows the word; 🔊 reads the card ("frog. Don't say: green, jump, lily pad").
+- **A turn**: the 🙈 screen hands the tablet to the clue giver (🗣️ 👀), then a card: the secret word on yellow with the 🚫 words below. Everyone else guesses out loud. ✅ when someone gets it, 🚫 if a banned word slipped out (a soft oops), ⏭️ to skip; each deals the next card. The turn ends at 🏁 or when the optional ⏳ sand timer (off, 1:00, 1:30, 2:00) runs out, showing ✅ / 🚫 / ⏭️ for that turn, then 🔁 🗣️ for the next clue giver.
+- **No pressure**: no score kept between turns or visits, nothing lost.
+- Cards are dealt from a shuffled deck per level, saved in `ctx.store`, so every card comes up once before any repeats. Pure `logic.ts`: card checks (pictures on easy, banned count, no self-ban or repeats), level by age, deck, turn tally, sand timer.
+
+---
+
 ## pips-pond (play/home, age 3+): Pip's world
 
 Pip the axolotl is the host of the whole app and has a pond to look after. This is where rewards live.

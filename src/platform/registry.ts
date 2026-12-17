@@ -182,6 +182,14 @@ export const modules: ModuleManifest[] = [
     load: () => import('../modules/doodle-guess/DoodleGuess'),
   },
   {
+    id: 'dont-say-it',
+    title: "Don't Say It!",
+    icon: '🤐',
+    category: 'play',
+    minAge: 5,
+    load: () => import('../modules/dont-say-it/DontSayIt'),
+  },
+  {
     id: 'rhythm-echo',
     title: 'Rhythm Echo',
     icon: '🥁',

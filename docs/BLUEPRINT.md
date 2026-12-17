@@ -124,6 +124,7 @@ from the app alone (T1); it is worth building because it reuses the Phase 1 engi
 - [x] **K-09 Sight-word bingo + tricky intro fix.** Spec: M, sound-shore (Tricky words, Word bingo). *Accept:* bingo logic tested (met words only, card size, wrong tap changes nothing, line wins); the tricky-word intro no longer shows the word beside its choices.
 - [x] **G-11 Doodle Guess against a robot.** It draws real doodles for her to guess; it guesses her drawing out loud with an offline recognizer. Spec: M, doodle-guess. *Accept:* `robot.test.ts` (trainer parity, the robot recognizes its own doodles, guesses only allowed words).
 - [x] **G-12 The robot draws in color.** A palette per word; the main stroke and closed shapes are colored in. Spec: M, doodle-guess. *Accept:* `robot.test.ts` (fills only closed shapes, palette order, a palette for every robot word).
+- [x] **G-13 Don't Say It!** A family describe-the-word game: a secret word and the words you can't say; 102 cards over three levels, easy ones with pictures. Spec: M, dont-say-it. *Accept:* `logic.test.ts` (every card passes the checks, deck, tally, timer).
 
 ## Deviation log
 
