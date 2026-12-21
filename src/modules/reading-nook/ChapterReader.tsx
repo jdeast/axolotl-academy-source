@@ -161,8 +161,11 @@ export function ChapterReader({
     save({ ...state, position: { chapter: chapterIndex, page } });
   };
 
+  // Turns count from the page on screen, not the saved one, which may be past the end. While a chapter loads its page
+  // count is not known yet, so turns wait.
   const next = () => {
-    if (pos.page + 1 < pages) return moveTo(pos.chapter, pos.page + 1);
+    if (!chapter) return;
+    if (page + 1 < pages) return moveTo(pos.chapter, page + 1);
     if (pos.chapter + 1 < book.chapters.length) return moveTo(pos.chapter + 1, 0);
     // The end of the book.
     bookTime();
@@ -179,8 +182,9 @@ export function ChapterReader({
   };
   const prev = () => {
     if (done) return setDone(false);
-    if (pos.page > 0) return moveTo(pos.chapter, pos.page - 1);
-    if (pos.chapter > 0) return moveTo(pos.chapter - 1, 9999); // clamped to the last page below
+    if (!chapter) return;
+    if (page > 0) return moveTo(pos.chapter, page - 1);
+    if (pos.chapter > 0) return moveTo(pos.chapter - 1, 9999); // shown as the last page (see `page`)
   };
 
   // A position past the end (after resizing or going back a chapter) lands on the last page.

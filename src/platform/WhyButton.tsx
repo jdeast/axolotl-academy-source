@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { AudioApi } from './types';
 import type { Tutor, TutorRequest } from './tutor';
 import './why-button.css';
@@ -10,7 +10,13 @@ export function WhyButton({ tutor, audio, request }: { tutor: Tutor; audio: Audi
   const [text, setText] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const key = `${request.question}|${request.answer}|${request.given ?? ''}`;
-  useEffect(() => setText(null), [key]);
+  // Goes up when the question changes or the button goes away, so a slow answer to an old question is dropped.
+  const turn = useRef(0);
+  useEffect(() => {
+    setText(null);
+    setBusy(false);
+    return () => void turn.current++;
+  }, [key]);
 
   const ask = async () => {
     if (text) {
@@ -18,7 +24,9 @@ export function WhyButton({ tutor, audio, request }: { tutor: Tutor; audio: Audi
       return;
     }
     setBusy(true);
+    const asked = turn.current;
     const r = await tutor.explain(request);
+    if (asked !== turn.current) return;
     setBusy(false);
     setText(r.text);
     void audio.speak(r.text);

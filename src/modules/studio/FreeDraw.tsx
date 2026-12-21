@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type { ModuleProps } from '../../platform/types';
 import {
   PALETTE,
@@ -16,7 +16,7 @@ import {
   type Point,
   type Stroke,
 } from './logic';
-import { drawStroke, redraw, toPng } from './render';
+import { createPainter, drawStroke, toPng } from './render';
 import { saveArt } from './saveArt';
 
 // Free draw: brushes, sizes, 24 colors plus a custom one, undo/redo, save to the gallery.
@@ -45,6 +45,7 @@ export function FreeDraw({ ctx, onBack }: { ctx: ModuleProps['ctx']; onBack: () 
   const current = useRef<Stroke | null>(null);
   const raw = useRef<Point | null>(null);
   const scale = Math.min(2, typeof devicePixelRatio === 'number' ? devicePixelRatio : 1);
+  const paint = useMemo(() => createPainter(W, H, scale), [scale]);
 
   // Backing stores at device resolution; drawing code uses logical units.
   useEffect(() => {
@@ -59,8 +60,8 @@ export function FreeDraw({ ctx, onBack }: { ctx: ModuleProps['ctx']; onBack: () 
   // Re-render the finished picture whenever history changes (undo, redo, clear).
   useEffect(() => {
     const g = base.current?.getContext('2d');
-    if (g) redraw(g, visibleStrokes(history), W, H);
-  }, [history]);
+    if (g) paint(g, visibleStrokes(history));
+  }, [history, paint]);
 
   const toLogical = (e: { clientX: number; clientY: number }): Point => {
     const r = live.current!.getBoundingClientRect();
@@ -73,7 +74,7 @@ export function FreeDraw({ ctx, onBack }: { ctx: ModuleProps['ctx']; onBack: () 
     if (s.brush === 'eraser') {
       // The eraser works on the finished picture directly so you see what it removes.
       const g = base.current!.getContext('2d')!;
-      redraw(g, [...visibleStrokes(history), s], W, H);
+      paint(g, [...visibleStrokes(history), s]);
       return;
     }
     const g = live.current!.getContext('2d')!;

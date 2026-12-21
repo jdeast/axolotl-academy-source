@@ -32,7 +32,9 @@ export function SoundRecorder({ onBack }: { onBack: () => void }) {
       const chunks: Blob[] = [];
       const r = new MediaRecorder(stream);
       r.ondataavailable = (e) => chunks.push(e.data);
+      let limit = 0;
       r.onstop = async () => {
+        clearTimeout(limit);
         stream.getTracks().forEach((t) => t.stop());
         stop.current = null;
         const blob = new Blob(chunks, { type: r.mimeType || 'audio/webm' });
@@ -47,7 +49,7 @@ export function SoundRecorder({ onBack }: { onBack: () => void }) {
       r.start();
       setBusy(id);
       setError(undefined);
-      setTimeout(() => stop.current?.(), MAX_MS);
+      limit = window.setTimeout(() => r.state === 'recording' && r.stop(), MAX_MS);
     } catch {
       setBusy(null);
       setError('The microphone is blocked. Allow it in the browser settings and try again.');
@@ -78,7 +80,7 @@ export function SoundRecorder({ onBack }: { onBack: () => void }) {
       </header>
       <section className="parent-card">
         <p className="parent-help">
-          Every sound comes with a built-in recording (▶ to hear it). If one sounds wrong, or you would rather the girls hear
+          Every sound comes with a built-in recording (▶ to hear it). If one sounds wrong, or you would rather your kids hear
           you, record your own: tap 🎙️, say the <strong>pure</strong> sound (“mmm”, not “muh”; “sss”, not “suh”), and tap
           again (it stops by itself after 3 seconds). Yours replaces the built-in one on this tablet. Quiet room,
           phone-call distance from the tablet.

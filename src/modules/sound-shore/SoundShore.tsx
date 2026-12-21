@@ -133,6 +133,15 @@ export default function SoundShore({ ctx }: ModuleProps) {
     })();
   }, [recorded, groups, ctx.store, ctx.audio, deckId, reload]);
 
+  // One pending screen change at a time (the pause after a right answer, or the words before the first check). Going
+  // to another kind of screen, stopping, or leaving drops it.
+  const pending = useRef(0);
+  const later = (fn: () => void, ms: number) => {
+    clearTimeout(pending.current);
+    pending.current = window.setTimeout(fn, ms);
+  };
+  useEffect(() => () => clearTimeout(pending.current), [screen.kind]);
+
   const saveStates = (states: Record<string, ItemState>) => void ctx.store.set(statesKey(deckId), states);
   const logTrial = (t: Trial) => void ctx.log(t);
 
@@ -201,7 +210,7 @@ export default function SoundShore({ ctx }: ModuleProps) {
     }
     ctx.audio.play('correct');
     setScreen({ ...s, run: r.run, flash: 'ok' });
-    setTimeout(() => setScreen(show(r.run)), FEEDBACK_MS);
+    later(() => setScreen(show(r.run)), FEEDBACK_MS);
   };
 
   if (screen.kind === 'loading') return <main className="screen ss" />;
@@ -242,7 +251,7 @@ export default function SoundShore({ ctx }: ModuleProps) {
             onClick={() => {
               if (needsCheck(screen.checked, screen.deck, screen.states)) {
                 void ctx.audio.speak('Listen to the sound, and tap its letter. If you do not know, tap the question mark.');
-                setTimeout(() => askCheck(screen.deck, screen.states, startCheck(screen.deck)), 2500);
+                later(() => askCheck(screen.deck, screen.states, startCheck(screen.deck)), 2500);
               } else begin(screen.deck, screen.states);
             }}
             aria-label="Start"
@@ -395,6 +404,7 @@ export default function SoundShore({ ctx }: ModuleProps) {
           type="button"
           className="pill"
           onClick={() => {
+            clearTimeout(pending.current);
             if (!isCheck) return setScreen(finish(stopRun(screen.run)));
             setScreen({ kind: 'loading' });
             setReload((n) => n + 1);

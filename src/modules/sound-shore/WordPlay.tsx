@@ -84,14 +84,15 @@ export function WordPlay({ ctx, deck, states, pool, letters, play, rng, onFinish
     void ctx.store.set(statesKey(deck.id), r.run.states);
     if (r.feedback === 'correct' || r.feedback === 'copied') {
       ctx.audio.play('correct');
-      setTurn({ ...turn, flash: true });
+      // `turn` here is from before the last tile landed, so build on the current one.
+      setTurn((t) => t && { ...t, flash: true });
       later(() => setRun(r.run), STEP_MS);
       return;
     }
     ctx.audio.play('oops');
     setRun(r.run);
     if (blend) {
-      setTurn({ ...turn, shownAt: performance.now() });
+      setTurn((t) => t && { ...t, shownAt: performance.now() });
       later(() => void ctx.audio.speak(item.answer), 300);
     } else model();
   };

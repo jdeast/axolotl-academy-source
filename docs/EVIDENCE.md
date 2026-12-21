@@ -100,7 +100,7 @@ and the table says which is which. The "never" column is reserved for things the
 things that are merely unproven.
 
 **Engagement is part of the evidence.** A skill a child never opens helps nobody; low uptake is the usual reason
-home and prevention programs fade (C6, Cool Little Kids). Every activity must be something the girls would choose
+home and prevention programs fade (C6, Cool Little Kids). Every activity must be something a child would choose
 with no pearls at stake. See Engagement rules below.
 
 ### Coping rules

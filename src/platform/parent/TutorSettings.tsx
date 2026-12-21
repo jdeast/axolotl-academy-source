@@ -51,7 +51,7 @@ export function TutorSettingsCard() {
       </button>
       {test && <p className="parent-help">{test}</p>}
       <p className="parent-help">
-        Get a free key at aistudio.google.com → Get API key (no card needed). The key stays on this tablet. What is sent: the
+        Get a free key at aistudio.google.com → Get API key (no card needed). The key stays on this tablet and is left out of backups. What is sent: the
         question, the right answer, her answer, and her age. Never her name. On Google’s free tier, Google may use what is
         sent to improve its products, and the free tier allows a limited number of questions a day; answers are saved on
         the tablet so a repeated question costs nothing.

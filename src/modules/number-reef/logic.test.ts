@@ -27,6 +27,7 @@ import {
   stopRun,
   summarize,
   unlockedDivideGroups,
+  withoutLockedDivide,
   type Run,
 } from './logic';
 
@@ -207,6 +208,14 @@ describe('decks open by age or by progress', () => {
   it('every prerequisite is a deck that exists and comes before it can be needed', () => {
     const known = new Set(DECKS.map((d) => d.id));
     for (const d of DECKS) for (const a of d.after) expect(known.has(a), `${d.id} after ${a}`).toBe(true);
+  });
+});
+
+describe('the division tile', () => {
+  it('is hidden until a times group is fluent', () => {
+    const open = openDecks(7, {});
+    expect(withoutLockedDivide(open, []).map((d) => d.id)).toEqual(open.map((d) => d.id).filter((id) => id !== 'divide'));
+    expect(withoutLockedDivide(open, ['d2'])).toEqual(open);
   });
 });
 

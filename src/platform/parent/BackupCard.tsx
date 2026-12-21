@@ -37,6 +37,7 @@ export function BackupCard() {
       <h2>Backup</h2>
       <p className="parent-help">
         One file with every kid, setting, pearl, and drawing on this device. Nothing is uploaded anywhere.
+        The online helper’s key is left out, so type it in again after a restore.
       </p>
       <div className="parent-row">
         <button type="button" className="pill dark" disabled={busy} onClick={exportAll}>

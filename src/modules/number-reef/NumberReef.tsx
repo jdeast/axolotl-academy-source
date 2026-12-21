@@ -25,6 +25,7 @@ import {
   stopRun,
   summarize,
   unlockedDivideGroups,
+  withoutLockedDivide,
   type Run,
   type Summary,
 } from './logic';
@@ -67,7 +68,7 @@ export default function NumberReef({ ctx }: ModuleProps) {
   const [screen, setScreen] = useState<Screen>({ kind: 'pick' });
   const [titles, setTitles] = useState<Record<string, string>>({});
   // Decks open by age until progress is loaded; then by age or progress.
-  const [open, setOpen] = useState(() => decksForAge(age));
+  const [open, setOpen] = useState(() => withoutLockedDivide(decksForAge(age), []));
   const [sprints, setSprints] = useState<SprintOffer[]>([]);
   const rng = useRef(mulberry32(Date.now()));
 
@@ -87,7 +88,8 @@ export default function NumberReef({ ctx }: ModuleProps) {
       }
       if (!live) return;
       setTitles(Object.fromEntries(all.map((d) => [d.id, d.title])));
-      setOpen(opened);
+      const at = (id: string) => all.findIndex((d) => d.id === id);
+      setOpen(withoutLockedDivide(opened, unlockedDivideGroups(all[at('divide')], states[at('times')])));
       setSprints(offers);
     })();
     return () => {

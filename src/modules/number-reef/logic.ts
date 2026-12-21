@@ -123,6 +123,10 @@ export function unlockedDivideGroups(divide: Deck, timesStates: Record<string, I
   });
 }
 
+/** Decks with something to ask: division has nothing until a whole times group is fluent, so its tile waits. */
+export const withoutLockedDivide = (open: DeckInfo[], groups: string[]): DeckInfo[] =>
+  groups.length ? open : open.filter((d) => d.id !== 'divide');
+
 /** The deck restricted to the given groups (for divide); other decks pass through. */
 export function restrictDeck(deck: Deck, groups: string[] | null): Deck {
   if (!groups) return deck;

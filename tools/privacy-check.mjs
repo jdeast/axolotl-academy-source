@@ -12,7 +12,7 @@ import { readFileSync } from 'node:fs';
 const EMAIL = [/[\w.+-]+@(gmail|outlook|hotmail|yahoo|icloud|me|proton(mail)?)\.(com|me)/i, 'an email address'];
 const KEY = [/sk-ant-|AIza[0-9A-Za-z_-]{30}|ghp_[A-Za-z0-9]{20}|gh[ous]_[A-Za-z0-9]{20}|-----BEGIN [A-Z ]*PRIVATE KEY/, 'a key'];
 const FAMILY = [
-  /\bthe (four|five|six|seven|eight|nine|ten)-year-old\b|\b(older|younger|big|little) sister\b|between sisters|\bmy (daughters?|sons?|kids?|girls?|boys?)\b|currently \d+ and \d+/i,
+  /\bthe (four|five|six|seven|eight|nine|ten)-year-old\b|\b(older|younger|big|little) sister\b|between sisters|\b(the|both) girls\b|\bmy (daughters?|sons?|kids?|girls?|boys?)\b|currently \d+ and \d+/i,
   'wording about the family',
 ];
 const TEXT = /\.(md|ts|tsx|js|mjs|cjs|json|css|html|txt|yml|yaml|xml|java|gradle|properties|svg)$/i;

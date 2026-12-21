@@ -1,3 +1,4 @@
+import { TUTOR_KEY } from './tutorLogic';
 import type { BlobRecord, StoredRecord } from './storage';
 
 // Backup = every stored record in one JSON file. Blob bytes become base64. Pure apart from TextEncoder/btoa.
@@ -48,10 +49,13 @@ const isBlobRecord = (r: StoredRecord): r is BlobRecord => 'blob' in r;
  */
 export const NOT_BACKED_UP = ['shared:reading-nook:library:'];
 
+/** Left out of backups because the file leaves the tablet: the grown-up's own API key (typed again after a restore). */
+const SECRETS = [`global:${TUTOR_KEY}`];
+
 export function serializeBackup(entries: [string, unknown][], now: Date): BackupFile {
   const out: BackupFile['entries'] = [];
   for (const [key, rec] of entries) {
-    if (NOT_BACKED_UP.some((p) => key.startsWith(p))) continue;
+    if (SECRETS.includes(key) || NOT_BACKED_UP.some((p) => key.startsWith(p))) continue;
     if (typeof rec !== 'object' || rec === null || typeof (rec as StoredRecord).v !== 'number') continue;
     const r = rec as StoredRecord;
     out.push({

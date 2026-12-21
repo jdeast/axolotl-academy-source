@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
+  LIVE_STROKES,
   PALETTE,
   addArt,
   addPoint,
@@ -10,6 +11,7 @@ import {
   push,
   redo,
   removeArt,
+  settle,
   smoothPoint,
   undo,
   visibleStrokes,
@@ -78,6 +80,26 @@ describe('undo and redo', () => {
     expect(isBlank(h)).toBe(true);
     h = undo(h);
     expect(visibleStrokes(h).length).toBe(1);
+  });
+
+  it('never drops a stroke, however long the drawing', () => {
+    let h = emptyHistory();
+    for (let i = 0; i < 1000; i++) h = push(h, { kind: 'stroke', stroke: stroke(2) });
+    expect(visibleStrokes(h).length).toBe(1000);
+  });
+
+  it('older strokes settle into an image, rebuilt only when undo or clear reaches them', () => {
+    const all = Array.from({ length: LIVE_STROKES + 10 }, () => stroke(2));
+    expect(settle([], all.slice(0, LIVE_STROKES))).toEqual({ reset: false, add: [] });
+    const first = settle([], all);
+    expect(first.reset).toBe(false);
+    expect(first.add.length).toBe(10);
+    // The image plus the live strokes is always the whole picture.
+    expect(settle(first.add, [...all, stroke(3)]).add).toEqual([all[10]]);
+    expect(settle(first.add, all.slice(0, 20))).toEqual({ reset: false, add: [] });
+    expect(settle(first.add, all.slice(0, 5))).toEqual({ reset: true, add: [] });
+    expect(settle(first.add, [])).toEqual({ reset: true, add: [] });
+    expect(settle(first.add, Array.from({ length: 12 }, () => stroke(2))).reset).toBe(true);
   });
 
   it('a picture with only eraser strokes counts as blank', () => {

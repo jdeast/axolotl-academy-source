@@ -155,6 +155,8 @@ export function useRobotGuesser(
   const [thought, setThought] = useState<RobotThought | null>(null);
   const said = useRef<string[]>([]);
   const done = useRef(false);
+  const ending = useRef(0);
+  useEffect(() => () => clearTimeout(ending.current), []);
   useEffect(() => {
     if (!allowed || done.current) return;
     if (!lines.length) return setThought({ kind: 'thinking' });
@@ -166,7 +168,7 @@ export function useRobotGuesser(
       if (r.right) {
         done.current = true;
         say(`${r.word}! I got it!`);
-        window.setTimeout(onRight, 1800);
+        ending.current = window.setTimeout(onRight, 1800);
       } else say(`${r.word}?`);
     }, 600);
     return () => clearTimeout(id);

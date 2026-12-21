@@ -184,6 +184,9 @@ function Rhythm({ ctx, best, onBest, onBack }: { ctx: ModuleProps['ctx']; best: 
 
   const play = (g: number[]) => {
     timers.clear();
+    // Hearing it again is not a wrong try: drop the check waiting on her taps so far.
+    if (judgeTimer.current) clearTimeout(judgeTimer.current);
+    judgeTimer.current = null;
     setPhase('listen');
     tapsRef.current = [];
     setTaps([]);

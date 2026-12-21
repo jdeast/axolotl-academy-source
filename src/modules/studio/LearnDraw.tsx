@@ -1,7 +1,7 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type { ModuleProps } from '../../platform/types';
 import { PALETTE, addPoint, emptyHistory, isBlank, push, redo, smoothPoint, undo, visibleStrokes, type BrushId, type History, type Point, type Stroke } from './logic';
-import { drawStroke, redraw, toPng } from './render';
+import { createPainter, drawStroke, toPng } from './render';
 import { saveArt } from './saveArt';
 import { guideState, learnPhase, type Tutorial } from './tutorial';
 
@@ -28,6 +28,7 @@ export function LearnDraw({ ctx, t, onBack, onPaper }: { ctx: ModuleProps['ctx']
   const current = useRef<Stroke | null>(null);
   const raw = useRef<Point | null>(null);
   const scale = Math.min(2, typeof devicePixelRatio === 'number' ? devicePixelRatio : 1);
+  const paint = useMemo(() => createPainter(SIZE, SIZE, scale), [scale]);
   const phase = learnPhase(i, t.steps.length);
   const size = BRUSHES.find((b) => b[0] === brush)![3];
 
@@ -42,8 +43,8 @@ export function LearnDraw({ ctx, t, onBack, onPaper }: { ctx: ModuleProps['ctx']
 
   useEffect(() => {
     const g = base.current?.getContext('2d');
-    if (g) redraw(g, visibleStrokes(history), SIZE, SIZE);
-  }, [history]);
+    if (g) paint(g, visibleStrokes(history));
+  }, [history, paint]);
 
   const toLogical = (e: { clientX: number; clientY: number }): Point => {
     const r = live.current!.getBoundingClientRect();

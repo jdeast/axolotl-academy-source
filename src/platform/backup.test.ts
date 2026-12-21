@@ -30,6 +30,20 @@ describe('what backups leave out', () => {
   });
 });
 
+describe('secrets', () => {
+  it('never exports the online helper key, but keeps its saved answers', () => {
+    const file = serializeBackup(
+      [
+        ['global:tutor', { v: 1, data: { enabled: true, key: 'not-a-real-key' } }],
+        ['global:tutor-cache', { v: 1, data: { q: 'a' } }],
+      ],
+      NOW,
+    );
+    expect(file.entries.map((e) => e.key)).toEqual(['global:tutor-cache']);
+    expect(JSON.stringify(file)).not.toContain('not-a-real-key');
+  });
+});
+
 describe('base64', () => {
   it('round-trips bytes, including large buffers', () => {
     const big = new Uint8Array(300_000).map((_, i) => (i * 31) % 256);

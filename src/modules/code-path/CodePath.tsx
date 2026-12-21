@@ -6,6 +6,7 @@ import {
   addCard,
   cardCount,
   fillTry,
+  find,
   isComplete,
   nextCount,
   levelView,
@@ -145,9 +146,11 @@ function Play({ ctx, index, onBack, onNext, onSolved }: { ctx: ModuleProps['ctx'
   };
   const remove = (id: number) => {
     if (running) return;
-    setProg(removeCard(prog, id));
-    if (target === id) setTarget(null);
-    if (filling === id) setFilling(null);
+    const next = removeCard(prog, id);
+    setProg(next);
+    // The card being filled or added to may have been inside the removed one.
+    if (target !== null && !find(next, target)) setTarget(null);
+    if (filling !== null && !find(next, filling)) setFilling(null);
   };
 
   const go = () => {

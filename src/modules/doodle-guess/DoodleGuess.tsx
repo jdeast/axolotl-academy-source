@@ -318,10 +318,12 @@ function Draw({
   const raw = useRef<Point | null>(null);
   const scale = Math.min(2, typeof devicePixelRatio === 'number' ? devicePixelRatio : 1);
   const doneRef = useRef(onDone);
-  doneRef.current = onDone;
   const [allowed] = useState(() => robot?.allowed ?? null);
   const inked = useMemo(() => lines.filter((l) => l.color !== ERASER).map((l) => l.points), [lines]);
   const thought = useRobotGuesser(inked, word.word, allowed, (t) => robot?.say(t), () => doneRef.current(true));
+  // Once the robot has it, the turn counts as guessed however it ends (🤷 or the sand running out).
+  const robotGotIt = thought?.kind === 'guess' && thought.right;
+  doneRef.current = (got) => onDone(got || robotGotIt);
 
   const context = () => {
     const g = canvas.current?.getContext('2d');
@@ -453,7 +455,7 @@ function Draw({
           🗑️
         </button>
         <span className="dg-gap" />
-        <button type="button" className="pill dg-tool" aria-label="Show the answer" onClick={() => onDone(false)}>
+        <button type="button" className="pill dg-tool" aria-label="Show the answer" onClick={() => doneRef.current(false)}>
           🤷
         </button>
         {!robot && (

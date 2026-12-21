@@ -76,12 +76,11 @@ export interface History {
   undone: Action[];
 }
 
-export const MAX_HISTORY = 400;
 export const emptyHistory = (): History => ({ done: [], undone: [] });
 
-/** A new action clears the redo stack. Very old actions are kept (they are the picture) but capped for memory. */
+/** A new action clears the redo stack. Every action is kept: they are the picture, so dropping one would erase art. */
 export function push(h: History, a: Action): History {
-  return { done: [...h.done, a].slice(-MAX_HISTORY), undone: [] };
+  return { done: [...h.done, a], undone: [] };
 }
 
 export function undo(h: History): History {
@@ -98,6 +97,19 @@ export function redo(h: History): History {
 export function visibleStrokes(h: History): Stroke[] {
   const lastClear = h.done.map((a) => a.kind).lastIndexOf('clear');
   return h.done.slice(lastClear + 1).flatMap((a) => (a.kind === 'stroke' ? [a.stroke] : []));
+}
+
+/** Newest strokes redrawn one by one; older ones are kept as an image, so a long drawing stays quick. */
+export const LIVE_STROKES = 40;
+
+/**
+ * How to bring the image of older strokes up to date. `painted` is what it holds now; the result says whether to
+ * wipe it first (undo or clear reached into it) and which strokes to add.
+ */
+export function settle(painted: readonly Stroke[], strokes: readonly Stroke[]): { reset: boolean; add: Stroke[] } {
+  const reset = painted.length > strokes.length || painted.some((s, i) => s !== strokes[i]);
+  const from = reset ? 0 : painted.length;
+  return { reset, add: strokes.slice(from, Math.max(from, strokes.length - LIVE_STROKES)) };
 }
 
 export const isBlank = (h: History) => visibleStrokes(h).every((s) => s.brush === 'eraser');
