@@ -1,9 +1,9 @@
 import { useEffect, useMemo, useReducer, useRef, useState, type PointerEvent as ReactPointerEvent, type WheelEvent as ReactWheelEvent } from 'react';
 import { mulberry32 } from '../../platform/rng';
 import type { ModuleProps } from '../../platform/types';
+import { clampView, FULL_VIEW, zoomAt, type View } from '../../platform/zoom';
 import {
-  canZoom, clampInto, clampView, cutPieces, edgesOnTop, FULL_VIEW, home, isDone, layout, PAD, piecePath, scatter, sidesOf, snaps, zoomAt,
-  type Saved, type View,
+  canZoom, clampInto, cutPieces, edgesOnTop, home, isDone, layout, MAX_ZOOM, PAD, piecePath, scatter, sidesOf, snaps, type Saved,
 } from './logic';
 
 // The puzzle table: the board and a tray of loose pieces. Each piece is its own canvas, drawn once per size; a drag
@@ -130,7 +130,7 @@ export function Table({ ctx, start, fresh, img, url, ghost, edgesTick, zoomTick,
 
   useEffect(() => {
     if (!zoomTick || !size) return;
-    show(view.current.k > 1 ? FULL_VIEW : zoomAt(FULL_VIEW, 2, size.w / 2, size.h / 2, size.w, size.h));
+    show(view.current.k > 1 ? FULL_VIEW : zoomAt(FULL_VIEW, 2, size.w / 2, size.h / 2, size.w, size.h, MAX_ZOOM));
   }, [zoomTick]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // A piece held near the edge of a zoomed table pulls the view along.
@@ -143,7 +143,7 @@ export function Table({ ctx, start, fresh, img, url, ghost, edgesTick, zoomTick,
       const pull = (p: number, len: number) => (p < 44 ? 9 : p > len - 44 ? -9 : 0);
       const [vx, vy] = [pull(at[0], size.w), pull(at[1], size.h)];
       if (!vx && !vy) return;
-      show(clampView({ ...view.current, x: view.current.x + vx, y: view.current.y + vy }, size.w, size.h));
+      show(clampView({ ...view.current, x: view.current.x + vx, y: view.current.y + vy }, size.w, size.h, MAX_ZOOM));
       carry(toWorld(at));
     }, 16);
     return () => clearInterval(id);
@@ -229,11 +229,11 @@ export function Table({ ctx, start, fresh, img, url, ghost, edgesTick, zoomTick,
       if (other) {
         const span = (a: [number, number]) => Math.max(20, Math.hypot(a[0] - other[0], a[1] - other[1]));
         const mid = (a: [number, number]) => [(a[0] + other[0]) / 2, (a[1] + other[1]) / 2] as const;
-        show(zoomAt(v, (v.k * span(now)) / span(before), ...mid(before), size.w, size.h, ...mid(now)));
+        show(zoomAt(v, (v.k * span(now)) / span(before), ...mid(before), size.w, size.h, MAX_ZOOM, ...mid(now)));
         return;
       }
       if (!drag.current) {
-        show(clampView({ ...v, x: v.x + now[0] - before[0], y: v.y + now[1] - before[1] }, size.w, size.h));
+        show(clampView({ ...v, x: v.x + now[0] - before[0], y: v.y + now[1] - before[1] }, size.w, size.h, MAX_ZOOM));
         return;
       }
     }
@@ -274,7 +274,7 @@ export function Table({ ctx, start, fresh, img, url, ghost, edgesTick, zoomTick,
 
   const wheel = (e: ReactWheelEvent<HTMLDivElement>) => {
     if (!zoomable || !size || drag.current) return;
-    show(zoomAt(view.current, view.current.k * Math.exp(-e.deltaY * 0.0015), ...onStage(e), size.w, size.h));
+    show(zoomAt(view.current, view.current.k * Math.exp(-e.deltaY * 0.0015), ...onStage(e), size.w, size.h, MAX_ZOOM));
   };
 
   const z = new Array<number>(n).fill(0);

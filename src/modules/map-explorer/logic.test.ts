@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { validateDeck } from '../../learning/deck';
 import deck from '../../../content/map-explorer/deck.json';
 import world from '../../../content/map-explorer/world.json';
-import { isFound, MAP_H, MAP_W, oceanAt, project, unproject, type Ocean } from './logic';
+import { distanceTo, frame, isFound, MAP_H, MAP_W, oceanAt, parseRings, project, shapeOf, tapped, unproject, type Ocean } from './logic';
 
 describe('projection', () => {
   it('fits the world in the map and goes back the way it came', () => {
@@ -80,6 +80,73 @@ describe('finding', () => {
       expect(Object.keys(world.regions)).toContain(m.region);
       if (m.type === 'country') expect(keys.has(m.key), m.key).toBe(true);
       if (m.type === 'continent') expect(world.countries.some((c) => c.continents.includes(m.key))).toBe(true);
+    }
+  });
+});
+
+describe('the view', () => {
+  it('shows the whole region at zoom 1, and a point stays under the finger when zoomed', () => {
+    const f = frame([100, 50, 200, 100], 1000, 600, { k: 1, x: 0, y: 0 });
+    expect(f).toEqual({ x: 100, y: 40, w: 200, h: 120, scale: 5 });
+    const z = frame([100, 50, 200, 100], 1000, 600, { k: 2, x: -300, y: -200 }); // zoomed about (300, 200)
+    expect(z.x + 300 / z.scale).toBeCloseTo(f.x + 300 / f.scale);
+    expect(z.y + 200 / z.scale).toBeCloseTo(f.y + 200 / f.scale);
+  });
+});
+
+describe('taps', () => {
+  const square = (key: string, x: number, y: number, s: number, continents = ['a']) => shapeOf({ key, continents, d: `M${x} ${y}l${s} 0 0 ${s} -${s} 0z` });
+  const find = (key: string, type = 'country') => ({ type, key });
+
+  it('reads outlines and measures distance', () => {
+    expect(parseRings('M1 2l3 0 0 3zM9 9l1 1 -1 0z')).toEqual([[1, 2, 4, 2, 4, 5], [9, 9, 10, 10, 9, 10]]);
+    const s = square('s', 0, 0, 10);
+    expect(distanceTo(s, 5, 5)).toBe(0);
+    expect(distanceTo(s, 13, 14)).toBe(5);
+  });
+
+  const map = [square('big', 0, 0, 100), square('small', 100, 0, 10), square('isle', 200, 0, 10, ['b'])];
+
+  it('on water near the place count, and far from any land are not an answer', () => {
+    expect(tapped(map, find('isle'), 190, 5, 1)).toBe('isle');
+    expect(tapped(map, find('small'), 190, 5, 1)).toBe('isle');
+    expect(tapped(map, find('small'), 150, 60, 1)).toBeNull();
+    expect(tapped(map, find('b', 'continent'), 190, 5, 1)).toBe('isle');
+  });
+
+  it('just inside a big neighbor count; deep inside, or on a small neighbor, do not', () => {
+    expect(tapped(map, find('small'), 90, 5, 1)).toBe('small');
+    expect(tapped(map, find('small'), 70, 5, 1)).toBe('big');
+    expect(tapped(map, find('big'), 105, 5, 1)).toBe('small');
+  });
+
+  it('are more exact when zoomed in', () => {
+    expect(tapped(map, find('small'), 90, 5, 4)).toBe('big');
+  });
+
+  const shapes = world.countries.map(shapeOf);
+  it('a small country inside a big one wins', () => {
+    const [x, y] = project(28.2, -29.6);
+    expect(tapped(shapes, find('south-africa'), x, y, 3)).toBe('lesotho');
+  });
+
+  it('for an ocean, tiny islands are water and continents are not', () => {
+    const at = (lon: number, lat: number, key: string) => tapped(shapes, find(key, 'ocean'), ...project(lon, lat), 0.6);
+    expect(at(-150, 0, 'pacific')).toBe('ocean:pacific');
+    expect(at(178, -17.8, 'pacific')).toBe('ocean:pacific'); // Fiji
+    expect(at(-55, -10, 'pacific')).toBe('brazil');
+    expect(at(-30, 20, 'pacific')).toBe('ocean:atlantic');
+  });
+
+  it('in the middle of every country asked about finds it', () => {
+    for (const it of deck.items) {
+      const m = it.model as unknown as { type: string; key: string; region: string };
+      if (m.type !== 'country') continue;
+      const s = shapes.find((x) => x.key === m.key)!;
+      const ring = s.rings.reduce((a, b) => (b.length > a.length ? b : a));
+      const mean = (o: number) => ring.filter((_, i) => i % 2 === o).reduce((a, b) => a + b, 0) / (ring.length / 2);
+      const { scale } = frame((world.regions as Record<string, number[]>)[m.region], 1200, 600, { k: 1, x: 0, y: 0 });
+      expect(tapped(shapes, m, mean(0), mean(1), scale), m.key).toBe(m.key);
     }
   });
 });
