@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { shownRungs, showsEasy, useLadderWins, type ShownRung } from '../../platform/levels';
 import type { ModuleProps } from '../../platform/types';
-import { canZoom, COUNT_LADDER, fitsBoard, ghostByDefault, gridFor, isSaved, layout, type Saved } from './logic';
+import { canZoom, COUNT_LADDER, fitsBoard, ghostByDefault, gridFor, isSaved, layout, withAlways, type Saved } from './logic';
 import { addPhoto, BOOK_PICTURES, bundledUrl, loadImage, PHOTOS_KEY, pictureUrl, PLACE_PICTURES } from './pictures';
 import { Table } from './Table';
 import './puzzle-pool.css';
@@ -76,7 +76,10 @@ export default function PuzzlePool({ ctx }: ModuleProps) {
     return (
       <SizePick
         ctx={ctx}
-        counts={shownRungs(COUNT_LADDER, age, wins ?? {}, showsEasy(ctx.settings))}
+        counts={withAlways(
+          shownRungs(COUNT_LADDER, age, wins ?? {}, showsEasy(ctx.settings)),
+          PLACE_PICTURES.find((p) => p.id === view.picture)?.always,
+        )}
         picture={view.picture}
         last={lastCount}
         onBack={() => setView({ kind: 'pick' })}

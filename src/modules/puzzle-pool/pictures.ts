@@ -4,14 +4,16 @@ import places from '../../../content/puzzle-pool/places.json';
 // Where puzzle pictures come from: every page picture of the bundled Pip books (original, CC0), and photos the child
 // takes or picks. Photos are cropped to a puzzle-friendly shape, shrunk, and kept in this profile's store; they never
 // leave the tablet. There are also bundled photos of places (content/puzzle-pool, public domain; THIRD_PARTY_NOTICES.md).
+// `always` is a piece count offered with that photo at any age.
 // Picture ids: 'book:<book folder>/<file>', 'place:<file>', or 'photo:<id>'.
 
 const placePictures = import.meta.glob('../../../content/puzzle-pool/*.jpg', { eager: true, query: '?url', import: 'default' }) as Record<string, string>;
 
-export const PLACE_PICTURES: { id: string; url: string; label: string }[] = places.map((p) => ({
+export const PLACE_PICTURES: { id: string; url: string; label: string; always: number }[] = places.map((p) => ({
   id: `place:${p.file}`,
   url: placePictures[`../../../content/puzzle-pool/${p.file}`],
   label: p.label,
+  always: p.always,
 }));
 
 const bookPictures = import.meta.glob('../../../content/books/*/page-*.svg', { eager: true, query: '?url', import: 'default' }) as Record<string, string>;

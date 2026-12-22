@@ -1,4 +1,4 @@
-import type { Rung } from '../../platform/levels';
+import type { Rung, ShownRung } from '../../platform/levels';
 import type { Rng } from '../../platform/rng';
 
 // Puzzle Pool rules (G-05). Positions are in cell units: the board spans [0, cols] × [0, rows], and piece i
@@ -13,7 +13,7 @@ export const MIN_PIECE_PX = 36;
 /** Puzzles with more pieces than this can be zoomed, so their pieces may start out smaller. */
 export const ZOOM_OVER = 200;
 export const MAX_ZOOM = 3;
-const MIN_ZOOM_PIECE_PX = 20;
+const MIN_ZOOM_PIECE_PX = 14;
 export const canZoom = (count: number) => count > ZOOM_OVER;
 
 /** How close (in cells) a dropped piece must be to its spot to snap in. */
@@ -22,6 +22,13 @@ export const SNAP = 0.35;
 /** Youngest age each piece count suits (platform/levels.ts). Bigger counts also open by finishing the biggest open one. */
 const COUNT_AGES: Record<(typeof COUNTS)[number], number> = { 4: 3, 6: 3, 9: 3, 12: 5, 16: 5, 25: 5, 36: 7, 49: 7, 64: 7, 100: 9, 150: 9, 400: 9 };
 export const COUNT_LADDER: Rung<number>[] = COUNTS.map((n) => ({ value: n, minAge: COUNT_AGES[n] }));
+
+/** Adds a count a picture always comes in, whatever her age and wins, to the ones on offer. */
+export function withAlways(offered: ShownRung<number>[], always?: number): ShownRung<number>[] {
+  const rung = COUNT_LADDER.find((r) => r.value === always);
+  if (!rung || offered.some((r) => r.value === always)) return offered;
+  return [...offered, { ...rung, earned: false }].sort((a, b) => a.value - b.value);
+}
 
 /** Columns and rows for about `count` pieces of a picture `aspect` (width / height) wide, pieces close to square. */
 export function gridFor(count: number, aspect: number): { cols: number; rows: number } {

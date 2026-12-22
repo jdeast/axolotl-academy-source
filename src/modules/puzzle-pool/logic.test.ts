@@ -18,6 +18,7 @@ import {
   scatter,
   sidesOf,
   snaps,
+  withAlways,
 } from './logic';
 
 /** Every point of a path, as [x, y] pairs. */
@@ -66,7 +67,16 @@ describe('big puzzles', () => {
     };
     expect(fits(1248, 690)).toBe(true);
     expect(fits(768, 1170)).toBe(true);
+    expect(fits(821, 423)).toBe(true); // a small tablet
+    expect(fits(812, 280)).toBe(false);
     expect(fits(358, 700)).toBe(false);
+  });
+
+  it('come with their picture whatever her age', () => {
+    const offered = [{ value: 9, minAge: 3, earned: false }];
+    expect(withAlways(offered, 400).map((r) => r.value)).toEqual([9, 400]);
+    expect(withAlways(withAlways(offered, 400), 400)).toHaveLength(2);
+    expect(withAlways(offered)).toBe(offered);
   });
 
   it('are the only ones that zoom, whatever the grid rounds to', () => {
