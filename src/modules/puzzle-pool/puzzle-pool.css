@@ -97,6 +97,10 @@
   border: 1.5px solid var(--bg);
 }
 
+.pp-mini.fine {
+  background-image: linear-gradient(to right, var(--bg) 0.6px, transparent 0.6px), linear-gradient(to bottom, var(--bg) 0.6px, transparent 0.6px);
+}
+
 .pp-num {
   font-size: 0.95rem;
   font-weight: 600;
@@ -133,6 +137,12 @@
   min-height: 0;
   touch-action: none;
   overflow: hidden;
+}
+
+.pp-world {
+  position: absolute;
+  inset: 0;
+  transform-origin: 0 0;
 }
 
 .pp-board {

@@ -1,14 +1,27 @@
 import type { ScopedStore } from '../../platform/types';
+import places from '../../../content/puzzle-pool/places.json';
 
 // Where puzzle pictures come from: every page picture of the bundled Pip books (original, CC0), and photos the child
 // takes or picks. Photos are cropped to a puzzle-friendly shape, shrunk, and kept in this profile's store; they never
-// leave the tablet. Picture ids: 'book:<book folder>/<file>' or 'photo:<id>'.
+// leave the tablet. There are also bundled photos of places (content/puzzle-pool, public domain; THIRD_PARTY_NOTICES.md).
+// Picture ids: 'book:<book folder>/<file>', 'place:<file>', or 'photo:<id>'.
+
+const placePictures = import.meta.glob('../../../content/puzzle-pool/*.jpg', { eager: true, query: '?url', import: 'default' }) as Record<string, string>;
+
+export const PLACE_PICTURES: { id: string; url: string; label: string }[] = places.map((p) => ({
+  id: `place:${p.file}`,
+  url: placePictures[`../../../content/puzzle-pool/${p.file}`],
+  label: p.label,
+}));
 
 const bookPictures = import.meta.glob('../../../content/books/*/page-*.svg', { eager: true, query: '?url', import: 'default' }) as Record<string, string>;
 
 export const BOOK_PICTURES: { id: string; url: string }[] = Object.entries(bookPictures)
   .map(([path, url]) => ({ id: `book:${path.split('/').slice(-2).join('/')}`, url }))
   .sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
+
+/** The address of a picture that ships with the app. */
+export const bundledUrl = (id: string) => [...PLACE_PICTURES, ...BOOK_PICTURES].find((p) => p.id === id)?.url;
 
 export const PHOTOS_KEY = 'photos';
 /** Newest photos kept; adding one more drops the oldest. */
@@ -17,7 +30,7 @@ const LONG_SIDE = 1600;
 
 /** A URL for a picture id, or null if it is gone. Photo URLs are object URLs: revoke them when done. */
 export async function pictureUrl(store: ScopedStore, id: string): Promise<string | null> {
-  if (id.startsWith('book:')) return BOOK_PICTURES.find((p) => p.id === id)?.url ?? null;
+  if (!id.startsWith('photo:')) return bundledUrl(id) ?? null;
   const blob = await store.getBlob(id);
   return blob ? URL.createObjectURL(blob) : null;
 }

@@ -89,3 +89,8 @@ https://github.com/googlecreativelab/quickdraw-dataset, and its recognizer is a 
 `tools/make-robot-doodles.py`. The doodles are selected and the network is derived from the data; the dataset is made
 available under the Creative Commons Attribution 4.0 International license,
 https://creativecommons.org/licenses/by/4.0/.
+
+## Glacier National Park photo (content/puzzle-pool/glacier-grinnell-lake.jpg)
+
+"Beargrass above Grinnell Lake", National Park Service (GlacierNPS), 2019. Public domain,
+https://commons.wikimedia.org/wiki/File:Beargrass_above_Grinnell_Lake_(48490252327).jpg. Resized to 2400 × 1600.

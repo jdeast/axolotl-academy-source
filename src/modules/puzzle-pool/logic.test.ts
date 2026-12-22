@@ -1,12 +1,15 @@
 import { describe, expect, it } from 'vitest';
 import { mulberry32 } from '../../platform/rng';
 import {
+  canZoom,
   clampInto,
+  clampView,
   COUNTS,
   COUNT_LADDER,
   countsThatFit,
   cutPieces,
   edgesOnTop,
+  FULL_VIEW,
   gridFor,
   isDone,
   isEdge,
@@ -17,17 +20,18 @@ import {
   scatter,
   sidesOf,
   snaps,
+  zoomAt,
 } from './logic';
 
 /** Every point of a path, as [x, y] pairs. */
 const points = (d: string) => (d.match(/-?\d+(\.\d+)?/g) ?? []).map(Number).reduce<[number, number][]>((a, n, i, all) => (i % 2 ? a : [...a, [n, all[i + 1]]]), []);
 
 describe('counts and grids', () => {
-  it('offers few pieces to the youngest and up to 150 to older kids', () => {
+  it('offers few pieces to the youngest and up to 400 to older kids', () => {
     const countsForAge = (age: number) => COUNT_LADDER.filter((r) => r.minAge <= age).map((r) => r.value);
     expect(countsForAge(3)).toEqual([4, 6, 9]);
     expect(Math.max(...countsForAge(6))).toBe(25);
-    expect(Math.max(...countsForAge(10))).toBe(150);
+    expect(Math.max(...countsForAge(10))).toBe(400);
   });
 
   it('makes about the asked number of near-square pieces', () => {
@@ -50,6 +54,36 @@ describe('counts and grids', () => {
     expect(countsThatFit(all, 1.5, 900, 600)).toContain(100);
     expect(countsThatFit(all, 1.5, 300, 200)).not.toContain(100);
     expect(countsThatFit([100, 150], 1.5, 100, 60)).toEqual([100]);
+  });
+});
+
+describe('big puzzles', () => {
+  it('cut a 3:2 picture into exactly 400', () => {
+    expect(gridFor(400, 1.5)).toEqual({ cols: 25, rows: 16 });
+  });
+
+  it('are offered on a tablet, not on a phone', () => {
+    const fits = (w: number, h: number) => {
+      const { board } = layout(w, h, 1.5, 400);
+      return countsThatFit([4, 400], 1.5, board.w, board.h).includes(400);
+    };
+    expect(fits(1248, 690)).toBe(true);
+    expect(fits(768, 1170)).toBe(true);
+    expect(fits(358, 700)).toBe(false);
+  });
+
+  it('are the only ones that zoom, whatever the grid rounds to', () => {
+    for (const n of COUNTS) {
+      const { cols, rows } = gridFor(n, 1.5);
+      expect(canZoom(cols * rows)).toBe(n === 400);
+    }
+  });
+
+  it('zoom around the finger and never show past the table', () => {
+    const v = zoomAt(FULL_VIEW, 2, 300, 200, 1000, 600);
+    expect([(300 - v.x) / v.k, (200 - v.y) / v.k]).toEqual([300, 200]);
+    expect(zoomAt(v, 1, 900, 10, 1000, 600)).toEqual({ k: 1, x: 0, y: 0 });
+    expect(clampView({ k: 9, x: 50, y: -9999 }, 1000, 600)).toEqual({ k: 3, x: 0, y: -1200 });
   });
 });
 

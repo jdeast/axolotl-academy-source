@@ -5,16 +5,42 @@ import type { Rng } from '../../platform/rng';
 // (row-major) belongs at (i % cols, floor(i / cols)). Loose pieces may sit anywhere on the stage, including outside
 // the board, so the same numbers work for any screen size.
 
-export const COUNTS = [4, 6, 9, 12, 16, 25, 36, 49, 64, 100, 150] as const;
+export const COUNTS = [4, 6, 9, 12, 16, 25, 36, 49, 64, 100, 150, 400] as const;
 
 /** Smallest piece, in px on screen, that is still comfortable to drag. */
 export const MIN_PIECE_PX = 36;
+
+/** Puzzles with more pieces than this can be zoomed, so their pieces may start out smaller. */
+export const ZOOM_OVER = 200;
+export const MAX_ZOOM = 3;
+const MIN_ZOOM_PIECE_PX = 20;
+export const canZoom = (count: number) => count > ZOOM_OVER;
+
+/** How the table is shown: scaled by k, then moved by x, y (px). */
+export interface View {
+  k: number;
+  x: number;
+  y: number;
+}
+export const FULL_VIEW: View = { k: 1, x: 0, y: 0 };
+
+/** Keeps the zoom in range and the table covering the whole stage of w × h px. */
+export function clampView(v: View, w: number, h: number): View {
+  const k = Math.min(MAX_ZOOM, Math.max(1, v.k));
+  return { k, x: Math.min(0, Math.max(w * (1 - k), v.x)), y: Math.min(0, Math.max(h * (1 - k), v.y)) };
+}
+
+/** Zooms to k so that the table point under (px, py) ends up under (toX, toY). */
+export function zoomAt(v: View, k: number, px: number, py: number, w: number, h: number, toX = px, toY = py): View {
+  const kk = Math.min(MAX_ZOOM, Math.max(1, k));
+  return clampView({ k: kk, x: toX - ((px - v.x) / v.k) * kk, y: toY - ((py - v.y) / v.k) * kk }, w, h);
+}
 
 /** How close (in cells) a dropped piece must be to its spot to snap in. */
 export const SNAP = 0.35;
 
 /** Youngest age each piece count suits (platform/levels.ts). Bigger counts also open by finishing the biggest open one. */
-const COUNT_AGES: Record<(typeof COUNTS)[number], number> = { 4: 3, 6: 3, 9: 3, 12: 5, 16: 5, 25: 5, 36: 7, 49: 7, 64: 7, 100: 9, 150: 9 };
+const COUNT_AGES: Record<(typeof COUNTS)[number], number> = { 4: 3, 6: 3, 9: 3, 12: 5, 16: 5, 25: 5, 36: 7, 49: 7, 64: 7, 100: 9, 150: 9, 400: 9 };
 export const COUNT_LADDER: Rung<number>[] = COUNTS.map((n) => ({ value: n, minAge: COUNT_AGES[n] }));
 
 /** Columns and rows for about `count` pieces of a picture `aspect` (width / height) wide, pieces close to square. */
@@ -30,10 +56,10 @@ export function gridFor(count: number, aspect: number): { cols: number; rows: nu
   return { cols: best.cols, rows: best.rows };
 }
 
-/** True when `count` pieces would each be at least MIN_PIECE_PX on a board of this size. */
+/** True when `count` pieces would each be big enough to handle on a board of this size (smaller is fine with zoom). */
 export function fitsBoard(count: number, aspect: number, boardW: number, boardH: number): boolean {
   const { cols, rows } = gridFor(count, aspect);
-  return Math.min(boardW / cols, boardH / rows) >= MIN_PIECE_PX;
+  return Math.min(boardW / cols, boardH / rows) >= (canZoom(count) ? MIN_ZOOM_PIECE_PX : MIN_PIECE_PX);
 }
 
 /** Counts that fit a board of this size (fitsBoard). Always keeps the smallest. */
@@ -140,11 +166,11 @@ export interface Rect {
 /**
  * Where the board and the tray go on a stage of w × h px for a picture `aspect` wide: the tray to the right of the
  * board or below it, whichever leaves the bigger board. Both rects are in px. Puzzles of few, big pieces get a
- * smaller board so their tray can hold them side by side.
+ * smaller board so their tray can hold them side by side, and so do the zoomable ones, whose hundreds of pieces need room.
  */
 export function layout(w: number, h: number, aspect: number, count = 100): { board: Rect; tray: Rect } {
   const gap = 12;
-  const share = count <= 6 ? 0.8 : count <= 12 ? 0.9 : 1;
+  const share = count <= 6 ? 0.8 : count <= 12 ? 0.9 : canZoom(count) ? 0.85 : 1;
   const sw = Math.min(w * 0.64 * share, (h - 2 * gap) * aspect * share);
   const side = {
     board: { x: gap, y: (h - sw / aspect) / 2, w: sw, h: sw / aspect },

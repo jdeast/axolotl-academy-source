@@ -227,4 +227,13 @@ export const modules: ModuleManifest[] = [
     easyLevels: { what: 'The easiest computer', from: 7 },
     load: () => import('../modules/four-in-a-row/FourInARow'),
   },
+  {
+    id: 'freecell',
+    arcade: true,
+    title: 'FreeCell',
+    icon: '👑',
+    category: 'play',
+    minAge: 6,
+    load: () => import('../modules/freecell/FreeCell'),
+  },
 ];

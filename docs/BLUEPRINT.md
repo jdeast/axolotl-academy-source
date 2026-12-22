@@ -125,6 +125,8 @@ from the app alone (T1); it is worth building because it reuses the Phase 1 engi
 - [x] **G-11 Doodle Guess against a robot.** It draws real doodles for her to guess; it guesses her drawing out loud with an offline recognizer. Spec: M, doodle-guess. *Accept:* `robot.test.ts` (trainer parity, the robot recognizes its own doodles, guesses only allowed words).
 - [x] **G-12 The robot draws in color.** A palette per word; the main stroke and closed shapes are colored in. Spec: M, doodle-guess. *Accept:* `robot.test.ts` (fills only closed shapes, palette order, a palette for every robot word).
 - [x] **G-13 Don't Say It!** A family describe-the-word game: a secret word and the words you can't say; 102 cards over three levels, easy ones with pictures. Spec: M, dont-say-it. *Accept:* `logic.test.ts` (every card passes the checks, deck, tally, timer).
+- [x] **G-14 FreeCell.** Decks of 24, 36, and 52, every deal winnable, hints and full undo. Spec: M, Arcade (play), freecell. *Accept:* `logic.test.ts` (moves, carry limit, solver wins its deals, hints lead to the end, save check).
+- [x] **G-15 Glacier puzzle, 400 pieces.** A bundled landscape photo of Glacier National Park and a 400-piece count with a zooming table. Spec: M, Arcade (play), puzzle-pool. *Accept:* `logic.test.ts` (25 × 16, offered on a tablet, zoom keeps the spot under the finger).
 
 ## Deviation log
 

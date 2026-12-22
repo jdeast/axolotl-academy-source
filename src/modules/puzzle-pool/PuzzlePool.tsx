@@ -1,12 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
 import { shownRungs, showsEasy, useLadderWins, type ShownRung } from '../../platform/levels';
 import type { ModuleProps } from '../../platform/types';
-import { COUNT_LADDER, fitsBoard, ghostByDefault, gridFor, isSaved, layout, type Saved } from './logic';
-import { addPhoto, BOOK_PICTURES, loadImage, PHOTOS_KEY, pictureUrl } from './pictures';
+import { canZoom, COUNT_LADDER, fitsBoard, ghostByDefault, gridFor, isSaved, layout, type Saved } from './logic';
+import { addPhoto, BOOK_PICTURES, bundledUrl, loadImage, PHOTOS_KEY, pictureUrl, PLACE_PICTURES } from './pictures';
 import { Table } from './Table';
 import './puzzle-pool.css';
 
-// Puzzle Pool (G-05): jigsaw puzzles from the Pip book pictures or the child's own photos. Pick a picture, pick how
+// Puzzle Pool (G-05): jigsaw puzzles from the Pip book pictures, photos of places, or the child's own photos. Pick a picture, pick how
 // many pieces (shown as a little grid, no reading needed), and drag pieces to the board; each snaps in when it is
 // close to its spot. No timer, no score. The puzzle in progress is saved after every move. Bigger counts open by age,
 // or after finishing three puzzles at the biggest open count (✨); counts far below her age are hidden.
@@ -159,7 +159,7 @@ function Picker({
   const [busy, setBusy] = useState(false);
   const [failed, setFailed] = useState(false);
   const photoUrls = usePhotoUrls(ctx, current?.picture.startsWith('photo:') ? [...photos, current.picture] : photos);
-  const urlOf = (id: string) => (id.startsWith('book:') ? BOOK_PICTURES.find((p) => p.id === id)?.url : photoUrls[id]);
+  const urlOf = (id: string) => (id.startsWith('photo:') ? photoUrls[id] : bundledUrl(id));
   const currentUrl = current ? urlOf(current.picture) : undefined;
 
   const choose = async (f: File | undefined) => {
@@ -209,6 +209,7 @@ function Picker({
           <span>📁</span>
         </button>
         {photos.map((id) => tile(id, photoUrls[id], 'Your photo'))}
+        {PLACE_PICTURES.map((p) => tile(p.id, p.url, p.label))}
         {BOOK_PICTURES.map((p) => tile(p.id, p.url, 'Pip picture'))}
       </div>
       {/* capture opens the camera straight away on phones and tablets; without it they offer the gallery. */}
@@ -295,7 +296,7 @@ function SizePick({
             <button key={n} type="button" className="pp-count" aria-pressed={n === last} aria-label={`${cols * rows} pieces${earned ? ', new' : ''}`} onClick={() => onPick(n, aspect)}>
               {earned && <span className="earned" aria-hidden>✨</span>}
               <span
-                className="pp-mini"
+                className={`pp-mini${canZoom(n) ? ' fine' : ''}`}
                 style={{ aspectRatio: String(aspect), backgroundSize: `${100 / cols}% ${100 / rows}%` }}
               />
               <span className="pp-num">{cols * rows}</span>
@@ -329,6 +330,7 @@ function Play({
   const pic = usePicture(ctx, saved.picture);
   const [ghost, setGhost] = useState(ghostByDefault(age));
   const [edgesTick, setEdgesTick] = useState(0);
+  const [zoomTick, setZoomTick] = useState(0);
   const [finished, setFinished] = useState(false);
   useEffect(() => {
     if (pic === 'gone') onPicker();
@@ -342,6 +344,11 @@ function Play({
         </button>
         {!finished && (
           <span className="pp-tools">
+            {canZoom(saved.cols * saved.rows) && (
+              <button className="pill" aria-label="Closer or whole table" onClick={() => setZoomTick((t) => t + 1)}>
+                🔍
+              </button>
+            )}
             <button className="pill" aria-pressed={ghost} aria-label="Faint picture on the board" onClick={() => setGhost(!ghost)}>
               🖼️
             </button>
@@ -360,6 +367,7 @@ function Play({
           url={pic.url}
           ghost={ghost && !finished}
           edgesTick={edgesTick}
+          zoomTick={zoomTick}
           onSave={onSave}
           onFinished={() => {
             setFinished(true);
