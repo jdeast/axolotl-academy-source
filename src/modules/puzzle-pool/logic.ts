@@ -7,14 +7,17 @@ import type { Rng } from '../../platform/rng';
 
 export const COUNTS = [4, 6, 9, 12, 16, 25, 36, 49, 64, 100, 150, 400] as const;
 
-/** Smallest piece, in px on screen, that is still comfortable to drag. */
+/** Smallest piece, in px on screen, that is still comfortable to drag: smaller ones get a table that zooms. */
 export const MIN_PIECE_PX = 36;
+/** Below this, a zoomed tray would be screens away from the board: the pieces go in a scrolling strip instead. */
+const MIN_SCATTER_PX = 22;
+/** Below this, not even a zoomed board can be worked on. */
+const MIN_STRIP_PX = 8;
 
-/** Puzzles with more pieces than this can be zoomed, so their pieces may start out smaller. */
+/** Puzzles with more pieces than this always zoom. */
 export const ZOOM_OVER = 200;
 export const MAX_ZOOM = 3;
-const MIN_ZOOM_PIECE_PX = 14;
-export const canZoom = (count: number) => count > ZOOM_OVER;
+export const isHuge = (count: number) => count > ZOOM_OVER;
 
 /** How close (in cells) a dropped piece must be to its spot to snap in. */
 export const SNAP = 0.35;
@@ -43,10 +46,10 @@ export function gridFor(count: number, aspect: number): { cols: number; rows: nu
   return { cols: best.cols, rows: best.rows };
 }
 
-/** True when `count` pieces would each be big enough to handle on a board of this size (smaller is fine with zoom). */
+/** True when `count` pieces can be handled, with zoom if need be, on a board of this size. */
 export function fitsBoard(count: number, aspect: number, boardW: number, boardH: number): boolean {
   const { cols, rows } = gridFor(count, aspect);
-  return Math.min(boardW / cols, boardH / rows) >= (canZoom(count) ? MIN_ZOOM_PIECE_PX : MIN_PIECE_PX);
+  return Math.min(boardW / cols, boardH / rows) >= MIN_STRIP_PX;
 }
 
 /** Counts that fit a board of this size (fitsBoard). Always keeps the smallest. */
@@ -157,7 +160,7 @@ export interface Rect {
  */
 export function layout(w: number, h: number, aspect: number, count = 100): { board: Rect; tray: Rect } {
   const gap = 12;
-  const share = count <= 6 ? 0.8 : count <= 12 ? 0.9 : canZoom(count) ? 0.85 : 1;
+  const share = count <= 6 ? 0.8 : count <= 12 ? 0.9 : isHuge(count) ? 0.85 : 1;
   const sw = Math.min(w * 0.64 * share, (h - 2 * gap) * aspect * share);
   const side = {
     board: { x: gap, y: (h - sw / aspect) / 2, w: sw, h: sw / aspect },
@@ -170,6 +173,44 @@ export function layout(w: number, h: number, aspect: number, count = 100): { boa
   };
   return side.board.w >= below.board.w ? side : below;
 }
+
+/**
+ * How a puzzle is played on a stage of w × h px: 'plain' (board and tray side by side), 'zoom' (the same, and it
+ * zooms), or 'strip' (a zooming board with the pieces in a scrolling strip: big puzzles on phones and small tablets).
+ */
+export type Mode = 'plain' | 'zoom' | 'strip';
+export function modeFor(cols: number, rows: number, aspect: number, w: number, h: number): Mode {
+  const { board } = layout(w, h, aspect, cols * rows);
+  const px = Math.min(board.w / cols, board.h / rows);
+  return px < MIN_SCATTER_PX ? 'strip' : px < MIN_PIECE_PX || isHuge(cols * rows) ? 'zoom' : 'plain';
+}
+
+/** Where a piece waiting in the strip is, in place of a spot on the table. */
+export const IN_STRIP: [number, number] = [-99, -99];
+export const inStrip = (p: [number, number]) => p[0] <= -90;
+
+/** The strip and the board's window on a stage: the strip below on a tall screen, at the right on a wide one. */
+export function stripLayout(w: number, h: number): { tall: boolean; view: Rect; strip: Rect; lanes: number } {
+  const tall = h >= w;
+  const lanes = Math.max(1, Math.min(4, Math.round((tall ? h : w) * 0.36 / STRIP_PITCH)));
+  const thick = lanes * STRIP_PITCH + 8;
+  return tall
+    ? { tall, lanes, view: { x: 0, y: 0, w, h: h - thick }, strip: { x: 0, y: h - thick, w, h: thick } }
+    : { tall, lanes, view: { x: 0, y: 0, w: w - thick, h }, strip: { x: w - thick, y: 0, w: thick, h } };
+}
+/** Room for each piece in the strip, px. */
+export const STRIP_PITCH = 60;
+
+/**
+ * The strip's lanes: pieces in `order` dealt out in turn, then the ones no longer waiting left out. Taking a piece only
+ * closes the gap in its own lane, and a piece put back returns to where it was.
+ */
+export function stripLanes(order: number[], waiting: (i: number) => boolean, lanes: number): number[][] {
+  return Array.from({ length: lanes }, (_, l) => order.filter((i, k) => k % lanes === l && waiting(i)));
+}
+
+/** How near a drop must be on a zooming board: a small piece on screen gets a little more room, up to 0.6 of a cell. */
+export const snapReach = (cellPx: number) => Math.min(0.6, Math.max(SNAP, 12 / cellPx));
 
 /**
  * Top-left corners (cell units) for n pieces inside `tray` (also cell units): an even grid of spots, shuffled so
@@ -205,9 +246,9 @@ export function clampInto(p: [number, number], stage: Rect): [number, number] {
 
 export const home = (i: number, cols: number): [number, number] => [i % cols, Math.floor(i / cols)];
 
-export function snaps(p: [number, number], i: number, cols: number): boolean {
+export function snaps(p: [number, number], i: number, cols: number, reach = SNAP): boolean {
   const [hx, hy] = home(i, cols);
-  return Math.hypot(p[0] - hx, p[1] - hy) < SNAP;
+  return Math.hypot(p[0] - hx, p[1] - hy) < reach;
 }
 
 export function isEdge(i: number, cols: number, rows: number): boolean {

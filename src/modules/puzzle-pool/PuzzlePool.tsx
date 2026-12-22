@@ -1,8 +1,9 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { shownRungs, showsEasy, useLadderWins, type ShownRung } from '../../platform/levels';
 import type { ModuleProps } from '../../platform/types';
-import { canZoom, COUNT_LADDER, fitsBoard, ghostByDefault, gridFor, isSaved, layout, withAlways, type Saved } from './logic';
+import { COUNT_LADDER, fitsBoard, ghostByDefault, gridFor, isHuge, isSaved, layout, modeFor, withAlways, type Saved } from './logic';
 import { addPhoto, BOOK_PICTURES, bundledUrl, loadImage, PHOTOS_KEY, pictureUrl, PLACE_PICTURES } from './pictures';
+import { StripTable } from './StripTable';
 import { Table } from './Table';
 import './puzzle-pool.css';
 
@@ -299,7 +300,7 @@ function SizePick({
             <button key={n} type="button" className="pp-count" aria-pressed={n === last} aria-label={`${cols * rows} pieces${earned ? ', new' : ''}`} onClick={() => onPick(n, aspect)}>
               {earned && <span className="earned" aria-hidden>✨</span>}
               <span
-                className={`pp-mini${canZoom(n) ? ' fine' : ''}`}
+                className={`pp-mini${isHuge(n) ? ' fine' : ''}`}
                 style={{ aspectRatio: String(aspect), backgroundSize: `${100 / cols}% ${100 / rows}%` }}
               />
               <span className="pp-num">{cols * rows}</span>
@@ -334,10 +335,30 @@ function Play({
   const [ghost, setGhost] = useState(ghostByDefault(age));
   const [edgesTick, setEdgesTick] = useState(0);
   const [zoomTick, setZoomTick] = useState(0);
+  const holder = useRef<HTMLDivElement>(null);
+  const [size, setSize] = useState<{ w: number; h: number } | null>(null);
+  // Turning the screen can swap the table for the strip one: the new one starts from the newest save.
+  const newest = useRef({ saved, fresh });
+
+  useLayoutEffect(() => {
+    const el = holder.current!;
+    const measure = () => setSize({ w: el.clientWidth, h: el.clientHeight });
+    measure();
+    const ro = new ResizeObserver(measure);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
   const [finished, setFinished] = useState(false);
   useEffect(() => {
     if (pic === 'gone') onPicker();
   }, [pic]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // Settled once the picture is done, so the 🎉 row taking its space cannot swap tables.
+  const fits = pic && pic !== 'gone' && size && size.w > 50 && size.h > 50 ? modeFor(saved.cols, saved.rows, pic.img.naturalWidth / pic.img.naturalHeight, size.w, size.h) : null;
+  const last = useRef(fits);
+  if (!finished) last.current = fits;
+  const mode = last.current;
+  const Surface = mode === 'strip' ? StripTable : Table;
 
   return (
     <main className="screen pp-play">
@@ -347,7 +368,7 @@ function Play({
         </button>
         {!finished && (
           <span className="pp-tools">
-            {canZoom(saved.cols * saved.rows) && (
+            {mode && mode !== 'plain' && (
               <button className="pill" aria-label="Closer or whole table" onClick={() => setZoomTick((t) => t + 1)}>
                 🔍
               </button>
@@ -361,25 +382,32 @@ function Play({
           </span>
         )}
       </header>
-      {pic && pic !== 'gone' ? (
-        <Table
-          ctx={ctx}
-          start={saved}
-          fresh={fresh}
-          img={pic.img}
-          url={pic.url}
-          ghost={ghost && !finished}
-          edgesTick={edgesTick}
-          zoomTick={zoomTick}
-          onSave={onSave}
-          onFinished={() => {
-            setFinished(true);
-            onFinished(saved);
-          }}
-        />
-      ) : (
-        <div className="pp-stage">⏳</div>
-      )}
+      <div className="pp-holder" ref={holder}>
+        {pic && pic !== 'gone' && mode ? (
+          <Surface
+            key={mode === 'strip' ? 'strip' : 'table'}
+            ctx={ctx}
+            start={newest.current.saved}
+            fresh={newest.current.fresh}
+            img={pic.img}
+            url={pic.url}
+            ghost={ghost && !finished}
+            edgesTick={edgesTick}
+            zoomTick={zoomTick}
+            zoomable={mode !== 'plain'}
+            onSave={(s) => {
+              newest.current = { saved: s, fresh: false };
+              onSave(s);
+            }}
+            onFinished={() => {
+              setFinished(true);
+              onFinished(saved);
+            }}
+          />
+        ) : (
+          <div className="pp-stage">⏳</div>
+        )}
+      </div>
       {finished && (
         <div className="pp-finished">
           <span className="pp-cheer" aria-hidden="true">

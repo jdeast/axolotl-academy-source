@@ -3,7 +3,7 @@ import { mulberry32 } from '../../platform/rng';
 import type { ModuleProps } from '../../platform/types';
 import { clampView, FULL_VIEW, zoomAt, type View } from '../../platform/zoom';
 import {
-  canZoom, clampInto, cutPieces, edgesOnTop, home, isDone, layout, MAX_ZOOM, PAD, piecePath, scatter, sidesOf, snaps, type Saved,
+  clampInto, cutPieces, edgesOnTop, home, inStrip, isDone, layout, MAX_ZOOM, PAD, piecePath, scatter, sidesOf, snapReach, snaps, type Saved,
 } from './logic';
 
 // The puzzle table: the board and a tray of loose pieces. Each piece is its own canvas, drawn once per size; a drag
@@ -11,9 +11,24 @@ import {
 // see-through corners around a tab never steal a touch. Big puzzles zoom: pinch, wheel, or 🔍; then drag an empty spot to
 // look around, and a piece held near the edge of the screen pulls the view along.
 
+/** Paints a piece at its cell's corner: `paint` lays down the picture, `line` scales the cardboard edge. */
+export function drawPiece(g: CanvasRenderingContext2D, path: Path2D, paint: () => void, line: number) {
+  g.save();
+  g.clip(path);
+  paint();
+  g.translate(line, line); // a light inner rim on the top-left, like a pressed cardboard edge
+  g.strokeStyle = 'rgba(255,255,255,0.45)';
+  g.lineWidth = 2 * line;
+  g.stroke(path);
+  g.restore();
+  g.strokeStyle = 'rgba(0,0,0,0.4)';
+  g.lineWidth = 1.2 * line;
+  g.stroke(path);
+}
+
 const hit = document.createElement('canvas').getContext('2d')!;
 
-interface Props {
+export interface Props {
   ctx: ModuleProps['ctx'];
   start: Saved;
   /** True for a new puzzle: scatter the pieces once the table has a size. */
@@ -25,11 +40,12 @@ interface Props {
   edgesTick: number;
   /** Bumped by the zoom button. */
   zoomTick: number;
+  zoomable: boolean;
   onSave: (s: Saved) => void;
   onFinished: () => void;
 }
 
-export function Table({ ctx, start, fresh, img, url, ghost, edgesTick, zoomTick, onSave, onFinished }: Props) {
+export function Table({ ctx, start, fresh, img, url, ghost, edgesTick, zoomTick, zoomable, onSave, onFinished }: Props) {
   const { cols, rows, seed } = start;
   const n = cols * rows;
   const aspect = img.naturalWidth / img.naturalHeight;
@@ -44,7 +60,6 @@ export function Table({ ctx, start, fresh, img, url, ghost, edgesTick, zoomTick,
     scattered: !fresh,
   });
   const drag = useRef<{ i: number; dx: number; dy: number; id: number } | null>(null);
-  const zoomable = canZoom(n);
   const world = useRef<HTMLDivElement>(null);
   const view = useRef<View>(FULL_VIEW);
   /** Fingers on the stage, in stage px (zoomable puzzles only). */
@@ -90,7 +105,9 @@ export function Table({ ctx, start, fresh, img, url, ghost, edgesTick, zoomTick,
       s.scattered = true;
       save();
     } else {
-      s.pos = s.pos.map((p, i) => (s.placed[i] ? p : clampInto(p, geo.stage)));
+      // Pieces that waited in the strip (the screen was turned) go to the tray.
+      const spots = scatter(n, geo.tray, mulberry32(seed + 1));
+      s.pos = s.pos.map((p, i) => (s.placed[i] ? p : inStrip(p) ? spots[i] : clampInto(p, geo.stage)));
     }
     // Zoomable pieces are drawn finer, so they stay sharp up close.
     const dpr = zoomable ? Math.min(3, (window.devicePixelRatio || 1) * 2) : Math.min(2, window.devicePixelRatio || 1);
@@ -106,18 +123,7 @@ export function Table({ ctx, start, fresh, img, url, ghost, edgesTick, zoomTick,
       const g = c.getContext('2d')!;
       g.scale(dpr, dpr);
       g.translate(geo.pad, geo.pad);
-      const path = geo.paths[i];
-      g.save();
-      g.clip(path);
-      g.drawImage(art, -col * geo.cw, -row * geo.ch, geo.board.w, geo.board.h);
-      g.translate(1, 1); // a light inner rim on the top-left, like a pressed cardboard edge
-      g.strokeStyle = 'rgba(255,255,255,0.45)';
-      g.lineWidth = 2;
-      g.stroke(path);
-      g.restore();
-      g.strokeStyle = 'rgba(0,0,0,0.4)';
-      g.lineWidth = 1.2;
-      g.stroke(path);
+      drawPiece(g, geo.paths[i], () => g.drawImage(art, -col * geo.cw, -row * geo.ch, geo.board.w, geo.board.h), 1);
     });
     render();
   }, [geo]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -252,7 +258,7 @@ export function Table({ ctx, start, fresh, img, url, ghost, edgesTick, zoomTick,
     drag.current = null;
     canvases.current[d.i]?.classList.remove('lifted');
     const s = st.current;
-    if (snap && snaps(s.pos[d.i], d.i, cols)) {
+    if (snap && snaps(s.pos[d.i], d.i, cols, zoomable ? snapReach(Math.min(geo.cw, geo.ch) * view.current.k) : undefined)) {
       s.pos[d.i] = home(d.i, cols);
       s.placed[d.i] = true;
       s.order = s.order.filter((i) => i !== d.i);

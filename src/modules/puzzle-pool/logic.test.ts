@@ -1,7 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { mulberry32 } from '../../platform/rng';
 import {
-  canZoom,
   clampInto,
   COUNTS,
   COUNT_LADDER,
@@ -11,13 +10,18 @@ import {
   gridFor,
   isDone,
   isEdge,
+  isHuge,
   isSaved,
   layout,
+  modeFor,
   PAD,
   piecePath,
   scatter,
   sidesOf,
+  snapReach,
   snaps,
+  stripLanes,
+  stripLayout,
   withAlways,
 } from './logic';
 
@@ -47,11 +51,11 @@ describe('counts and grids', () => {
     expect(gridFor(4, 1.54)).toEqual({ cols: 2, rows: 2 });
   });
 
-  it('drops counts whose pieces would be too small, but always keeps one', () => {
+  it('drops counts whose pieces would be too small even with zoom, but always keeps one', () => {
     const all = [...COUNTS];
-    expect(countsThatFit(all, 1.5, 900, 600)).toContain(100);
-    expect(countsThatFit(all, 1.5, 300, 200)).not.toContain(100);
-    expect(countsThatFit([100, 150], 1.5, 100, 60)).toEqual([100]);
+    expect(countsThatFit(all, 1.5, 300, 200)).toEqual(all);
+    expect(countsThatFit(all, 1.5, 150, 100)).not.toContain(400);
+    expect(countsThatFit([100, 150], 1.5, 60, 40)).toEqual([100]);
   });
 });
 
@@ -60,7 +64,7 @@ describe('big puzzles', () => {
     expect(gridFor(400, 1.5)).toEqual({ cols: 25, rows: 16 });
   });
 
-  it('are offered on a tablet, not on a phone', () => {
+  it('are offered on tablets and phones', () => {
     const fits = (w: number, h: number) => {
       const { board } = layout(w, h, 1.5, 400);
       return countsThatFit([4, 400], 1.5, board.w, board.h).includes(400);
@@ -68,8 +72,8 @@ describe('big puzzles', () => {
     expect(fits(1248, 690)).toBe(true);
     expect(fits(768, 1170)).toBe(true);
     expect(fits(821, 423)).toBe(true); // a small tablet
-    expect(fits(812, 280)).toBe(false);
-    expect(fits(358, 700)).toBe(false);
+    expect(fits(812, 280)).toBe(true);
+    expect(fits(330, 640)).toBe(true);
   });
 
   it('come with their picture whatever her age', () => {
@@ -79,11 +83,43 @@ describe('big puzzles', () => {
     expect(withAlways(offered)).toBe(offered);
   });
 
-  it('are the only ones that zoom, whatever the grid rounds to', () => {
+  it('are the only ones that always zoom, whatever the grid rounds to', () => {
     for (const n of COUNTS) {
       const { cols, rows } = gridFor(n, 1.5);
-      expect(canZoom(cols * rows)).toBe(n === 400);
+      expect(isHuge(cols * rows)).toBe(n === 400);
     }
+  });
+});
+
+describe('small screens', () => {
+  it('plain while pieces are big, then zoom, then a strip', () => {
+    expect(modeFor(6, 4, 1.5, 1248, 690)).toBe('plain');
+    expect(modeFor(25, 16, 1.5, 1248, 690)).toBe('zoom');
+    expect(modeFor(7, 5, 1.5, 330, 640)).toBe('plain'); // 35 pieces on a phone
+    expect(modeFor(8, 6, 1.5, 330, 640)).toBe('zoom'); // 48
+    expect(modeFor(25, 16, 1.5, 330, 640)).toBe('strip');
+    expect(modeFor(25, 16, 1.5, 821, 423)).toBe('strip');
+  });
+
+  it('the strip and the board share the stage without overlapping', () => {
+    for (const [w, h] of [[330, 640], [812, 280], [821, 423]]) {
+      const { view, strip, lanes, tall } = stripLayout(w, h);
+      expect(lanes).toBeGreaterThanOrEqual(1);
+      expect(view.w * view.h + strip.w * strip.h).toBeCloseTo(w * h);
+      expect(tall ? view.h : view.w).toBeGreaterThan((tall ? h : w) * 0.5);
+    }
+  });
+
+  it('taking a piece closes the gap in its own lane only', () => {
+    const order = [5, 3, 1, 0, 2, 4];
+    expect(stripLanes(order, () => true, 2)).toEqual([[5, 1, 2], [3, 0, 4]]);
+    expect(stripLanes(order, (i) => i !== 1, 2)).toEqual([[5, 2], [3, 0, 4]]);
+  });
+
+  it('small pieces snap from a little further, never from a neighbor', () => {
+    expect(snapReach(60)).toBe(0.35);
+    expect(snapReach(24)).toBe(0.5);
+    expect(snapReach(5)).toBe(0.6);
   });
 });
 
