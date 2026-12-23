@@ -6,10 +6,15 @@ import {
   COUNT_LADDER,
   countsThatFit,
   cutPieces,
+  dropSave,
   edgesOnTop,
+  findSave,
   gridFor,
   isDone,
   isEdge,
+  putSave,
+  readSaves,
+  sortPhotos,
   isHuge,
   isSaved,
   layout,
@@ -227,5 +232,25 @@ describe('table', () => {
     expect(isDone(ok.placed)).toBe(false);
     expect(isDone([true, true])).toBe(true);
     expect(isDone([])).toBe(false);
+  });
+
+  it('keeps every puzzle in progress, one for each picture and count', () => {
+    const make = (picture: string, count: number, first = false) => ({ picture, count, cols: 2, rows: 2, seed: 1, placed: [first, false, false, false], pos: [[0, 0], [1, 1], [2, 2], [3, 3]] as [number, number][] });
+    const big = make('a', 400);
+    let saves = putSave([], big);
+    saves = putSave(saves, make('b', 4));
+    saves = putSave(saves, make('a', 24));
+    expect(saves.map((s) => [s.picture, s.count])).toEqual([['a', 24], ['b', 4], ['a', 400]]);
+    saves = putSave(saves, make('a', 400, true));
+    expect(saves).toHaveLength(3);
+    expect(findSave(saves, 'a', 400)?.placed[0]).toBe(true);
+    expect(findSave(dropSave(saves, make('b', 4)), 'b', 4)).toBeUndefined();
+    expect(readSaves(null, big)).toEqual([big]); // the single save of older versions
+    expect(readSaves(saves, big)).toEqual(saves);
+    expect(readSaves([big, 'junk'], null)).toEqual([big]);
+  });
+
+  it('never drops a photo whose puzzle is in progress', () => {
+    expect(sortPhotos(['d', 'c', 'b', 'a'], 2, ['a'])).toEqual({ keep: ['d', 'c', 'a'], drop: ['b'] });
   });
 });

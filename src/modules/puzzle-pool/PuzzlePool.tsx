@@ -1,7 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { shownRungs, showsEasy, useLadderWins, type ShownRung } from '../../platform/levels';
 import type { ModuleProps } from '../../platform/types';
-import { COUNT_LADDER, fitsBoard, ghostByDefault, gridFor, isHuge, isSaved, layout, modeFor, withAlways, type Saved } from './logic';
+import { COUNT_LADDER, fitsBoard, ghostByDefault, gridFor, dropSave, findSave, isHuge, layout, modeFor, putSave, readSaves, withAlways, type Saved } from './logic';
 import { addPhoto, BOOK_PICTURES, bundledUrl, loadImage, PHOTOS_KEY, pictureUrl, PLACE_PICTURES } from './pictures';
 import { StripTable } from './StripTable';
 import { Table } from './Table';
@@ -9,9 +9,12 @@ import './puzzle-pool.css';
 
 // Puzzle Pool (G-05): jigsaw puzzles from the Pip book pictures, photos of places, or the child's own photos. Pick a picture, pick how
 // many pieces (shown as a little grid, no reading needed), and drag pieces to the board; each snaps in when it is
-// close to its spot. No timer, no score. The puzzle in progress is saved after every move. Bigger counts open by age,
+// close to its spot. No timer, no score. Every puzzle in progress is saved after each move,
+// one for each picture and piece count. Bigger counts open by age,
 // or after finishing three puzzles at the biggest open count (✨); counts far below her age are hidden.
 
+const SAVES = 'saves';
+/** The one puzzle older versions kept. */
 const CURRENT = 'current';
 const DONE = 'done';
 const COUNT = 'count';
@@ -21,7 +24,7 @@ type View = { kind: 'pick' } | { kind: 'size'; picture: string } | { kind: 'play
 export default function PuzzlePool({ ctx }: ModuleProps) {
   const age = new Date().getFullYear() - ctx.profile.birthYear;
   const [view, setView] = useState<View>({ kind: 'pick' });
-  const [current, setCurrent] = useState<Saved | null>(null);
+  const [saves, setSaves] = useState<Saved[] | null>(null);
   const [done, setDone] = useState<string[]>([]);
   const [photos, setPhotos] = useState<string[]>([]);
   const [lastCount, setLastCount] = useState<number | null>(null);
@@ -30,13 +33,16 @@ export default function PuzzlePool({ ctx }: ModuleProps) {
   useEffect(() => {
     let live = true;
     void Promise.all([
+      ctx.store.get<unknown>(SAVES, null),
       ctx.store.get<unknown>(CURRENT, null),
       ctx.store.get<string[]>(DONE, []),
       ctx.store.get<string[]>(PHOTOS_KEY, []),
       ctx.store.get<number | null>(COUNT, null),
-    ]).then(([c, d, p, n]) => {
+    ]).then(([s, old, d, p, n]) => {
       if (!live) return;
-      setCurrent(isSaved(c) ? c : null);
+      const all = readSaves(s, old);
+      setSaves(all);
+      if (old) void ctx.store.set(SAVES, all).then(() => ctx.store.remove(CURRENT));
       setDone(d);
       setPhotos(p);
       setLastCount(n);
@@ -46,6 +52,14 @@ export default function PuzzlePool({ ctx }: ModuleProps) {
     };
   }, [ctx.store]);
 
+  // Nothing can be started before the saves are read, so nothing can overwrite them.
+  if (!saves) return <main className="screen center">⏳</main>;
+
+  const keep = (next: Saved[]) => {
+    setSaves(next);
+    void ctx.store.set(SAVES, next);
+  };
+
   if (view.kind === 'play') {
     return (
       <Play
@@ -53,14 +67,10 @@ export default function PuzzlePool({ ctx }: ModuleProps) {
         age={age}
         saved={view.saved}
         fresh={view.fresh}
-        onSave={(s) => {
-          setCurrent(s);
-          void ctx.store.set(CURRENT, s);
-        }}
+        onSave={(s) => keep(putSave(saves, s))}
         onFinished={(s) => {
           win(s.count);
-          setCurrent(null);
-          void ctx.store.remove(CURRENT);
+          keep(dropSave(saves, s));
           if (!done.includes(s.picture)) {
             const d = [...done, s.picture];
             setDone(d);
@@ -83,8 +93,11 @@ export default function PuzzlePool({ ctx }: ModuleProps) {
         )}
         picture={view.picture}
         last={lastCount}
+        saves={saves}
         onBack={() => setView({ kind: 'pick' })}
         onPick={(count, aspect) => {
+          const going = findSave(saves, view.picture, count);
+          if (going) return setView({ kind: 'play', saved: going, fresh: false });
           const { cols, rows } = gridFor(count, aspect);
           const n = cols * rows;
           const saved: Saved = {
@@ -107,7 +120,7 @@ export default function PuzzlePool({ ctx }: ModuleProps) {
   return (
     <Picker
       ctx={ctx}
-      current={current}
+      saves={saves}
       done={done}
       photos={photos}
       onPhotos={setPhotos}
@@ -143,7 +156,7 @@ function usePhotoUrls(ctx: ModuleProps['ctx'], ids: string[]): Record<string, st
 
 function Picker({
   ctx,
-  current,
+  saves,
   done,
   photos,
   onPhotos,
@@ -151,7 +164,7 @@ function Picker({
   onPick,
 }: {
   ctx: ModuleProps['ctx'];
-  current: Saved | null;
+  saves: Saved[];
   done: string[];
   photos: string[];
   onPhotos: (ids: string[]) => void;
@@ -162,16 +175,15 @@ function Picker({
   const camera = useRef<HTMLInputElement>(null);
   const [busy, setBusy] = useState(false);
   const [failed, setFailed] = useState(false);
-  const photoUrls = usePhotoUrls(ctx, current?.picture.startsWith('photo:') ? [...photos, current.picture] : photos);
+  const photoUrls = usePhotoUrls(ctx, [...new Set([...photos, ...saves.map((s) => s.picture).filter((id) => id.startsWith('photo:'))])]);
   const urlOf = (id: string) => (id.startsWith('photo:') ? photoUrls[id] : bundledUrl(id));
-  const currentUrl = current ? urlOf(current.picture) : undefined;
 
   const choose = async (f: File | undefined) => {
     if (!f) return;
     setBusy(true);
     setFailed(false);
     try {
-      const id = await addPhoto(ctx.store, f, Date.now());
+      const id = await addPhoto(ctx.store, f, Date.now(), saves.map((s) => s.picture));
       onPhotos(await ctx.store.get<string[]>(PHOTOS_KEY, []));
       onPick(id);
     } catch {
@@ -200,12 +212,23 @@ function Picker({
         </span>
       </header>
       <div className="pp-tiles">
-        {current && currentUrl && (
-          <button type="button" className="pp-tile pp-resume" aria-label="Keep going" onClick={() => onResume(current)}>
-            <img src={currentUrl} alt="" draggable={false} />
-            <span className="pp-badge">▶</span>
-          </button>
-        )}
+        {saves.map((s) => {
+          const url = urlOf(s.picture);
+          const total = s.placed.length;
+          const placed = s.placed.filter(Boolean).length;
+          return (
+            url && (
+              <button key={`${s.picture} ${s.count}`} type="button" className="pp-tile pp-resume" aria-label={`Keep going, ${placed} of ${total} pieces`} onClick={() => onResume(s)}>
+                <img src={url} alt="" draggable={false} />
+                <span className="pp-badge">▶</span>
+                <span className="pp-total">{total}</span>
+                <span className="pp-progress" aria-hidden="true">
+                  <span style={{ width: `${(100 * placed) / total}%` }} />
+                </span>
+              </button>
+            )
+          );
+        })}
         <button type="button" className="pp-tile pp-camera" aria-label="Take a photo" disabled={busy} onClick={() => camera.current?.click()}>
           <span>{busy ? '⏳' : failed ? '😕' : '📷'}</span>
         </button>
@@ -263,6 +286,7 @@ function SizePick({
   counts: offered,
   picture,
   last,
+  saves,
   onBack,
   onPick,
 }: {
@@ -270,6 +294,7 @@ function SizePick({
   counts: ShownRung<number>[];
   picture: string;
   last: number | null;
+  saves: Saved[];
   onBack: () => void;
   onPick: (count: number, aspect: number) => void;
 }) {
@@ -296,14 +321,18 @@ function SizePick({
       <div className="pp-counts">
         {counts.map(({ value: n, earned }) => {
           const { cols, rows } = gridFor(n, aspect);
+          const going = findSave(saves, picture, n);
           return (
-            <button key={n} type="button" className="pp-count" aria-pressed={n === last} aria-label={`${cols * rows} pieces${earned ? ', new' : ''}`} onClick={() => onPick(n, aspect)}>
+            <button key={n} type="button" className="pp-count" aria-pressed={n === last} aria-label={`${cols * rows} pieces${going ? ', keep going' : earned ? ', new' : ''}`} onClick={() => onPick(n, aspect)}>
               {earned && <span className="earned" aria-hidden>✨</span>}
               <span
                 className={`pp-mini${isHuge(n) ? ' fine' : ''}`}
                 style={{ aspectRatio: String(aspect), backgroundSize: `${100 / cols}% ${100 / rows}%` }}
               />
-              <span className="pp-num">{cols * rows}</span>
+              <span className="pp-num">
+                {going && '▶ '}
+                {cols * rows}
+              </span>
             </button>
           );
         })}
@@ -396,8 +425,10 @@ function Play({
             zoomTick={zoomTick}
             zoomable={mode !== 'plain'}
             onSave={(s) => {
+              // The first save only spreads out a new puzzle: it is kept once a piece moves.
+              const untouched = newest.current.fresh;
               newest.current = { saved: s, fresh: false };
-              onSave(s);
+              if (!untouched) onSave(s);
             }}
             onFinished={() => {
               setFinished(true);

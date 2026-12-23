@@ -287,6 +287,25 @@ export function isSaved(x: unknown): x is Saved {
   );
 }
 
+const samePuzzle = (a: Pick<Saved, 'picture' | 'count'>, b: Pick<Saved, 'picture' | 'count'>) => a.picture === b.picture && a.count === b.count;
+
+/** The puzzles in progress, newest first: one for each picture and piece count, so starting one never loses another. */
+export const putSave = (saves: Saved[], s: Saved): Saved[] => [s, ...dropSave(saves, s)];
+export const dropSave = (saves: Saved[], s: Pick<Saved, 'picture' | 'count'>): Saved[] => saves.filter((x) => !samePuzzle(x, s));
+export const findSave = (saves: Saved[], picture: string, count: number): Saved | undefined => saves.find((x) => samePuzzle(x, { picture, count }));
+
+/** Reads the stored list, plus the single puzzle older versions kept. */
+export function readSaves(list: unknown, old: unknown): Saved[] {
+  const saves = Array.isArray(list) ? list.filter(isSaved) : [];
+  return isSaved(old) && !findSave(saves, old.picture, old.count) ? [...saves, old] : saves;
+}
+
+/** Splits photo ids (newest first) into the ones to keep, the newest `max` and any with a puzzle in progress, and the rest. */
+export function sortPhotos(ids: string[], max: number, busy: string[]): { keep: string[]; drop: string[] } {
+  const stays = (id: string, k: number) => k < max || busy.includes(id);
+  return { keep: ids.filter(stays), drop: ids.filter((id, k) => !stays(id, k)) };
+}
+
 export const isDone = (placed: boolean[]) => placed.length > 0 && placed.every(Boolean);
 
 /** Default for the faint picture on the board. */

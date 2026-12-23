@@ -1,4 +1,5 @@
 import type { ScopedStore } from '../../platform/types';
+import { sortPhotos } from './logic';
 import places from '../../../content/puzzle-pool/places.json';
 
 // Where puzzle pictures come from: every page picture of the bundled Pip books (original, CC0), and photos the child
@@ -26,7 +27,7 @@ export const BOOK_PICTURES: { id: string; url: string }[] = Object.entries(bookP
 export const bundledUrl = (id: string) => [...PLACE_PICTURES, ...BOOK_PICTURES].find((p) => p.id === id)?.url;
 
 export const PHOTOS_KEY = 'photos';
-/** Newest photos kept; adding one more drops the oldest. */
+/** Newest photos kept; adding one more drops the oldest, unless its puzzle is in progress. */
 export const MAX_PHOTOS = 8;
 const LONG_SIDE = 1600;
 
@@ -44,8 +45,8 @@ export async function loadImage(url: string): Promise<HTMLImageElement> {
   return img;
 }
 
-/** Crops a photo to between 3:4 and 16:10, shrinks it, and saves it. Returns the new picture id. */
-export async function addPhoto(store: ScopedStore, file: File, now: number): Promise<string> {
+/** Crops a photo to between 3:4 and 16:10, shrinks it, and saves it. `busy` photos have a puzzle in progress and are kept. Returns the new picture id. */
+export async function addPhoto(store: ScopedStore, file: File, now: number, busy: string[]): Promise<string> {
   const src = URL.createObjectURL(file);
   try {
     const img = await loadImage(src);
@@ -63,8 +64,9 @@ export async function addPhoto(store: ScopedStore, file: File, now: number): Pro
     await store.setBlob(id, blob);
     const ids = await store.get<string[]>(PHOTOS_KEY, []);
     const next = [id, ...ids.filter((x) => x !== id)];
-    for (const old of next.slice(MAX_PHOTOS)) await store.remove(old);
-    await store.set(PHOTOS_KEY, next.slice(0, MAX_PHOTOS));
+    const { keep, drop } = sortPhotos(next, MAX_PHOTOS, busy);
+    for (const old of drop) await store.remove(old);
+    await store.set(PHOTOS_KEY, keep);
     return id;
   } finally {
     URL.revokeObjectURL(src);
